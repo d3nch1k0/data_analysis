@@ -1,0 +1,2713 @@
+note_sequence,tempo,rhythm_complexity,melodic_improvisation,harmonic_complexity,style,dynamics,articulation,listener_score
+E E G F E A G D F A A,191,0.99,0.92,0.84,Jazz,0.66,legato,9
+F F B A A B A E F B F C E G,80,0.29,0.18,0.1,Classical,0.21,tenuto,3
+D G D F F B F B F G B E A,160,0.84,0.7,0.98,Jazz,0.83,staccato,8
+D F D D A F,99,0.33,0.13,0.18,Classical,0.37,legato,1
+B G D C F F,187,0.8,0.87,0.81,Jazz,0.98,accented,7
+B E E C E E C E G D B D,180,0.79,0.75,0.61,Jazz,0.77,staccato,7
+G E F A E E C E G B A E,66,0.36,0.13,0.14,Classical,0.31,staccato,2
+F G E B B C F G F A G B B G,165,0.77,0.78,0.62,Jazz,0.88,tenuto,8
+G A C G A F F F F F A A E D,168,0.77,0.72,0.72,Jazz,0.66,tenuto,8
+E B A E C A G C E D F B E,84,0.2,0.03,0.19,Classical,0.33,legato,4
+D E C G C C E C D D F,91,0.27,0.12,0.13,Classical,0.28,legato,4
+B F B E E C B A G F,176,0.8,0.89,0.87,Jazz,0.81,legato,8
+F F E F E D E,81,0.26,0.03,0.43,Classical,0.3,tenuto,2
+C E F C C D B B A D E B,159,0.89,0.75,0.88,Jazz,0.75,accented,8
+G E B C C E E E F,85,0.39,0.15,0.2,Classical,0.5,accented,2
+A C E C G D A,92,0.29,0.03,0.16,Classical,0.47,legato,4
+B E C C F E E A,94,0.3,0.07,0.38,Classical,0.27,tenuto,1
+A C F B C G F G E,89,0.39,0.12,0.46,Classical,0.39,accented,2
+F C G G C A G,188,0.71,1.0,0.79,Jazz,0.71,tenuto,8
+D C D B A D E,199,0.96,0.79,0.75,Jazz,0.94,accented,10
+D C C C E A,83,0.16,0.2,0.24,Classical,0.28,accented,2
+B C F G F C A A F E B B F D,168,0.79,0.83,0.7,Jazz,0.84,legato,10
+D A C F D A B A E F G C G F,82,0.3,0.1,0.16,Classical,0.49,accented,2
+F G D F D A E C B E F,64,0.24,0.25,0.18,Classical,0.32,legato,3
+D D C B D,165,0.71,0.99,0.93,Jazz,0.88,accented,7
+A G B E F D E G A,84,0.3,0.08,0.48,Classical,0.42,staccato,3
+D G B F C A A G B D D A G F,153,0.73,0.73,0.72,Jazz,0.99,legato,7
+B D C F E F F D,90,0.1,0.28,0.3,Classical,0.36,tenuto,1
+D E F G G F B A D G E D,92,0.24,0.16,0.48,Classical,0.32,tenuto,1
+B F D G D G E G F C G G C,156,0.9,0.82,0.87,Jazz,0.74,accented,9
+B B A G F,96,0.33,0.24,0.5,Classical,0.32,staccato,2
+A G E E C F F G C E F C B,152,0.92,0.77,0.75,Jazz,0.81,accented,10
+F E G F G B C B G G D D B,90,0.39,0.17,0.35,Classical,0.33,legato,3
+D D F C G A B A G D C D E,197,0.83,0.97,0.74,Jazz,0.65,legato,10
+C B B C G F F A,64,0.25,0.07,0.33,Classical,0.46,accented,2
+G G D F A D F,158,0.93,0.87,0.77,Jazz,0.96,accented,9
+C A G A D F G G G B G A G,98,0.32,0.18,0.48,Classical,0.31,tenuto,1
+G A A E B,96,0.18,0.21,0.13,Classical,0.25,staccato,1
+D F F D D F D F F G C F,151,0.99,0.72,0.76,Jazz,0.64,accented,7
+G A D E G B C,193,0.71,0.78,0.76,Jazz,0.84,legato,10
+B C E G D B,89,0.36,0.01,0.11,Classical,0.31,staccato,1
+A F C G B G A E G B G,86,0.27,0.02,0.11,Classical,0.24,staccato,1
+A C C D F B B D,149,0.95,0.77,0.78,Jazz,0.65,legato,9
+C B B B B G G A D E E B A,62,0.26,0.26,0.32,Classical,0.37,accented,2
+F C A C B F,93,0.21,0.18,0.26,Classical,0.33,legato,3
+F F G D A,181,0.96,0.98,0.66,Jazz,0.97,staccato,8
+B E A F F C E E E G D,72,0.16,0.17,0.24,Classical,0.36,staccato,3
+G C F D A,78,0.35,0.1,0.24,Classical,0.21,legato,2
+A E B G C D F C C E G F,153,0.8,0.8,0.64,Jazz,0.79,tenuto,8
+A E E B E B B A E B F G D D,195,0.85,0.89,0.75,Jazz,0.79,legato,7
+B A D A F,190,0.77,0.78,0.75,Jazz,0.61,staccato,7
+B A D B C F E D,152,0.88,0.9,0.92,Jazz,0.8,staccato,9
+C C G A G A A B F,145,0.97,0.88,0.7,Jazz,0.8,legato,8
+F B A D F F E F B,169,0.75,0.97,0.63,Jazz,0.81,legato,10
+E G F G A D A F E F C F C F,89,0.15,0.2,0.47,Classical,0.37,tenuto,4
+C A D D G B D,165,0.93,0.73,0.8,Jazz,0.97,accented,7
+A B E A B C G A F F D A,72,0.31,0.03,0.16,Classical,0.2,staccato,1
+E C G A F A E G G G E E,70,0.38,0.05,0.13,Classical,0.42,legato,2
+G A C B B B C,63,0.19,0.18,0.37,Classical,0.34,staccato,4
+A A E B E D F,172,0.82,0.86,0.63,Jazz,0.69,tenuto,9
+G G E B C,168,0.85,0.92,0.83,Jazz,1.0,legato,7
+G F B G G G B F,81,0.31,0.15,0.4,Classical,0.23,accented,1
+F E A D A A B B D,141,0.7,0.88,0.83,Jazz,0.89,legato,9
+F G G B D C F B,151,0.97,0.74,0.64,Jazz,0.7,legato,10
+G D A F A B C C B,193,0.72,0.73,0.94,Jazz,0.96,legato,7
+G D C E B F C D E A D B D,190,0.88,0.82,0.62,Jazz,0.73,tenuto,10
+B F A G C C G B E A D F D,86,0.24,0.07,0.28,Classical,0.24,staccato,4
+C B C G A B E E E A A G,146,0.99,0.84,0.82,Jazz,0.94,staccato,9
+D A F C D A,168,0.84,0.87,0.63,Jazz,0.91,legato,9
+A D F C B B F,143,0.75,0.96,0.98,Jazz,0.75,accented,8
+A C B G E E C F B D E A,66,0.3,0.01,0.19,Classical,0.27,accented,3
+B D B C B G,75,0.22,0.2,0.18,Classical,0.29,tenuto,4
+B D E B B F F G G A A C D G,78,0.27,0.13,0.46,Classical,0.45,accented,4
+C D E C A C D G C B C,191,0.99,0.93,0.65,Jazz,0.83,legato,9
+G D F C A D,63,0.14,0.27,0.38,Classical,0.4,staccato,2
+B A E D F G C G B D G C D,164,0.85,0.92,0.64,Jazz,0.66,staccato,9
+E E F C E B E A D,61,0.15,0.22,0.13,Classical,0.38,tenuto,2
+E F E C A E G,163,0.98,0.92,0.69,Jazz,0.61,tenuto,10
+D C B E E D G F F E A A,68,0.33,0.03,0.13,Classical,0.42,legato,1
+C B F A E B G C B G A,78,0.19,0.24,0.48,Classical,0.44,accented,1
+B D B C B D G A D B A B G B,67,0.17,0.15,0.19,Classical,0.5,staccato,1
+E D E D B C A B E F F,187,0.73,0.83,0.92,Jazz,0.9,staccato,10
+C F G A C G D C G D F A,62,0.31,0.1,0.39,Classical,0.22,legato,3
+E B A F G A C,174,0.96,0.71,0.95,Jazz,0.81,staccato,10
+G C A C E G A A,75,0.36,0.3,0.41,Classical,0.33,legato,3
+C F F E D,77,0.17,0.01,0.11,Classical,0.5,staccato,1
+C B F F E F,176,0.73,0.83,0.95,Jazz,0.98,staccato,9
+C D E A G G A B B C C E F,193,0.88,0.85,0.69,Jazz,0.67,legato,8
+A G G B C C F,198,0.82,0.93,0.88,Jazz,0.66,legato,10
+D F D C B C G E E D F B A,173,0.84,0.82,0.71,Jazz,0.79,accented,9
+G C D G A G E D E,144,0.71,0.86,0.98,Jazz,0.64,accented,10
+F C E E C G E G C G D F,93,0.26,0.26,0.39,Classical,0.36,tenuto,4
+D D E G A B B D F D A,177,0.76,0.96,0.98,Jazz,0.79,staccato,9
+B D F G E A E A B D C D,151,0.7,0.79,0.85,Jazz,0.99,tenuto,7
+E C F A C D A C,74,0.38,0.03,0.47,Classical,0.41,legato,2
+G F B G E C A B,77,0.36,0.29,0.49,Classical,0.42,tenuto,3
+G C B B B G G,70,0.3,0.13,0.21,Classical,0.5,tenuto,1
+F G G B G E F A E C G E,91,0.12,0.2,0.36,Classical,0.28,tenuto,1
+F D B F E F A C C G G B,197,0.97,0.77,0.69,Jazz,0.61,tenuto,7
+A B C A A B C A,66,0.29,0.04,0.11,Classical,0.48,accented,3
+D E G C G D A D A,95,0.27,0.07,0.16,Classical,0.4,tenuto,1
+E C C F C A B A A F,177,0.79,0.91,0.94,Jazz,0.91,accented,10
+G F D A B,149,0.93,0.98,0.63,Jazz,0.81,legato,7
+E G E E A,98,0.16,0.21,0.43,Classical,0.21,staccato,4
+A B E B B E F F,68,0.12,0.16,0.38,Classical,0.46,legato,2
+A F B F G C,81,0.24,0.19,0.31,Classical,0.42,staccato,3
+E F D A D E A G C E E,197,0.8,0.84,0.9,Jazz,0.95,accented,7
+B D G F G F F F A,94,0.17,0.13,0.18,Classical,0.45,accented,1
+D B D F A B D E,83,0.26,0.15,0.34,Classical,0.21,tenuto,2
+F A B D F A A D B G G A,71,0.22,0.14,0.43,Classical,0.27,staccato,2
+A C E C C F D E G G B,193,0.96,0.83,0.81,Jazz,0.74,staccato,8
+A D G D F A C C G F,71,0.14,0.29,0.28,Classical,0.27,accented,3
+F G C C F F B B A,151,0.91,0.75,0.67,Jazz,0.61,accented,7
+B E A G G,159,0.78,0.72,0.81,Jazz,0.97,tenuto,7
+C D G C B B,172,0.85,0.71,0.66,Jazz,0.99,accented,10
+D D F B D G C B,182,0.85,0.9,0.66,Jazz,0.61,accented,7
+E D A D D C D B C F E C A F,171,0.77,0.99,0.7,Jazz,0.86,staccato,9
+D A B C C C,158,0.98,0.95,0.87,Jazz,0.83,staccato,8
+A F A E A D D G C B,72,0.33,0.17,0.4,Classical,0.46,tenuto,1
+B B G E F G C C C C E F A D,150,0.81,0.79,0.86,Jazz,0.73,tenuto,7
+D A F G G D C F G D G B,147,0.9,0.89,0.79,Jazz,0.75,accented,8
+B E B B G F B C F,74,0.22,0.16,0.4,Classical,0.41,tenuto,3
+F A E G B F E D F,154,0.76,0.84,0.68,Jazz,0.67,legato,10
+B G B B B C D G D F F F A B,61,0.18,0.12,0.15,Classical,0.25,legato,3
+A F C D C B D D C,183,0.71,0.89,0.98,Jazz,0.84,staccato,8
+F F B D C D E,67,0.33,0.17,0.2,Classical,0.29,accented,4
+G C A G B E F B E D C,92,0.23,0.05,0.19,Classical,0.46,legato,1
+A G B C C E B F A E F D A D,196,0.85,1.0,0.65,Jazz,0.88,accented,9
+E A C B F,184,0.72,0.73,0.96,Jazz,0.68,staccato,10
+D E A F G D E A A D B F,199,0.72,0.94,0.69,Jazz,0.82,legato,8
+G G G B B C B D,76,0.4,0.13,0.23,Classical,0.37,legato,2
+F E A G F F C C A G F,75,0.1,0.09,0.49,Classical,0.34,legato,2
+G A F C B D,77,0.34,0.26,0.34,Classical,0.35,staccato,4
+D F D B A E A E B A F,80,0.2,0.07,0.3,Classical,0.45,staccato,2
+A A A E B F A C B G E D E D,71,0.38,0.03,0.43,Classical,0.31,tenuto,4
+F B A C A,73,0.39,0.19,0.43,Classical,0.24,accented,2
+F C B F G F,62,0.39,0.25,0.37,Classical,0.24,accented,1
+G E A D F B E B E G,91,0.28,0.28,0.45,Classical,0.28,tenuto,3
+B E C E G C F A A E B F C,69,0.16,0.15,0.4,Classical,0.39,accented,3
+B D B G F B A G E B,98,0.17,0.07,0.19,Classical,0.25,tenuto,4
+A A B G D B D B G,81,0.35,0.22,0.41,Classical,0.2,staccato,2
+C E C F E B G F,160,0.95,0.89,0.68,Jazz,0.63,accented,10
+C G F G A D G,192,0.85,0.75,0.73,Jazz,0.89,legato,10
+D D D F G,188,0.99,0.94,0.73,Jazz,0.88,accented,10
+G E G F C B G G C B E,194,0.9,0.97,0.85,Jazz,0.85,staccato,10
+E F B E B E F E,190,0.72,0.7,0.98,Jazz,0.9,tenuto,8
+B C C D B,64,0.26,0.25,0.13,Classical,0.33,legato,3
+D G F F E D,188,0.78,0.78,0.63,Jazz,0.98,legato,9
+D B C C E,192,0.98,0.86,0.85,Jazz,0.66,legato,8
+G E D A B,84,0.15,0.08,0.47,Classical,0.4,tenuto,3
+A B B F E A A E C A F G,151,0.98,0.78,0.9,Jazz,0.78,staccato,10
+F G A E G G C E B A E,61,0.14,0.22,0.43,Classical,0.26,tenuto,3
+C F G E C F E D D E C D G A,169,0.96,0.89,0.9,Jazz,0.66,tenuto,8
+D A F C A A C D G C F E E B,166,0.91,0.81,0.82,Jazz,0.81,tenuto,8
+E D G A G A B G D A,78,0.4,0.11,0.28,Classical,0.42,legato,4
+B F F A D A D E B F F E C B,79,0.22,0.26,0.3,Classical,0.42,legato,1
+G F A B C B C,161,0.91,0.92,0.99,Jazz,0.68,legato,10
+C A F F B,191,0.72,0.94,0.91,Jazz,0.89,tenuto,8
+F G D D E G E C A A A G A,145,1.0,0.92,0.9,Jazz,0.98,staccato,7
+F C G D G F A D F,184,0.93,0.72,0.94,Jazz,0.69,legato,7
+B F C F G A F D A A F B E,178,0.85,0.83,0.89,Jazz,0.91,tenuto,8
+F C G F E F D D E C,73,0.17,0.08,0.4,Classical,0.33,staccato,1
+B B G D D F A C,92,0.33,0.03,0.19,Classical,0.42,staccato,3
+C G F C G C C,80,0.18,0.2,0.18,Classical,0.37,legato,3
+F D E C B A,143,0.83,0.73,0.87,Jazz,0.82,staccato,10
+C D D D E G B A F B,173,0.72,0.84,0.79,Jazz,0.67,accented,8
+D B F A F A B G,69,0.39,0.24,0.3,Classical,0.3,tenuto,1
+C A E F C D,87,0.18,0.28,0.32,Classical,0.43,accented,1
+E F D F F C F,145,0.81,0.84,0.76,Jazz,0.64,staccato,7
+A F D B E G E E,147,0.94,0.82,0.97,Jazz,0.81,legato,8
+F A A A A E C F E,179,0.85,0.88,0.61,Jazz,0.75,legato,10
+F A D B E B E G,155,1.0,0.85,0.65,Jazz,0.89,staccato,8
+F A D A E F F C E D B F F,172,0.71,0.95,0.68,Jazz,0.75,staccato,9
+D A C G E F D C E B D D,163,0.85,0.95,0.73,Jazz,0.67,tenuto,7
+C F G D D E F,162,0.89,0.81,0.94,Jazz,0.79,tenuto,9
+F D C B A B B,145,0.96,0.77,0.93,Jazz,0.71,staccato,9
+E F G B D E C A E E B E E,196,0.79,0.9,0.98,Jazz,0.95,legato,9
+C C A D A B A C,97,0.17,0.11,0.15,Classical,0.32,tenuto,3
+E F B C F E B F A A G G F,62,0.33,0.24,0.11,Classical,0.49,accented,3
+C E A A C F E,169,0.71,0.87,0.71,Jazz,0.93,accented,7
+G A C A F E E A D G B,67,0.36,0.1,0.24,Classical,0.5,staccato,3
+F E C D C G B B F A F A B,187,0.95,0.88,0.65,Jazz,0.64,tenuto,7
+G E F B B F F F A F G E A,158,0.97,0.83,0.84,Jazz,0.85,accented,10
+C D C G F A D E E F,83,0.28,0.22,0.3,Classical,0.39,legato,2
+C G G A C A C A,196,0.8,0.84,0.68,Jazz,0.84,accented,7
+E A A C C G C C C G E E B B,159,0.73,0.8,0.92,Jazz,0.83,staccato,8
+F E F G G,152,0.9,0.71,0.78,Jazz,0.97,staccato,7
+A G B B C B F D D D F,92,0.35,0.29,0.43,Classical,0.2,legato,3
+E B C B D B G C D D E E G D,175,0.81,0.74,0.77,Jazz,0.9,legato,7
+E A D C C A F E E C,68,0.28,0.26,0.39,Classical,0.24,tenuto,2
+C A F G A E D F E G B C,154,0.71,0.74,0.82,Jazz,0.74,staccato,9
+B B E D E C A F F C B D F,89,0.23,0.24,0.43,Classical,0.46,staccato,3
+F E E B B E,143,0.71,0.93,0.98,Jazz,0.74,legato,8
+C B F C G D G A E E,188,0.73,0.95,0.81,Jazz,0.94,tenuto,10
+A E G B G A,143,0.73,0.76,0.97,Jazz,0.77,legato,9
+F C C G G E,197,0.73,0.99,0.73,Jazz,0.96,tenuto,10
+G A G E B E,76,0.22,0.1,0.32,Classical,0.25,tenuto,1
+F E B F E C F B G,93,0.18,0.06,0.12,Classical,0.3,tenuto,4
+A C D E G B G F G C G F,186,0.95,0.76,0.91,Jazz,0.89,legato,8
+E B F G C F C A D F,166,0.97,0.92,0.81,Jazz,0.95,legato,7
+D F A E C A B B E E C,190,0.84,0.99,0.79,Jazz,0.95,tenuto,9
+B G E B C F G C,76,0.36,0.29,0.26,Classical,0.45,staccato,3
+D A G A E E A D D A G,172,0.97,0.72,0.95,Jazz,0.78,accented,7
+D D C B A B E,61,0.2,0.22,0.31,Classical,0.44,staccato,3
+B C F E D B B C D A A F A,84,0.29,0.02,0.1,Classical,0.48,tenuto,4
+E A D C B D D,70,0.2,0.03,0.42,Classical,0.48,accented,2
+B E B A A B,97,0.12,0.02,0.26,Classical,0.29,tenuto,4
+E G E C C A B C B,88,0.27,0.25,0.32,Classical,0.27,tenuto,1
+F A F G B A,69,0.28,0.19,0.13,Classical,0.4,legato,2
+D D B E C F,143,0.74,0.93,0.71,Jazz,0.8,staccato,8
+B D C A G,196,0.7,0.85,0.62,Jazz,0.71,accented,8
+F D B E G E C A,168,0.98,0.95,0.65,Jazz,0.83,accented,8
+B D B B G G E G G C F E C,71,0.3,0.03,0.12,Classical,0.37,accented,4
+G A B F C,164,0.79,0.73,0.91,Jazz,0.86,tenuto,8
+G G F B D C,187,0.76,0.81,0.75,Jazz,0.62,staccato,7
+C B F D E F,70,0.32,0.19,0.42,Classical,0.43,legato,1
+G C C A A D G,80,0.3,0.14,0.33,Classical,0.23,accented,3
+A D E C E B A C,192,0.91,0.77,0.96,Jazz,0.94,accented,7
+B F B C F D F E,83,0.32,0.26,0.12,Classical,0.32,legato,1
+C C B D B F C A F,181,0.93,0.94,0.65,Jazz,0.71,accented,10
+B C G A E,95,0.26,0.26,0.37,Classical,0.36,accented,4
+F D F D C B G F D E B,62,0.31,0.28,0.34,Classical,0.34,accented,4
+D E G E E G G F B B F E E,81,0.21,0.07,0.18,Classical,0.24,staccato,2
+D C D G F F,186,0.98,0.79,0.79,Jazz,0.96,staccato,7
+G A G A A A A A D A D A G B,195,0.74,0.99,0.81,Jazz,0.7,legato,7
+E B F F A C,169,0.96,0.84,0.96,Jazz,0.87,accented,7
+C D E B B A A D D,94,0.25,0.12,0.48,Classical,0.36,legato,4
+B G D A F B,88,0.37,0.28,0.48,Classical,0.36,legato,2
+G D F G F F D B E G D F D,182,0.9,0.75,0.83,Jazz,0.91,tenuto,8
+F C A B E D E C C G B C E F,86,0.18,0.07,0.26,Classical,0.47,accented,1
+G F G E D F C D,169,0.98,0.99,0.83,Jazz,0.74,staccato,8
+D C C A D G C G F,85,0.38,0.03,0.3,Classical,0.27,staccato,1
+B B B D G G A F B D F,70,0.27,0.13,0.23,Classical,0.45,tenuto,1
+E F D B E G C E B E B G F,88,0.18,0.09,0.34,Classical,0.21,legato,2
+F B G G B A G A C C G C,163,0.81,0.95,0.81,Jazz,0.79,accented,7
+E E A B F F F A,65,0.12,0.29,0.19,Classical,0.29,tenuto,1
+C E E A C A E B A,175,0.92,0.95,0.77,Jazz,0.72,accented,8
+B D D E D B A C C E D,155,0.93,0.82,0.84,Jazz,0.86,legato,9
+C B C E F,156,0.88,0.79,0.89,Jazz,0.9,staccato,8
+D B G A C C D E C G C,163,0.75,0.75,0.64,Jazz,0.92,staccato,9
+C C E D B F F D C E E,65,0.3,0.05,0.15,Classical,0.43,accented,4
+A C C C E G C,179,0.94,0.88,0.94,Jazz,0.64,staccato,10
+C F B F F B D A E C G B A B,155,0.96,0.75,0.92,Jazz,0.82,tenuto,10
+F A G E G,75,0.39,0.19,0.2,Classical,0.25,tenuto,1
+A D C E A,76,0.38,0.13,0.45,Classical,0.38,staccato,4
+A B E A G F G D B D C,141,0.76,0.81,0.99,Jazz,0.91,staccato,9
+G D D F C C E C F B E E D,85,0.24,0.29,0.14,Classical,0.36,legato,4
+B E G B A F E C A F F,174,0.78,0.79,0.86,Jazz,0.99,tenuto,9
+C C A C E F E F D G F C E D,94,0.29,0.08,0.11,Classical,0.49,staccato,3
+A C G F C C,74,0.16,0.28,0.1,Classical,0.43,staccato,4
+A A C D D E A D E F E G B C,66,0.18,0.14,0.48,Classical,0.32,accented,1
+E C C D D,154,0.95,0.85,0.78,Jazz,1.0,accented,10
+C A G E D,179,0.9,0.95,0.62,Jazz,0.96,accented,10
+D D A B E F E B G A E,189,0.92,0.88,0.87,Jazz,0.63,legato,10
+G A E C B C F F C A G C D,60,0.18,0.3,0.22,Classical,0.43,accented,1
+D F E G B F D D,160,0.82,0.96,0.86,Jazz,0.93,tenuto,10
+F F B C B E A A D C,70,0.28,0.06,0.34,Classical,0.32,staccato,3
+E G B F E E F G C F F,97,0.13,0.15,0.41,Classical,0.48,accented,2
+G B A B G F A D C D D B C,195,0.87,0.78,0.9,Jazz,0.63,staccato,10
+B C F B E A C B A C G B G B,148,0.72,0.95,0.74,Jazz,0.81,staccato,7
+A A A C A C,82,0.23,0.22,0.45,Classical,0.36,legato,4
+C D F E A B,171,0.97,0.77,0.74,Jazz,0.64,tenuto,10
+B C A C E E D B D C G D D,193,0.78,0.8,0.9,Jazz,0.83,tenuto,9
+D C B G G D C E B D C,193,0.87,0.71,0.98,Jazz,0.88,tenuto,7
+E D F C A F C C G,140,0.71,0.94,0.63,Jazz,0.79,staccato,9
+E D C G B E E,75,0.16,0.04,0.21,Classical,0.36,staccato,1
+A F B C F B F F C C,89,0.29,0.0,0.21,Classical,0.26,staccato,4
+E E A A E B A,61,0.25,0.3,0.19,Classical,0.48,accented,2
+A C C F B F,199,0.92,0.9,0.88,Jazz,0.6,legato,9
+D F C E G E F G E B F,195,0.86,0.72,0.91,Jazz,0.83,staccato,7
+F D G G A A D F D G G E A E,167,0.82,0.75,0.7,Jazz,0.84,staccato,7
+D D F E D B D A C A A C B E,61,0.23,0.27,0.3,Classical,0.26,legato,1
+B A D B G B B F,169,0.77,0.86,0.93,Jazz,0.79,accented,8
+C G B A A G G E B G F A,194,0.76,0.73,0.88,Jazz,0.75,legato,10
+G A D D E C A G A E F F,65,0.23,0.06,0.31,Classical,0.42,tenuto,3
+E F E E G,170,0.94,0.9,0.6,Jazz,0.79,tenuto,9
+D C F B B E D E E G G G,70,0.1,0.02,0.22,Classical,0.2,legato,3
+F E B E A D B F G B E G E,164,0.72,0.89,0.89,Jazz,0.87,staccato,7
+E B A D B E,63,0.36,0.14,0.48,Classical,0.35,staccato,4
+C B F C B F A,64,0.12,0.19,0.49,Classical,0.22,legato,2
+A F A A E F D A G G D G,76,0.35,0.05,0.11,Classical,0.43,staccato,3
+G D A C F F B A,61,0.38,0.17,0.34,Classical,0.31,legato,2
+B C E E F G D C B B B C,146,0.85,0.99,0.87,Jazz,0.75,accented,9
+C D A G E,170,0.93,0.74,0.74,Jazz,0.77,legato,10
+D F B G F E G A C F B E,173,0.72,0.76,0.69,Jazz,0.79,legato,8
+G D A F B D A B,67,0.17,0.01,0.43,Classical,0.31,accented,4
+A D A E F F A B C,195,0.72,0.85,0.72,Jazz,0.83,staccato,10
+G C D E F C B D B B,170,0.79,0.95,0.62,Jazz,0.77,tenuto,7
+G C B F F A,178,0.87,0.93,0.98,Jazz,0.61,tenuto,7
+A G G C C G A E G C F D A,66,0.14,0.24,0.15,Classical,0.41,tenuto,3
+F G A E F E G A D A,63,0.39,0.28,0.4,Classical,0.28,accented,3
+E E F C E B G B G A F C B C,177,0.99,0.87,0.66,Jazz,0.75,tenuto,9
+D C F F G C A F C C B G C D,80,0.36,0.07,0.21,Classical,0.2,accented,3
+G C F C G B D A D B C,86,0.11,0.09,0.18,Classical,0.27,legato,3
+B C E F B C F D F,152,0.93,0.82,0.93,Jazz,0.67,tenuto,7
+F E E D C,162,0.89,0.78,0.94,Jazz,0.97,accented,9
+E D A E E,151,0.92,0.73,0.84,Jazz,0.71,tenuto,8
+A A D A G G E A C C E E,170,0.93,0.77,0.87,Jazz,0.83,tenuto,9
+E A F D A B G E F F,80,0.39,0.2,0.47,Classical,0.28,legato,1
+D F E A E F C,95,0.39,0.0,0.39,Classical,0.41,legato,3
+B F B B A G C B D E D A A,99,0.26,0.3,0.48,Classical,0.34,legato,2
+E C B E F C G F D B D B B D,165,0.89,0.78,0.67,Jazz,0.72,accented,9
+D G C F C F A,82,0.19,0.09,0.14,Classical,0.33,staccato,2
+G C D G A C E F B B F E D,92,0.14,0.2,0.48,Classical,0.24,staccato,3
+C B E G G D G G,94,0.27,0.2,0.46,Classical,0.32,tenuto,1
+F E A E F,195,0.73,0.88,0.69,Jazz,0.96,accented,8
+A C B B D G B D B B F C F C,98,0.15,0.17,0.22,Classical,0.48,tenuto,2
+B C A A E G A B C,99,0.4,0.17,0.16,Classical,0.41,staccato,2
+G B A G E G C B G E F A,85,0.15,0.25,0.24,Classical,0.47,staccato,3
+D F C C A A,82,0.26,0.01,0.29,Classical,0.32,staccato,2
+E F F E D F G,183,0.73,0.88,0.98,Jazz,0.86,staccato,7
+B B A F E F A F G,146,0.78,0.73,0.74,Jazz,0.77,legato,8
+B G D B F E B D G C E A D,91,0.36,0.17,0.19,Classical,0.35,legato,3
+A A D G A F F G B,64,0.33,0.12,0.28,Classical,0.47,legato,3
+E B E D E E C F B F C C,77,0.17,0.16,0.21,Classical,0.47,tenuto,2
+E G E D E C F F B A C,171,0.9,0.94,0.98,Jazz,0.76,legato,10
+B A C F D G B C,198,0.98,0.75,0.85,Jazz,0.69,legato,9
+E E E G G A G B B C A D F C,89,0.13,0.0,0.36,Classical,0.38,legato,2
+C F E B B D F F G F,70,0.23,0.0,0.44,Classical,0.42,tenuto,4
+A B F F G A E C B G C,61,0.12,0.16,0.33,Classical,0.43,accented,3
+A B A D B G F F G,80,0.13,0.03,0.18,Classical,0.22,staccato,3
+E B F G F C A B F,142,0.85,0.91,0.82,Jazz,0.69,legato,7
+G E A A G F,91,0.3,0.02,0.11,Classical,0.32,legato,3
+F C F D D G F B A E G A D,95,0.14,0.03,0.36,Classical,0.46,accented,3
+A B E C G G B E B G D E F D,183,0.72,1.0,0.66,Jazz,1.0,legato,9
+C E B G F B D B D F B C,83,0.27,0.26,0.18,Classical,0.48,staccato,3
+F F E D E D E E G E F E,167,0.76,0.9,0.91,Jazz,0.92,legato,8
+F C G D F D C G C A,188,0.98,0.93,0.6,Jazz,0.6,legato,10
+D D C D F C F D C D C D F,176,0.9,0.76,0.65,Jazz,0.88,tenuto,9
+A D G B F G F F G B G D A,61,0.23,0.16,0.17,Classical,0.29,legato,3
+G F A A B G F C,157,0.74,0.94,0.95,Jazz,0.66,accented,8
+F G E A B B A A F,184,0.9,0.98,0.72,Jazz,0.6,accented,9
+A B F D G G E F B E A B E,184,0.95,0.74,0.65,Jazz,0.93,staccato,7
+G E F E G C G A B C B A,170,0.8,0.87,0.66,Jazz,0.64,legato,10
+B A E G A D E F A E C,144,0.82,0.77,0.64,Jazz,0.73,tenuto,9
+E F E G E,60,0.22,0.2,0.37,Classical,0.29,accented,3
+A F F B G G A E E F D D E,79,0.31,0.23,0.45,Classical,0.35,legato,2
+A E D D E E A D E E A,182,0.78,0.93,0.86,Jazz,0.93,legato,9
+B B E B G F C F D A,97,0.3,0.05,0.49,Classical,0.36,legato,4
+C F A F E C B A D E,96,0.11,0.09,0.12,Classical,0.43,accented,2
+G E C F A A E A F C,82,0.34,0.1,0.33,Classical,0.3,tenuto,1
+E B G A F D A B C D B A C D,89,0.38,0.26,0.28,Classical,0.5,staccato,2
+C F G F D,149,0.84,0.88,0.83,Jazz,0.76,accented,10
+G E F D F E E,143,0.76,0.72,0.82,Jazz,0.84,tenuto,7
+G C B A D B C F,73,0.14,0.05,0.45,Classical,0.37,legato,3
+G C B D D B D G A A F,81,0.24,0.19,0.43,Classical,0.44,accented,1
+D G F A A,81,0.24,0.13,0.5,Classical,0.2,tenuto,2
+F B G F A D,148,0.96,0.7,0.69,Jazz,0.83,tenuto,7
+E F E D F C D G A D F B A D,182,0.84,0.93,0.96,Jazz,0.93,staccato,9
+B C C D G A G,196,0.7,0.77,0.95,Jazz,0.67,tenuto,10
+E D F G B E A,181,0.79,0.95,0.82,Jazz,0.75,accented,9
+E G E G B G E C,177,0.85,0.84,0.75,Jazz,0.94,accented,10
+C G F C D E A C C D F C,72,0.13,0.28,0.41,Classical,0.45,staccato,2
+E C D A G E A F D,85,0.33,0.2,0.17,Classical,0.22,tenuto,2
+F A C D E,87,0.29,0.12,0.3,Classical,0.32,legato,4
+A D B D D D B G,65,0.32,0.09,0.26,Classical,0.27,legato,1
+G D A A A G F C C E E,151,0.72,0.78,0.74,Jazz,0.91,tenuto,9
+E F E F G,82,0.11,0.06,0.42,Classical,0.28,legato,4
+F A A F E F G A F B B,176,0.91,0.74,0.77,Jazz,0.82,legato,7
+E E B A G E D B B C G,165,0.97,1.0,0.68,Jazz,0.74,staccato,10
+B D F E A E C G G C B G D G,162,0.79,0.77,0.63,Jazz,0.93,staccato,9
+D D C A E C G A A G E A D,162,0.8,0.97,0.62,Jazz,0.88,accented,8
+G E A C F C G C F A E D,194,0.87,0.72,0.61,Jazz,0.89,staccato,10
+D E C D F,93,0.29,0.24,0.34,Classical,0.29,accented,1
+E B B D D A C F D F F G C,157,0.79,0.87,0.84,Jazz,0.77,tenuto,10
+C F G B G F B,143,0.89,0.9,0.92,Jazz,0.97,legato,10
+E B A C A G E E G G D G,141,0.94,0.71,0.89,Jazz,0.68,accented,7
+F B B B G B G A D E,72,0.3,0.07,0.4,Classical,0.43,staccato,2
+G D B F D B A E D E D E A,170,0.91,0.99,0.76,Jazz,0.65,accented,8
+C F B C F B E B A C E A,64,0.17,0.12,0.21,Classical,0.26,accented,4
+F F E D C B,169,0.8,0.72,0.79,Jazz,0.64,staccato,10
+G A C B C A E D B E,146,0.96,0.93,0.66,Jazz,0.88,legato,9
+B A E E F A E B C G,87,0.34,0.26,0.15,Classical,0.49,staccato,1
+E C E A B F B C E E D,147,0.9,0.78,0.95,Jazz,0.67,staccato,10
+E F B A E F A B G,189,0.82,0.87,0.72,Jazz,0.79,staccato,10
+B B A E B D,170,0.96,0.92,0.65,Jazz,0.76,accented,8
+C G C D A B F A,147,0.91,0.89,0.95,Jazz,0.65,staccato,10
+A E A D C G A C A G,173,0.75,0.84,0.61,Jazz,0.65,accented,7
+D B D F G,192,0.95,0.97,0.94,Jazz,0.87,tenuto,9
+C G C G D C D,89,0.28,0.3,0.27,Classical,0.48,staccato,4
+D B C B C,175,0.85,0.78,0.93,Jazz,0.9,staccato,9
+C B F F A A D B D D C G D A,63,0.25,0.1,0.25,Classical,0.39,staccato,4
+A D D D F E B,176,0.91,0.94,0.95,Jazz,0.91,accented,8
+E G G D A C,66,0.33,0.07,0.32,Classical,0.5,tenuto,4
+C A C C B B E A B C,151,0.99,0.74,0.61,Jazz,0.96,tenuto,9
+D D C B A D B D C A A B C,94,0.21,0.13,0.49,Classical,0.44,tenuto,3
+F G G A G,81,0.32,0.09,0.23,Classical,0.21,staccato,2
+F C F D E C C E B B F G B F,140,0.77,0.96,0.67,Jazz,0.94,tenuto,10
+G F A A C,63,0.33,0.13,0.34,Classical,0.41,accented,2
+B D G B B F E D C B F,193,0.74,0.82,0.92,Jazz,0.69,staccato,7
+B A G D E B E B G D,166,0.98,0.74,0.91,Jazz,0.64,staccato,9
+C G A F A B D B D D A F G,180,0.98,0.97,0.85,Jazz,0.92,legato,9
+C B A E F C A E D D D B,76,0.23,0.29,0.36,Classical,0.37,accented,4
+E D C G E,66,0.22,0.06,0.26,Classical,0.22,staccato,2
+F A C F C C G D A D E G G,83,0.14,0.09,0.14,Classical,0.47,legato,2
+C C A C G B,168,0.87,0.86,0.68,Jazz,0.67,accented,7
+B E D F D C D D A,79,0.27,0.17,0.12,Classical,0.29,accented,3
+F C B E E,157,0.95,0.76,0.97,Jazz,0.82,staccato,10
+G A A C C C D A,165,0.81,0.94,0.98,Jazz,0.85,accented,8
+D A B C D C G F B E F F G D,67,0.32,0.11,0.35,Classical,0.26,tenuto,1
+A D F D G F F D D C B B,73,0.34,0.09,0.48,Classical,0.36,staccato,2
+F D F A E D F G A A G,156,0.95,0.87,0.66,Jazz,0.89,accented,9
+E A F E G E G B E G E,81,0.13,0.25,0.35,Classical,0.3,tenuto,4
+C D G G C E A D G E,62,0.15,0.21,0.31,Classical,0.39,tenuto,1
+C C E A B E C F B F D G D D,73,0.31,0.06,0.14,Classical,0.36,staccato,2
+G E E B C B F C D D E F,63,0.27,0.04,0.15,Classical,0.42,staccato,2
+D G A G F D A B F B,69,0.34,0.08,0.41,Classical,0.32,tenuto,1
+A D A C E D A E D G A,140,0.92,0.95,0.94,Jazz,0.73,staccato,8
+E D A C F D D D C E B D C F,178,0.85,0.83,0.63,Jazz,0.64,accented,10
+G D F E E,82,0.14,0.01,0.28,Classical,0.45,legato,2
+B F C E D D D F C B G C F D,193,0.9,0.81,0.85,Jazz,0.95,tenuto,7
+D G C D C G D A A G E G,96,0.19,0.06,0.21,Classical,0.25,tenuto,4
+G G A F D B,99,0.27,0.15,0.14,Classical,0.2,staccato,4
+G G E D F G C G A,165,0.96,0.8,0.61,Jazz,0.9,legato,7
+G A C F E F D G,181,0.84,0.9,0.76,Jazz,0.72,staccato,9
+E A G B F B G D C F F,168,0.84,0.78,0.78,Jazz,0.94,legato,7
+E G D A D G B D G D A E,187,0.71,0.85,0.76,Jazz,0.85,legato,10
+E C B A B G G E A E D F A F,63,0.29,0.06,0.35,Classical,0.48,tenuto,3
+G G D E E A B C B D C A F,75,0.32,0.29,0.25,Classical,0.44,staccato,3
+C B D C E E E A D A B D C A,184,0.77,0.79,0.97,Jazz,0.69,legato,8
+B A B B B B E E D B C F,161,0.72,0.78,0.83,Jazz,0.7,legato,7
+A C A D C D B,72,0.36,0.14,0.29,Classical,0.32,accented,4
+G F B B F G G B C D,151,0.86,0.83,0.95,Jazz,0.68,staccato,9
+G F B C F G F,158,0.79,0.76,0.65,Jazz,0.72,tenuto,10
+D D A E F E G C F C B A G A,61,0.2,0.3,0.29,Classical,0.25,staccato,1
+E B E F D C G A C A,148,0.71,0.71,0.68,Jazz,0.77,staccato,10
+E G F B A B F F A A C F G G,188,1.0,0.78,0.8,Jazz,0.96,legato,9
+E C E C B G A G B,145,0.99,0.95,0.88,Jazz,0.84,accented,8
+B C C G D,93,0.19,0.29,0.48,Classical,0.3,tenuto,1
+B A F E C G,195,0.73,0.75,0.98,Jazz,0.82,tenuto,7
+G C F E A G D D,66,0.26,0.12,0.17,Classical,0.49,staccato,1
+B F F G E A E E G F F C G,151,0.74,0.96,0.93,Jazz,0.61,staccato,7
+A E F D E B,140,0.77,0.74,0.67,Jazz,0.67,staccato,8
+E B C E C A B E E D,157,0.96,0.87,0.89,Jazz,0.75,staccato,8
+B B F G A B F B C C,87,0.31,0.25,0.23,Classical,0.47,tenuto,2
+D D D B A F D C F B A,170,0.85,0.8,0.68,Jazz,0.72,staccato,10
+E A D F B A A D G D E E A A,190,0.88,0.73,0.87,Jazz,0.63,legato,8
+D B C F A E G D,142,0.72,0.85,0.69,Jazz,0.7,staccato,8
+C G A E B F C G,152,0.81,0.82,0.99,Jazz,0.98,accented,9
+D C G F D F F E E D A B E,73,0.1,0.19,0.17,Classical,0.27,tenuto,1
+C G G F G D C C A G E E G,174,0.94,1.0,0.96,Jazz,0.94,legato,7
+G D A C B F C D D C F,146,0.75,0.86,0.89,Jazz,0.78,tenuto,9
+A F C B F C,156,0.84,0.75,0.72,Jazz,0.85,staccato,8
+A G G A E B D B D E,96,0.33,0.08,0.42,Classical,0.28,accented,2
+E G B F G B G F G E A D G,77,0.17,0.03,0.33,Classical,0.35,tenuto,2
+B D B E C G A G D,66,0.14,0.08,0.25,Classical,0.48,tenuto,2
+E E C G B B A A D E F E B D,143,0.84,0.94,0.84,Jazz,0.86,tenuto,8
+B E D D A F G,174,0.86,0.78,0.91,Jazz,0.9,accented,10
+A G C B A C E D,64,0.36,0.14,0.41,Classical,0.48,staccato,2
+A B E C G E F B B,85,0.3,0.2,0.39,Classical,0.28,staccato,4
+A C E C G B A G E A,75,0.24,0.02,0.37,Classical,0.45,tenuto,2
+B A D D G A F F G A G A B,195,0.71,0.95,0.78,Jazz,0.74,tenuto,10
+C C C B E,179,0.74,0.86,0.64,Jazz,0.68,accented,7
+D B D F C E D A D,165,0.83,0.78,0.94,Jazz,0.89,staccato,7
+A G D A G D D,192,0.89,0.72,0.81,Jazz,0.74,legato,7
+C C E C G,82,0.34,0.2,0.3,Classical,0.49,accented,4
+G C B D E F F E C E A B B C,169,0.76,0.94,0.91,Jazz,0.69,legato,10
+D B C D D B,140,0.93,0.79,0.78,Jazz,0.76,tenuto,8
+C B B F F D,178,0.97,0.78,0.96,Jazz,0.64,staccato,9
+C B C D E C G E,91,0.3,0.09,0.18,Classical,0.29,legato,2
+D A D G F F B B B G A D G,96,0.13,0.05,0.47,Classical,0.45,staccato,2
+E D B D B,90,0.14,0.13,0.24,Classical,0.26,tenuto,4
+A B F E G C D D D E C,61,0.13,0.23,0.46,Classical,0.31,staccato,4
+A C B A D G,181,0.92,0.78,0.63,Jazz,0.71,tenuto,7
+E D A D A G D,143,0.89,0.74,0.93,Jazz,0.69,legato,8
+F F G F D,79,0.35,0.3,0.18,Classical,0.28,accented,2
+F G E D C G,193,1.0,0.8,0.62,Jazz,0.89,legato,9
+B B C D G A C,165,0.82,0.83,0.81,Jazz,0.88,accented,9
+F D E B C D G A B B A A B E,90,0.27,0.28,0.3,Classical,0.45,staccato,2
+F C F D E B D D D G F F A F,165,0.89,0.96,0.74,Jazz,0.76,legato,7
+B C E F C E G E B E B E D,198,0.83,0.8,0.67,Jazz,0.85,tenuto,8
+E C B B B D F G D,78,0.26,0.0,0.27,Classical,0.42,accented,3
+C E D D G A D G B C D,144,0.87,0.88,0.9,Jazz,0.61,accented,9
+E C F D C B,188,0.87,0.98,0.92,Jazz,0.78,legato,10
+E B B D C G G C D G,197,0.97,0.8,0.98,Jazz,0.81,tenuto,9
+A E B D E A B,148,0.75,0.82,0.97,Jazz,0.88,accented,8
+A F G C E F B G D F G C D,78,0.13,0.29,0.17,Classical,0.39,staccato,3
+A B F B D C E,155,1.0,0.82,0.89,Jazz,0.87,accented,8
+D G E D A C C G E A D D,91,0.2,0.1,0.1,Classical,0.4,staccato,3
+F G C B E D F E,82,0.14,0.03,0.44,Classical,0.24,accented,3
+E E C D B C B A A,151,0.77,0.86,0.99,Jazz,0.66,staccato,7
+D B G G D G F,167,0.86,0.85,0.7,Jazz,0.88,staccato,9
+A C C E C C E G G E F C C E,168,0.91,0.95,0.87,Jazz,0.65,tenuto,7
+F B G A C D F F D,89,0.12,0.19,0.2,Classical,0.44,accented,3
+D B D G F E D B F C B G A,72,0.36,0.26,0.14,Classical,0.23,accented,4
+E D D G B G A B C C C,149,0.96,0.74,0.95,Jazz,0.84,staccato,10
+B G D B A A C B D,162,0.85,0.99,0.81,Jazz,0.76,staccato,9
+F C F D D G,171,0.85,0.87,0.7,Jazz,0.92,tenuto,7
+D A F E C G D,155,0.75,0.84,0.72,Jazz,0.61,tenuto,10
+G A E F A B C B C,76,0.16,0.15,0.21,Classical,0.42,staccato,1
+B E B G D C A F D G B A E C,93,0.28,0.14,0.43,Classical,0.4,tenuto,3
+A D A E A G F E,77,0.14,0.27,0.3,Classical,0.34,tenuto,4
+G B G D E D F D F,150,0.94,0.94,0.8,Jazz,0.72,tenuto,10
+D E G E G D B A D A A D,63,0.31,0.03,0.44,Classical,0.36,tenuto,4
+C G D E B E A G F F F,174,0.75,0.9,0.67,Jazz,0.89,accented,10
+G G D D C E C,82,0.21,0.08,0.3,Classical,0.32,accented,3
+D B B G C B,182,0.75,0.97,0.6,Jazz,0.95,legato,10
+G A D B B E,73,0.11,0.24,0.42,Classical,0.29,legato,2
+B G D E A D E F G D F,83,0.17,0.25,0.18,Classical,0.22,tenuto,4
+E F G C C D A B,73,0.22,0.02,0.3,Classical,0.24,tenuto,4
+F B A G D A F D D F C,165,0.75,0.94,0.88,Jazz,0.68,tenuto,8
+E B B B G B A D D E D C,87,0.1,0.15,0.25,Classical,0.49,accented,3
+B B B E D B F,157,0.75,0.76,0.6,Jazz,0.64,tenuto,7
+E G C D E D F A A E,167,0.9,0.95,0.69,Jazz,0.65,tenuto,8
+F B G A F C,88,0.38,0.2,0.37,Classical,0.34,tenuto,2
+G C A C D D C B E D B B,99,0.34,0.15,0.12,Classical,0.32,staccato,2
+E B E E C A A A G E,79,0.31,0.09,0.37,Classical,0.41,accented,2
+G C C F C G G G D G,93,0.26,0.24,0.24,Classical,0.36,staccato,4
+D C C C E E F D C C C C,65,0.29,0.15,0.32,Classical,0.31,tenuto,2
+F G A F E G F B A E,95,0.25,0.07,0.4,Classical,0.25,tenuto,4
+F B E B B D A D C C D,75,0.36,0.12,0.38,Classical,0.28,staccato,4
+F F E B B B,194,0.76,0.95,0.96,Jazz,0.82,staccato,9
+G G B G D E A G G F E,71,0.28,0.06,0.34,Classical,0.4,staccato,1
+B D A A C F E C A,174,0.97,0.92,0.8,Jazz,1.0,staccato,9
+E A G D F,71,0.18,0.15,0.23,Classical,0.33,accented,2
+D B F F F B C B,155,0.97,0.8,0.73,Jazz,0.8,staccato,7
+F E F E D A A C A G D C A D,181,0.97,0.93,0.89,Jazz,0.92,accented,8
+G B C D E G A A,90,0.38,0.26,0.31,Classical,0.43,legato,3
+C B E A F D D B D C,67,0.32,0.01,0.34,Classical,0.36,legato,3
+D C F F A C E D,82,0.37,0.06,0.35,Classical,0.32,tenuto,2
+D E A A E C A B D F G,77,0.36,0.11,0.2,Classical,0.48,staccato,3
+B A D F E B C,99,0.26,0.04,0.34,Classical,0.34,staccato,3
+B C B B D C G A B C B D,69,0.31,0.07,0.26,Classical,0.33,accented,4
+D G B C F D B,148,0.73,0.94,0.91,Jazz,0.97,tenuto,9
+B F E G D G,168,0.77,0.95,0.89,Jazz,0.99,accented,9
+D C A E A G D B C,152,0.97,0.92,0.89,Jazz,0.63,tenuto,10
+C G G F A,145,0.85,0.72,0.89,Jazz,0.85,tenuto,8
+C G G F C,164,0.91,0.9,0.7,Jazz,0.9,accented,9
+D G C A G C D B A,157,0.71,0.79,0.82,Jazz,0.6,staccato,10
+B F C A F C G A A F G,95,0.35,0.04,0.36,Classical,0.3,accented,2
+A A C E G C,83,0.25,0.2,0.47,Classical,0.46,staccato,2
+A E B A F,72,0.34,0.14,0.22,Classical,0.32,accented,3
+C D D D E F A F F E B B E,88,0.37,0.13,0.32,Classical,0.48,legato,4
+E A G A A E D C F A F D F A,184,0.72,0.9,0.81,Jazz,0.87,tenuto,7
+C B B G C D F D A B E E B A,98,0.23,0.25,0.32,Classical,0.48,tenuto,1
+B B D D F C,70,0.22,0.27,0.46,Classical,0.41,accented,2
+D C E D G,99,0.28,0.16,0.16,Classical,0.22,accented,1
+A F G E F,162,0.79,0.72,0.97,Jazz,0.76,tenuto,7
+C E E E E,152,0.88,0.86,0.95,Jazz,0.62,staccato,8
+E D A F B D A D D E C G D D,156,0.7,0.81,0.74,Jazz,0.82,legato,10
+C C F G E,169,0.71,0.7,0.69,Jazz,0.76,accented,8
+C A E A B B G C E G B,99,0.2,0.15,0.28,Classical,0.27,tenuto,2
+D A B F F,96,0.11,0.17,0.41,Classical,0.21,legato,1
+G E D C D E,196,0.82,0.75,0.87,Jazz,0.88,staccato,7
+C G C D A C B,94,0.36,0.14,0.5,Classical,0.4,tenuto,4
+C E F A G,82,0.39,0.05,0.17,Classical,0.47,tenuto,1
+F F A A F E A D G,88,0.27,0.16,0.34,Classical,0.28,staccato,4
+F G F D B C D F,157,0.88,0.74,0.77,Jazz,0.82,legato,9
+B C F B B G E C C,92,0.27,0.25,0.22,Classical,0.32,legato,1
+B C D G G,153,0.73,0.77,0.79,Jazz,0.77,tenuto,9
+C F F A D C E C A,64,0.13,0.02,0.37,Classical,0.44,tenuto,2
+D F C G D G,69,0.38,0.23,0.4,Classical,0.27,tenuto,2
+E F F G D C D D D,183,0.98,0.97,0.66,Jazz,0.75,legato,9
+D B B C E G E C,68,0.2,0.25,0.22,Classical,0.35,legato,2
+A C E B D D C F B B G C,168,0.89,0.78,0.96,Jazz,0.85,legato,8
+D E C D A A D F G C,75,0.15,0.08,0.27,Classical,0.42,staccato,4
+E D E G C,149,0.8,0.84,0.98,Jazz,0.97,tenuto,8
+D D A C B G E F B E E F B A,157,0.95,0.93,0.79,Jazz,0.64,staccato,10
+E G B A E F F E,76,0.34,0.11,0.46,Classical,0.22,accented,4
+E G G C F F C G,97,0.22,0.28,0.12,Classical,0.26,accented,4
+G G D F G,85,0.2,0.03,0.27,Classical,0.24,legato,3
+C A A G A,81,0.19,0.18,0.32,Classical,0.2,tenuto,3
+A E G C B A E C,187,0.94,0.77,0.96,Jazz,0.64,tenuto,7
+G A B B B,92,0.39,0.28,0.45,Classical,0.33,accented,3
+F A C E D A F C C A C D C,97,0.29,0.25,0.22,Classical,0.25,tenuto,2
+A E A A A,194,0.71,0.94,0.75,Jazz,0.94,accented,7
+G B E C G,77,0.37,0.1,0.35,Classical,0.21,tenuto,3
+B D D B B E G C G F E E F,186,0.7,0.77,0.68,Jazz,0.7,staccato,8
+C F E C D F F A,95,0.35,0.29,0.42,Classical,0.38,staccato,1
+C F G C E C A D,183,0.96,0.98,1.0,Jazz,0.66,legato,9
+G G C E E B C A A D C D,164,0.91,0.94,0.92,Jazz,0.65,legato,9
+B B B E D D E D E B C F,60,0.22,0.14,0.11,Classical,0.29,tenuto,4
+C D C B B,73,0.12,0.15,0.17,Classical,0.37,accented,4
+B D C E F C F F C C,74,0.24,0.09,0.11,Classical,0.38,tenuto,3
+F G A F B D A F B B,69,0.28,0.25,0.12,Classical,0.27,tenuto,1
+E B G F G F,69,0.26,0.29,0.39,Classical,0.26,accented,3
+E D D A C A C C A D,148,0.7,0.91,0.65,Jazz,0.91,tenuto,10
+E C G C B B C G D E E C G B,66,0.37,0.17,0.31,Classical,0.43,accented,2
+F E C F B,91,0.29,0.19,0.46,Classical,0.35,staccato,1
+G F D A D D F G B E C E G,93,0.18,0.25,0.31,Classical,0.34,accented,4
+G E D E D G F,145,0.93,0.78,0.96,Jazz,0.93,legato,9
+D C B E B D C C,77,0.16,0.15,0.19,Classical,0.32,staccato,1
+E B F C G E B A D E B,85,0.37,0.03,0.4,Classical,0.43,legato,4
+E B F D B D C B G A A,149,0.72,0.97,0.72,Jazz,0.8,staccato,9
+A F G C D F C A D E C G B F,86,0.27,0.21,0.48,Classical,0.47,legato,1
+B D A B F D E G A A E B B,198,0.8,0.84,0.85,Jazz,0.95,tenuto,8
+E A C F B D G G C E E A C A,60,0.34,0.26,0.47,Classical,0.28,legato,2
+G D F D B D D D C A G F G C,161,0.94,0.72,0.68,Jazz,0.75,staccato,8
+A C C C B C F G A C C C C,172,0.87,0.72,0.66,Jazz,0.85,accented,9
+F A F G C,62,0.15,0.15,0.25,Classical,0.39,staccato,4
+B C E B F A G A A D C C A F,79,0.18,0.21,0.29,Classical,0.32,staccato,1
+B E F A B C E G E G G A G D,84,0.22,0.06,0.43,Classical,0.42,accented,1
+A B B C G E A E C A,143,0.78,0.9,0.81,Jazz,0.98,legato,10
+D C F E D C G D A,182,0.93,0.87,0.86,Jazz,0.61,tenuto,10
+G C G E G E D D F,87,0.24,0.16,0.44,Classical,0.34,accented,2
+B C E G A A D,181,0.79,0.78,0.67,Jazz,0.75,staccato,7
+B G A A B A F G E E C,141,0.91,0.8,0.64,Jazz,0.99,tenuto,7
+A G E F E F E D B C,65,0.31,0.09,0.35,Classical,0.25,staccato,2
+E F E G C F,165,0.83,0.81,0.81,Jazz,0.72,accented,10
+B C F E D B D B,99,0.23,0.06,0.36,Classical,0.24,legato,1
+E G C C F G G D D,174,0.76,0.83,0.93,Jazz,0.94,accented,9
+F G G E B G D C D E A,153,0.93,0.99,0.91,Jazz,0.94,accented,7
+A C A A C C E,180,0.73,0.79,0.99,Jazz,0.98,legato,8
+C G G A B,75,0.27,0.26,0.43,Classical,0.45,accented,3
+E D F D C F E,164,0.87,0.91,0.94,Jazz,0.66,tenuto,7
+B A G G B A F D G B C,171,0.77,0.96,0.93,Jazz,0.98,staccato,7
+A D D D C F B A D,167,0.99,0.82,0.8,Jazz,0.99,staccato,7
+A B F D F C,147,0.95,1.0,0.61,Jazz,0.65,legato,9
+D C D C G D B,142,0.8,0.92,0.86,Jazz,0.98,accented,8
+B F D G C C C C D,160,0.74,0.77,0.8,Jazz,0.94,tenuto,10
+A F E B E D D F,79,0.4,0.05,0.12,Classical,0.43,accented,2
+A E G B C B B G F E C A F A,76,0.29,0.13,0.18,Classical,0.35,legato,2
+E F G E E F C E,191,0.86,0.74,0.9,Jazz,0.6,staccato,8
+G E C C F A,68,0.3,0.21,0.3,Classical,0.31,staccato,4
+E D C D G B E D D G B C,144,0.92,0.97,0.65,Jazz,1.0,tenuto,7
+B C A A E F G F C,98,0.16,0.19,0.23,Classical,0.26,staccato,3
+C A D F C,86,0.23,0.26,0.33,Classical,0.25,staccato,3
+A E B B A D G G B,88,0.33,0.15,0.34,Classical,0.3,tenuto,3
+C B A F C C F D D G,69,0.24,0.1,0.28,Classical,0.28,tenuto,1
+E A B B B G G C A C A C E,72,0.34,0.24,0.18,Classical,0.23,accented,3
+E D F D D B C G G G C B,141,0.95,0.82,0.91,Jazz,0.67,accented,9
+E E C F A C,142,0.86,0.88,0.79,Jazz,0.64,staccato,9
+G D F C F G C,87,0.36,0.08,0.34,Classical,0.48,staccato,1
+F A E B B C G G A B,153,0.89,0.81,0.62,Jazz,0.61,accented,9
+D F E C A G D,69,0.12,0.29,0.19,Classical,0.48,accented,1
+C D D B A G G D E E F A,70,0.31,0.14,0.42,Classical,0.25,accented,3
+F F G D D C F C F C F C B,96,0.14,0.24,0.5,Classical,0.31,accented,2
+B G B E F G C B,92,0.27,0.2,0.48,Classical,0.38,staccato,2
+C G G D E B D E G B,91,0.34,0.25,0.36,Classical,0.3,legato,2
+B A B E A A G G G C E E,184,0.86,0.84,0.61,Jazz,0.95,staccato,10
+B C F B A C B G C D,92,0.23,0.2,0.39,Classical,0.2,staccato,2
+D C B C E F D,151,0.81,1.0,0.7,Jazz,0.8,staccato,9
+C D B B D A,195,0.81,0.88,0.85,Jazz,0.86,staccato,9
+D B F A A G B B,169,0.98,0.76,0.77,Jazz,0.76,staccato,10
+G E E D B G E A D B G F C A,176,0.97,0.95,0.79,Jazz,0.76,legato,9
+G C E E B D B D G F C,146,0.94,0.79,0.8,Jazz,0.77,legato,10
+E B C E C D B A G D F A,91,0.15,0.13,0.49,Classical,0.29,accented,2
+E B E D B G A C C E,191,0.82,0.92,0.64,Jazz,0.81,tenuto,9
+F E D C E E B B G,191,0.91,0.84,0.96,Jazz,0.99,tenuto,10
+A E E B C B C C C G D B,60,0.4,0.04,0.42,Classical,0.32,staccato,3
+E C F E C D E G B C F,168,0.82,0.89,0.88,Jazz,0.67,legato,10
+B B D A C C C C C F,64,0.2,0.29,0.11,Classical,0.33,staccato,3
+A E A B D B F B A E D A,69,0.38,0.08,0.48,Classical,0.22,tenuto,3
+E D G E A E G A E E D E B G,88,0.18,0.29,0.46,Classical,0.24,staccato,3
+E E F D G B G,148,0.93,0.92,0.88,Jazz,0.68,tenuto,7
+D C D D E E,193,0.9,0.74,0.87,Jazz,0.97,accented,9
+C B F F G D B E D C A F C G,196,0.91,0.92,0.72,Jazz,0.74,accented,7
+D D B E F D G C F,183,0.9,0.93,0.79,Jazz,0.85,tenuto,8
+E D C G C B,93,0.35,0.07,0.31,Classical,0.44,staccato,4
+D D D B E,62,0.18,0.26,0.24,Classical,0.49,accented,1
+C C B F B G F,176,0.91,0.71,0.95,Jazz,0.66,staccato,7
+F A B E G G C D,145,0.75,0.89,0.73,Jazz,0.94,tenuto,10
+D G B B C A D D F B D B D G,188,0.95,0.76,0.7,Jazz,0.65,staccato,7
+C B B A D F A,198,0.74,0.76,0.64,Jazz,0.87,legato,10
+D G F A B C F E,155,0.77,0.87,0.65,Jazz,0.73,legato,9
+D F D D G D A D A E D C A,71,0.22,0.01,0.42,Classical,0.38,legato,3
+B G G E B C,78,0.32,0.09,0.43,Classical,0.38,accented,4
+F D A G A G F A G E F G C,171,0.73,0.78,0.94,Jazz,0.61,staccato,8
+G D A B E,86,0.19,0.04,0.38,Classical,0.39,accented,2
+E F E D D F A E A E G E,186,0.78,0.86,0.93,Jazz,0.64,legato,10
+A E G E C F F,170,0.92,0.98,0.64,Jazz,0.61,legato,9
+E G C B B C E,99,0.17,0.2,0.46,Classical,0.49,tenuto,1
+F D B F A C D G D A D C A G,192,0.8,1.0,0.81,Jazz,0.68,staccato,7
+G D A C C B C D B D F B G G,83,0.27,0.21,0.1,Classical,0.48,accented,1
+G D G A D B G E B C D E C D,76,0.21,0.03,0.38,Classical,0.49,tenuto,1
+E A G A F A D E C,154,0.88,0.86,0.68,Jazz,0.78,legato,7
+E B E F B F F F A,83,0.32,0.14,0.37,Classical,0.31,legato,1
+G A B E D F B F E B D B,95,0.22,0.26,0.2,Classical,0.49,accented,1
+G C F D E B C C G C D G C B,96,0.28,0.21,0.24,Classical,0.23,accented,3
+D F D F F G G G F,178,0.94,0.94,0.65,Jazz,0.96,accented,8
+A A B G F C F A A E E B E,94,0.39,0.21,0.18,Classical,0.21,tenuto,2
+E B C E D F B E F B C,181,1.0,0.89,0.94,Jazz,0.98,legato,10
+F B B A A A G A G,67,0.26,0.21,0.18,Classical,0.4,staccato,4
+D G C B B A F B D F G,63,0.38,0.15,0.29,Classical,0.44,legato,3
+G A E C C C F A G,68,0.25,0.23,0.43,Classical,0.3,staccato,1
+G F B A C,93,0.3,0.29,0.45,Classical,0.33,tenuto,3
+E D G G E B F C A B F A,94,0.24,0.09,0.21,Classical,0.35,accented,3
+F E C E F A E,72,0.28,0.03,0.34,Classical,0.23,staccato,3
+A B G G D B F A,64,0.25,0.28,0.33,Classical,0.36,tenuto,3
+E C E G F A F D B A E D,143,0.99,0.81,0.78,Jazz,0.65,accented,10
+C F A G E F B E F B B A,64,0.1,0.26,0.11,Classical,0.41,tenuto,1
+A C D B B C B E B G C B,184,0.9,0.82,0.67,Jazz,0.88,staccato,8
+A B A E G,94,0.35,0.06,0.4,Classical,0.41,legato,4
+F F G E G A,178,0.79,0.88,0.99,Jazz,0.64,legato,10
+B F G E F G B G C A D F F,92,0.33,0.05,0.26,Classical,0.35,accented,4
+G C B C C E F E,179,0.97,0.98,0.95,Jazz,0.72,tenuto,8
+F A G C G E D E B,193,0.98,0.9,0.88,Jazz,0.91,legato,7
+G E F A B G G A B,144,0.74,0.82,0.79,Jazz,0.71,legato,9
+E C E C G C D B F,67,0.23,0.23,0.37,Classical,0.39,staccato,3
+E B F A F B A B F G F B,63,0.39,0.22,0.36,Classical,0.45,staccato,2
+B F E B G C G F B C G C F E,182,0.89,0.82,0.76,Jazz,0.87,tenuto,9
+A A F B D A E D G A E G D,192,0.98,0.97,0.78,Jazz,0.71,accented,10
+C B B B D,148,0.72,0.78,0.91,Jazz,0.95,staccato,10
+C C C A C E B D G,144,0.86,0.79,0.66,Jazz,0.89,tenuto,10
+C D F C B B G G C D D E A,82,0.35,0.26,0.3,Classical,0.39,legato,3
+E E D F F D G C F D B E A,97,0.39,0.03,0.11,Classical,0.25,tenuto,1
+E D E B E B D,81,0.37,0.16,0.49,Classical,0.44,tenuto,4
+B C F D F G E F E,72,0.23,0.16,0.32,Classical,0.35,legato,4
+G D E E A E E G F E A D E A,73,0.13,0.13,0.29,Classical,0.47,staccato,2
+D E B B B D E F C F E,162,0.78,0.94,0.98,Jazz,0.65,staccato,10
+F A A B G B D,159,1.0,1.0,0.95,Jazz,0.76,staccato,8
+B F F F E C F,99,0.34,0.0,0.22,Classical,0.2,staccato,2
+A E G D F F D D G E,81,0.2,0.07,0.21,Classical,0.35,legato,3
+G D B F C,147,0.72,0.71,0.7,Jazz,0.96,legato,10
+D F C B A F D C E G G B,71,0.29,0.2,0.19,Classical,0.4,accented,3
+F E G E C B E D,162,0.78,0.77,0.89,Jazz,0.61,accented,7
+B C A B B A G A F B C F,193,0.93,0.95,0.74,Jazz,0.69,legato,8
+B B E A A F B A G,161,0.72,0.71,0.7,Jazz,0.82,accented,9
+D G G G E B B G,64,0.17,0.23,0.24,Classical,0.24,legato,4
+F F D F B D C D G G E F A F,170,0.73,0.9,0.96,Jazz,0.62,tenuto,8
+B E A A F C C F F G B,67,0.35,0.12,0.41,Classical,0.21,accented,4
+B A A D E G G A C G E F,171,0.84,0.77,0.85,Jazz,0.72,accented,10
+A G C C F G D F A G C D,177,0.85,0.98,0.62,Jazz,0.8,accented,7
+C A G B C C F A A,77,0.16,0.15,0.5,Classical,0.4,accented,2
+A A F A E A G B E F G G B D,176,0.72,0.87,0.85,Jazz,0.8,tenuto,8
+B B B G A C G D C C C A B F,152,0.77,0.73,0.97,Jazz,0.82,legato,9
+E B F B F C,97,0.12,0.13,0.26,Classical,0.26,tenuto,2
+F D E E A A G F,147,0.87,0.72,0.98,Jazz,0.75,staccato,7
+A B C C G F C G E F C B,85,0.23,0.06,0.11,Classical,0.44,tenuto,4
+B A F E F G F B D A B A D,164,0.95,0.75,0.84,Jazz,0.84,legato,8
+E A A B G B E A G B G F D,99,0.12,0.21,0.25,Classical,0.43,accented,4
+D D A G D D B A,155,0.82,0.75,0.9,Jazz,0.91,accented,7
+C B A A E B C F G,170,0.89,0.9,0.98,Jazz,0.91,tenuto,7
+F G E C C D E B F F B,193,0.72,0.83,0.82,Jazz,0.73,legato,8
+B F B F G G G C,183,0.91,0.85,0.78,Jazz,0.86,accented,10
+A C C C F C,191,0.98,0.97,0.81,Jazz,0.89,tenuto,7
+E A C A A E B D E E,162,0.93,0.98,0.78,Jazz,0.86,tenuto,7
+A B G B D F D D A E,82,0.26,0.03,0.45,Classical,0.35,staccato,4
+C A G A D D F C E A D G A F,159,0.86,0.82,0.83,Jazz,0.88,accented,10
+B C G D A B A A B E B,93,0.38,0.09,0.14,Classical,0.45,tenuto,4
+G F B E C B D C E G,163,0.93,0.82,0.8,Jazz,0.79,staccato,8
+C G B A G,161,0.9,0.95,0.89,Jazz,0.81,legato,9
+G F D G A D B,140,0.83,0.92,0.85,Jazz,0.94,staccato,10
+F B E B D B A D C G,191,0.79,0.73,0.97,Jazz,0.75,staccato,10
+C E A F E E B,64,0.25,0.08,0.38,Classical,0.44,accented,3
+E D B F C C F G F B A F D A,141,0.82,0.83,0.95,Jazz,0.98,accented,8
+D D G D D G A E B A C G G D,182,0.9,0.8,0.79,Jazz,0.85,legato,10
+B G C C F G D C A D A E A C,188,0.76,0.89,0.93,Jazz,0.86,accented,10
+A G F A E C G F E G D,168,0.78,0.86,0.74,Jazz,0.65,tenuto,10
+C D C A E G G C G C C B F F,187,0.87,0.7,0.77,Jazz,0.76,tenuto,8
+A C D B B B F,69,0.34,0.25,0.14,Classical,0.42,legato,4
+F A G D C C G,73,0.38,0.02,0.3,Classical,0.41,accented,3
+G F A D E F C G F A,190,0.71,0.8,0.81,Jazz,0.96,tenuto,10
+E F F B E D E,182,0.82,0.97,0.75,Jazz,0.89,accented,8
+E B A F G A D B F G,79,0.13,0.15,0.38,Classical,0.3,legato,1
+D F A E E C A,160,0.86,0.95,0.76,Jazz,0.89,accented,9
+E G G D A D D,168,0.85,0.91,0.85,Jazz,0.92,accented,10
+C B F A G F A G A C D C,146,0.9,0.81,0.89,Jazz,0.73,accented,10
+C G B A C G,153,0.88,0.84,0.85,Jazz,0.92,staccato,7
+G A D D F A C B E F G A,97,0.26,0.03,0.11,Classical,0.44,accented,1
+E G E F D E A D G D E E,140,0.81,0.87,0.64,Jazz,0.92,legato,7
+E E G C G,155,0.93,0.76,0.74,Jazz,0.92,staccato,9
+C E D E E F C C G A E E D,171,0.75,0.88,0.88,Jazz,0.74,accented,10
+D C D E B E C A G F,194,0.76,0.72,0.92,Jazz,0.93,accented,10
+D B G F B D F E E A E,189,0.86,0.94,0.92,Jazz,0.83,legato,10
+B F B E G D D B G G A G B B,175,0.71,0.75,0.99,Jazz,0.89,staccato,9
+E D E E E F B C B D C,195,0.81,0.7,0.6,Jazz,0.78,legato,10
+C D B G G,80,0.12,0.18,0.13,Classical,0.41,staccato,4
+B C G A C G,141,0.78,0.86,0.81,Jazz,0.97,accented,9
+C E A C G A G F F A A A A,160,0.95,0.83,0.93,Jazz,0.93,legato,9
+D G A F C F A A E F G F D C,153,0.72,0.99,0.61,Jazz,0.84,tenuto,10
+F D F C C A E G,166,0.9,0.8,0.87,Jazz,0.61,accented,7
+E G B E C C D G D B,184,0.81,0.84,0.88,Jazz,0.95,tenuto,9
+F G F B F B G G A F E,87,0.28,0.24,0.46,Classical,0.39,legato,1
+A A F C G A,188,0.85,0.83,0.98,Jazz,0.69,legato,7
+B C C G E F,146,0.71,0.71,0.84,Jazz,0.62,legato,9
+E A G D F G F F F D G,187,0.78,0.77,0.7,Jazz,0.8,staccato,9
+E E C A B,173,0.72,0.98,0.75,Jazz,0.94,staccato,10
+F B G B B A,187,0.88,0.76,0.74,Jazz,0.74,legato,10
+G G C D F A,71,0.39,0.03,0.48,Classical,0.42,legato,2
+C D D F C E B D C E B D C B,189,0.88,0.95,0.63,Jazz,0.88,accented,7
+A E C E G G D D A,81,0.31,0.05,0.2,Classical,0.25,accented,2
+D C A G B A A D G A,86,0.22,0.11,0.42,Classical,0.35,legato,4
+G B D F E F D B D C G G F,72,0.37,0.16,0.42,Classical,0.27,tenuto,3
+B F G A B E C G G E E E,166,0.99,0.96,0.88,Jazz,0.98,legato,7
+E G B D E G,81,0.17,0.3,0.48,Classical,0.45,tenuto,2
+D F B A D G B E C G B G G G,72,0.28,0.24,0.42,Classical,0.26,tenuto,4
+G F B D E D A G C D F E E C,147,0.99,0.84,0.88,Jazz,0.97,accented,9
+A G E G E D A,73,0.12,0.12,0.33,Classical,0.32,staccato,3
+F C A F F,61,0.38,0.02,0.3,Classical,0.3,staccato,3
+E A E G B,165,0.84,0.82,0.7,Jazz,0.6,legato,10
+B C B G F F E E G A A A,80,0.16,0.27,0.31,Classical,0.23,accented,1
+D G D G A G E F B F C E,185,0.81,0.87,0.68,Jazz,0.94,accented,8
+C D A F F F E E B F A G,88,0.26,0.23,0.2,Classical,0.25,legato,4
+A F F F B C G B D A A B,157,0.92,0.85,0.85,Jazz,0.76,tenuto,9
+F A F E D A C,180,0.98,0.8,0.64,Jazz,0.8,staccato,10
+E E B A G F,68,0.27,0.28,0.16,Classical,0.49,tenuto,1
+B D A B F G F E F C G,147,0.93,0.8,0.67,Jazz,0.77,accented,9
+C C C C F G D G C A F A,197,0.83,0.72,0.64,Jazz,0.86,accented,7
+F D A C F C D E B B D G,199,0.89,0.82,0.97,Jazz,0.91,accented,8
+B F C E D F D F B G D,95,0.3,0.01,0.13,Classical,0.29,staccato,1
+D B B F C,75,0.4,0.29,0.45,Classical,0.37,staccato,1
+B D A F D G B,81,0.14,0.0,0.46,Classical,0.27,accented,2
+C A D G F B A B B A G,60,0.34,0.03,0.35,Classical,0.2,legato,4
+A F D A B C G A G B G G E,67,0.2,0.05,0.26,Classical,0.31,accented,4
+F D E C D A C D A B A G E,77,0.31,0.17,0.17,Classical,0.28,accented,3
+D E F D F G D G C D F C,165,0.78,0.75,0.82,Jazz,0.69,staccato,10
+E D C A F A F B C A,175,0.82,0.84,0.76,Jazz,0.97,accented,10
+G G C C G C,169,0.84,0.98,0.65,Jazz,0.68,legato,9
+C B D B F,174,0.87,0.89,0.87,Jazz,0.91,tenuto,10
+F G F G F,154,0.94,0.89,0.63,Jazz,0.93,tenuto,8
+B D F D F F E,63,0.18,0.15,0.28,Classical,0.35,legato,2
+D A F F G G D B D G A G D E,82,0.3,0.07,0.34,Classical,0.37,legato,2
+G A B B B E,198,0.99,0.72,0.78,Jazz,0.67,accented,9
+C E A C D B G A F C C,79,0.3,0.13,0.48,Classical,0.38,legato,3
+B A C A C E F,96,0.18,0.21,0.4,Classical,0.25,accented,4
+A A G G A A D D E B F B,70,0.31,0.18,0.3,Classical,0.21,legato,3
+E D G C D,155,0.97,0.97,0.86,Jazz,0.87,accented,7
+E A D B E,182,0.79,0.93,0.95,Jazz,0.81,tenuto,7
+E G B G F F D D,67,0.21,0.01,0.36,Classical,0.47,staccato,1
+E B G G A F G F D E B B,93,0.37,0.16,0.39,Classical,0.24,tenuto,2
+D E B E B C D D,176,0.76,0.73,0.73,Jazz,0.65,accented,9
+D F E A C,199,0.9,0.85,0.61,Jazz,0.84,accented,8
+B C C C F C D F B D G B C A,98,0.15,0.11,0.44,Classical,0.45,legato,1
+G E A B B,81,0.2,0.16,0.37,Classical,0.39,tenuto,2
+F E D C B A E B B G A D,153,0.78,0.9,0.9,Jazz,0.97,legato,7
+C F F F C A F A,97,0.29,0.13,0.18,Classical,0.23,accented,3
+A F D E C F F G,163,0.79,0.79,0.97,Jazz,0.95,legato,7
+E C C C E F G B D F,154,0.84,0.85,0.8,Jazz,0.82,tenuto,10
+A C D E C C G A A B E G,81,0.37,0.04,0.27,Classical,0.3,tenuto,4
+F C B A B F E E B F B C C G,66,0.23,0.19,0.39,Classical,0.4,legato,3
+G G E E B E D E E,187,0.86,0.9,0.63,Jazz,0.78,tenuto,10
+F B C A B B D A G,64,0.39,0.22,0.36,Classical,0.42,legato,1
+E G G G A G G D C C E D G C,168,0.89,0.79,0.82,Jazz,0.64,accented,9
+G D C C E B F,80,0.2,0.26,0.29,Classical,0.44,legato,1
+G E G C D D G C G F D D F C,170,0.84,0.8,0.71,Jazz,0.99,legato,10
+C G C E A F E F B G C,195,0.97,0.76,0.69,Jazz,0.71,legato,7
+E F D E F C D G C A F D D,71,0.24,0.12,0.27,Classical,0.49,tenuto,1
+F A A A B E B A E G B,156,0.92,0.9,1.0,Jazz,0.89,accented,8
+B E B E A A D D G A C,61,0.35,0.23,0.32,Classical,0.25,legato,2
+C G E D F G B C B,183,0.7,0.89,0.77,Jazz,0.72,staccato,7
+C B F G D,73,0.39,0.01,0.18,Classical,0.27,legato,2
+F F B A A A D A C A,72,0.13,0.21,0.17,Classical,0.44,staccato,2
+F C B F E A,95,0.37,0.13,0.3,Classical,0.48,accented,2
+B A A E B E C C,199,0.8,0.89,0.86,Jazz,0.91,legato,8
+A C B B F,69,0.35,0.11,0.34,Classical,0.38,tenuto,4
+E D A C E,186,0.89,0.72,0.7,Jazz,0.92,staccato,8
+B C G D G F F D D,174,0.95,0.74,0.72,Jazz,0.83,tenuto,9
+E E C D E B D B F A E D B,196,0.89,0.85,0.8,Jazz,0.67,staccato,10
+F D B B F E,178,0.94,0.77,0.72,Jazz,0.98,legato,10
+E E B D F G F F,178,0.83,0.88,0.73,Jazz,0.91,tenuto,8
+D E F B G D A E A D A,155,0.89,0.84,0.96,Jazz,0.75,tenuto,10
+E G B C D A D D A G A,166,0.88,0.98,0.62,Jazz,0.6,staccato,10
+E B B C B E D A D A,68,0.23,0.14,0.11,Classical,0.21,tenuto,4
+C E C E B G B E,78,0.16,0.14,0.46,Classical,0.3,staccato,3
+F G E A E,67,0.38,0.19,0.23,Classical,0.27,tenuto,4
+C C B B F C G C A B,93,0.28,0.09,0.11,Classical,0.21,staccato,3
+C F A F G D F B A,84,0.27,0.1,0.28,Classical,0.39,tenuto,1
+A G A G F A B D F,63,0.23,0.12,0.41,Classical,0.37,staccato,4
+F E F C F C C D E B,97,0.23,0.1,0.14,Classical,0.37,tenuto,1
+E E B F F B E A D C F,162,0.85,0.76,0.75,Jazz,0.82,tenuto,9
+F C B B G A D D A E A D F,79,0.1,0.06,0.48,Classical,0.36,staccato,1
+C D C F G G D F C G A E,87,0.37,0.04,0.43,Classical,0.32,accented,3
+G E A F A F F D D F,178,0.84,0.87,0.84,Jazz,0.86,accented,7
+B A B G B B E E C G,181,0.76,0.9,0.96,Jazz,0.76,staccato,8
+F A B D F B B,167,0.85,0.98,0.95,Jazz,0.65,legato,7
+G D F F C C A E B,161,0.86,0.76,0.81,Jazz,0.82,staccato,10
+A C F E C D,60,0.23,0.15,0.2,Classical,0.36,tenuto,2
+F F B D D G D A,198,0.98,0.95,0.94,Jazz,0.83,legato,7
+A C A B B C E G C F B E B F,69,0.32,0.15,0.38,Classical,0.33,tenuto,3
+A C C A D A C G D F A,159,0.87,0.99,0.84,Jazz,0.61,accented,7
+F A C F D F D E C C B,61,0.39,0.06,0.45,Classical,0.44,legato,4
+E C A D D C D A A A C,64,0.35,0.1,0.39,Classical,0.23,accented,2
+E D G F E C B C F B C G D F,74,0.17,0.2,0.19,Classical,0.35,tenuto,2
+G G A E F,189,0.81,0.76,0.91,Jazz,0.79,staccato,9
+G C A D D D F G C C A D G,91,0.26,0.14,0.33,Classical,0.46,staccato,3
+E F B C C,78,0.2,0.21,0.12,Classical,0.32,staccato,4
+A A B B G F G,145,0.84,0.88,0.79,Jazz,0.88,accented,7
+D A C F E G D A G B C G G E,90,0.19,0.14,0.23,Classical,0.31,staccato,2
+D G A E D B B B D B,181,0.8,0.82,0.74,Jazz,0.91,accented,7
+E A G A B E E,183,0.79,0.86,0.91,Jazz,0.73,tenuto,7
+D C D A C F C E,192,0.76,0.83,0.8,Jazz,0.62,staccato,10
+A A C B B A,177,0.86,0.77,0.65,Jazz,0.75,legato,7
+A A F B B D D D B,154,0.84,0.96,0.79,Jazz,0.95,legato,9
+C A F B E A D C F,189,0.85,0.96,0.64,Jazz,0.78,staccato,7
+D D D B C B F D D G G E,76,0.23,0.25,0.18,Classical,0.26,tenuto,4
+A F E F E E F C,183,0.82,0.99,0.63,Jazz,0.77,legato,9
+C C D D E,197,0.96,0.73,0.93,Jazz,0.74,tenuto,10
+G C F B G G G E,158,0.85,0.88,0.92,Jazz,0.86,tenuto,8
+D B F D F A,152,0.9,0.76,0.96,Jazz,0.94,tenuto,10
+E B D C A E,61,0.28,0.1,0.11,Classical,0.43,tenuto,1
+G A F D F G,79,0.21,0.06,0.41,Classical,0.33,legato,3
+E E D B E E,185,0.8,0.99,0.96,Jazz,0.98,tenuto,9
+D D A D F D D G E,87,0.26,0.06,0.11,Classical,0.48,staccato,1
+B F D A B C A E E C,61,0.21,0.27,0.17,Classical,0.24,accented,2
+F A A C G F G D A B F B E D,91,0.1,0.27,0.45,Classical,0.3,staccato,2
+B B E B G E B A E E C F C,144,0.94,0.72,0.88,Jazz,0.67,legato,7
+E F D G A D C B B D G B A,170,0.86,0.74,0.95,Jazz,0.87,accented,8
+C F E G G D F C,171,0.97,0.71,0.96,Jazz,0.62,tenuto,10
+F F A G F A A A F F F E A E,172,0.95,0.7,0.71,Jazz,0.6,legato,7
+C D G G C G D B D D A F,93,0.24,0.09,0.3,Classical,0.43,staccato,4
+B G B D D C G G B A,179,0.75,0.92,0.9,Jazz,0.64,legato,8
+D F E C B A G E,188,0.78,0.97,0.75,Jazz,0.62,tenuto,8
+E D E F B C G B C,94,0.2,0.11,0.35,Classical,0.42,accented,4
+A E B F A F A B C,153,0.8,0.84,0.73,Jazz,0.88,tenuto,10
+C F E G F C F G F C G G F G,94,0.13,0.24,0.31,Classical,0.29,tenuto,1
+A A C A D E E D A A A B F G,80,0.29,0.01,0.39,Classical,0.45,legato,1
+A A G B C,90,0.3,0.11,0.41,Classical,0.24,legato,4
+E B G E B G,183,0.7,0.93,0.92,Jazz,0.66,legato,9
+A A A B C G E B D B C B B F,143,0.9,0.78,0.73,Jazz,0.93,legato,10
+F G B A D E B A D A B C D,90,0.18,0.08,0.17,Classical,0.3,legato,3
+D B D F F G G A C,63,0.29,0.04,0.21,Classical,0.45,legato,3
+G F F D D B G B G E,64,0.37,0.23,0.19,Classical,0.21,staccato,4
+D B A F B A D G E A G B B D,187,0.9,0.83,0.78,Jazz,0.63,tenuto,8
+D E A E A G C F E F,140,0.73,0.89,0.67,Jazz,0.8,tenuto,9
+G C B B B A G C C E C G A,177,0.84,0.81,0.74,Jazz,0.94,tenuto,7
+A A B B G D F B B,78,0.28,0.13,0.39,Classical,0.47,tenuto,3
+E A F A G D,184,0.83,0.71,0.7,Jazz,0.91,legato,8
+G E D B G B,159,0.8,0.83,0.88,Jazz,0.84,staccato,7
+D E A F C D,188,0.79,0.82,0.74,Jazz,0.65,staccato,10
+D E C D E C F B B G E C,87,0.31,0.02,0.14,Classical,0.35,accented,4
+C A A A A E C,90,0.17,0.01,0.48,Classical,0.29,legato,3
+B E E D D F,88,0.38,0.1,0.3,Classical,0.34,legato,2
+G A G C D C F B E,71,0.34,0.15,0.15,Classical,0.33,tenuto,1
+D F B E A E B E B A C A C G,82,0.13,0.28,0.4,Classical,0.38,staccato,3
+C A A E G F F D,67,0.38,0.07,0.42,Classical,0.33,accented,4
+G F C F A B B B D E G F,61,0.19,0.11,0.11,Classical,0.42,legato,1
+F G G C B D C A E F B,184,0.88,0.94,0.7,Jazz,0.91,staccato,9
+A A C C C G E B,64,0.25,0.27,0.44,Classical,0.29,staccato,2
+A D G B C G F E,174,0.93,0.86,0.88,Jazz,0.7,accented,8
+C A B B D F A G E A E G D,176,0.83,0.8,0.92,Jazz,0.65,tenuto,7
+G D B B C G,156,0.85,0.95,0.96,Jazz,0.77,accented,9
+F B F C C,73,0.13,0.13,0.22,Classical,0.47,accented,3
+F E F G C B F G D F G C B F,90,0.11,0.04,0.37,Classical,0.26,legato,4
+E D F E D A G F,199,0.73,0.83,0.71,Jazz,0.63,staccato,10
+C D A A G C C,88,0.19,0.12,0.41,Classical,0.36,tenuto,4
+C E B B E B D D A B E G F A,74,0.2,0.16,0.44,Classical,0.47,accented,1
+D C D D A E,178,0.94,0.94,0.97,Jazz,0.76,accented,9
+G E A D F F,74,0.39,0.06,0.14,Classical,0.24,legato,1
+F D C G E,159,0.92,0.8,0.78,Jazz,0.64,accented,8
+C B G D B G F B G C C,85,0.39,0.05,0.39,Classical,0.44,tenuto,2
+B B G A D B B C E B F,197,0.73,0.71,0.64,Jazz,0.74,tenuto,7
+A D B B B G E D B B F A B G,94,0.14,0.28,0.33,Classical,0.29,accented,3
+F E D D C A B A,163,0.86,0.99,0.73,Jazz,0.79,tenuto,7
+G E A B E A G E A F D G A,155,0.74,0.8,0.62,Jazz,0.88,staccato,10
+C B C F B D B A G D B,94,0.17,0.28,0.22,Classical,0.32,legato,4
+E A C A G G F C A F G D,92,0.2,0.13,0.47,Classical,0.47,staccato,3
+B D F C F D E C D E A,171,0.95,0.85,0.95,Jazz,0.95,staccato,8
+C B F F B G F E D,155,0.75,0.97,0.84,Jazz,0.98,staccato,8
+G C E C C,85,0.19,0.21,0.48,Classical,0.22,staccato,2
+D D B C A F,93,0.17,0.09,0.35,Classical,0.36,staccato,1
+C G G F D F C B B G B E F B,198,0.84,0.72,0.89,Jazz,0.73,tenuto,10
+G F F D B C,169,0.87,0.84,0.99,Jazz,0.82,legato,9
+C B D D G,95,0.1,0.16,0.32,Classical,0.32,staccato,1
+G B G G E B,143,0.75,0.93,0.9,Jazz,0.62,tenuto,10
+G E F G D F,60,0.13,0.21,0.18,Classical,0.29,staccato,1
+F C C G A B D,195,0.98,0.84,0.91,Jazz,0.84,tenuto,8
+B C C D A,98,0.13,0.16,0.44,Classical,0.42,tenuto,1
+B C E C D F E,145,0.98,0.86,0.63,Jazz,0.93,tenuto,9
+B D A G F G D A F B A G,76,0.25,0.24,0.49,Classical,0.25,staccato,3
+G C C F A E B E E C F B E,159,0.91,0.91,0.64,Jazz,0.89,legato,10
+G F A B G E E G F E F A,85,0.4,0.23,0.22,Classical,0.28,tenuto,2
+C G B F F G F A E F B B,178,0.93,0.83,0.82,Jazz,0.93,staccato,7
+A D A D D A D B A D B B G C,176,0.74,0.77,0.7,Jazz,0.95,legato,9
+B E F B E A A C B B B G D,72,0.15,0.0,0.34,Classical,0.47,accented,3
+G C C D A G C E F B G D G,157,0.74,0.86,0.74,Jazz,0.92,legato,10
+C B C D C,79,0.24,0.14,0.29,Classical,0.21,accented,3
+F C A D D E G B,63,0.15,0.0,0.39,Classical,0.23,tenuto,1
+D E E D G G G F D B E,84,0.25,0.1,0.22,Classical,0.22,tenuto,4
+E F G A D D F E E,151,0.92,0.77,0.64,Jazz,0.77,staccato,7
+A A G D B C A B,71,0.17,0.22,0.37,Classical,0.3,accented,2
+F D D G B D A D A,163,0.86,0.92,0.93,Jazz,0.87,accented,7
+G A D G E A E G D E F A,86,0.17,0.26,0.47,Classical,0.45,staccato,4
+F E G F B,88,0.25,0.27,0.49,Classical,0.45,accented,3
+F E E C F D A C G F G G C,83,0.18,0.23,0.14,Classical,0.3,accented,3
+A E G C B F F B G E G,194,0.7,0.86,0.64,Jazz,0.76,tenuto,10
+A A C F A F,93,0.11,0.29,0.1,Classical,0.46,tenuto,3
+F G B E G E,144,0.92,0.73,0.64,Jazz,0.65,staccato,8
+D A A B D B G G F E A E A F,74,0.17,0.26,0.21,Classical,0.26,legato,3
+E A E F F E A B D,90,0.23,0.09,0.3,Classical,0.3,tenuto,1
+C E C D G B B D,91,0.21,0.25,0.28,Classical,0.42,tenuto,4
+E A A D A G E D E C E E C D,149,0.92,0.85,0.76,Jazz,0.76,tenuto,10
+E B E C E B F F A D,62,0.39,0.26,0.23,Classical,0.34,accented,3
+D E G F E C G G D G A G,152,0.93,0.87,0.85,Jazz,0.62,staccato,8
+E D C F D B G D F D C A D,65,0.33,0.1,0.4,Classical,0.46,tenuto,1
+A B F B A B A C,199,0.79,0.95,0.78,Jazz,0.99,legato,10
+G A C E B D E F A E,149,0.84,0.94,0.92,Jazz,0.9,staccato,8
+C E A E E A F D G C D E,192,0.76,0.94,0.85,Jazz,0.73,staccato,8
+D C C C A C G B B B B A E,181,0.99,0.9,0.67,Jazz,0.79,accented,7
+C B E A F A,167,0.7,0.72,0.76,Jazz,0.66,staccato,8
+B B A C D E G F E D,72,0.21,0.0,0.28,Classical,0.28,tenuto,2
+G C E E C G B C B F C B G B,194,0.94,0.87,0.94,Jazz,0.81,staccato,7
+B G G D E C G G G,65,0.38,0.18,0.22,Classical,0.33,accented,4
+C B B A D E E E,179,0.96,0.96,0.97,Jazz,0.96,accented,9
+A B C A D C A E C B,149,0.83,0.85,0.87,Jazz,0.64,accented,7
+A C G E F F A A A,99,0.27,0.08,0.35,Classical,0.49,staccato,4
+F G B A C B B C E B C E C,141,1.0,0.73,0.62,Jazz,0.94,staccato,7
+B B F C F C G B,160,0.86,0.94,0.84,Jazz,0.73,legato,8
+C A A D D C,194,0.92,0.83,0.63,Jazz,0.67,staccato,9
+B E D B E F F A F B F F,191,0.71,0.72,0.95,Jazz,0.93,accented,7
+D D E D B C E D E,65,0.19,0.02,0.1,Classical,0.33,tenuto,2
+E F C F G G,83,0.16,0.09,0.22,Classical,0.29,legato,2
+E B G D G B B D C,81,0.3,0.11,0.23,Classical,0.41,accented,3
+B D A G G B C,160,0.74,0.88,0.68,Jazz,0.92,accented,8
+D B E B G C G B E C C,157,0.73,0.75,0.88,Jazz,0.93,tenuto,10
+B E C E A C,189,0.94,0.75,0.92,Jazz,0.63,legato,7
+D A E C F F F B C F B D,66,0.25,0.12,0.29,Classical,0.44,accented,4
+F C C B D A F E A,180,0.83,0.93,0.98,Jazz,0.94,staccato,9
+C F C C F F F C D E E C,155,0.7,0.92,0.64,Jazz,0.7,staccato,8
+G C E B C E,71,0.14,0.11,0.33,Classical,0.42,legato,1
+F F E B F F A B F,95,0.16,0.06,0.33,Classical,0.41,legato,3
+G G G C G E A C D G F C B,190,0.7,0.96,0.89,Jazz,0.88,legato,7
+B B F D A A G D,70,0.3,0.06,0.13,Classical,0.33,accented,1
+B D F D F B A A F,63,0.37,0.07,0.15,Classical,0.2,staccato,1
+G B E G E B A,91,0.27,0.11,0.13,Classical,0.42,tenuto,2
+C A E G G B D C E A F,66,0.17,0.07,0.15,Classical,0.37,staccato,4
+D F F E A B,198,0.81,0.78,0.64,Jazz,0.93,legato,8
+A B F D C F,165,0.77,0.94,0.92,Jazz,0.68,staccato,8
+B D A B A B E G A,153,0.93,0.95,0.92,Jazz,0.61,staccato,10
+G D G B B F C A G B A,83,0.21,0.08,0.22,Classical,0.31,tenuto,3
+C F G C G D E A G F G,144,0.78,0.97,0.93,Jazz,0.99,staccato,7
+A F A A D G G G G C,179,0.92,0.78,0.64,Jazz,0.63,staccato,7
+B D A D E G C G,90,0.36,0.15,0.15,Classical,0.29,tenuto,1
+A D A G C B A A,169,0.93,0.81,0.76,Jazz,0.87,legato,9
+E D G E G C B F F A E E,198,0.94,0.73,0.65,Jazz,0.84,accented,7
+B G B D D D D C B A B F C E,147,0.91,0.86,0.87,Jazz,0.69,accented,9
+F A A F E,177,0.82,0.74,0.75,Jazz,0.81,tenuto,7
+C F G B C F F A D C,163,0.73,0.92,0.88,Jazz,0.99,accented,10
+G A E D E G F F E F G A D,94,0.23,0.03,0.12,Classical,0.34,tenuto,1
+G A C G B G D D G D F C,168,0.79,0.91,0.83,Jazz,0.99,tenuto,10
+B F D E E A B G E G A F A G,92,0.38,0.25,0.44,Classical,0.48,tenuto,3
+G F A D F E A A G G D A G,168,0.8,0.73,0.63,Jazz,0.64,tenuto,8
+E A B F F E A F D A,74,0.22,0.06,0.31,Classical,0.48,accented,4
+E C E D C D A,148,0.92,0.88,0.66,Jazz,0.93,legato,8
+D B B G D A C E E G C,182,0.75,0.94,0.78,Jazz,0.73,accented,8
+B E G E D D C F D D E E B,165,0.95,0.88,0.67,Jazz,0.61,accented,7
+G E E B A A G,173,0.99,0.98,0.83,Jazz,0.89,staccato,7
+B B C B C,76,0.26,0.15,0.14,Classical,0.3,accented,4
+D C G F E G G G G F F E,194,0.92,0.94,0.87,Jazz,0.87,accented,7
+A A E G D D A D G A,60,0.19,0.05,0.43,Classical,0.38,tenuto,3
+C B C E B A E E D,160,0.74,0.74,0.85,Jazz,0.6,accented,7
+A C G E E B F,65,0.39,0.05,0.34,Classical,0.35,tenuto,1
+E G A E A E A G G D B,84,0.23,0.14,0.4,Classical,0.43,tenuto,2
+A E D A B,76,0.25,0.3,0.17,Classical,0.49,accented,4
+A F B D B F G E,185,0.88,0.98,0.68,Jazz,0.91,legato,8
+G F A D C B E,170,0.83,0.87,0.69,Jazz,0.88,staccato,9
+F A C E B B,74,0.34,0.16,0.48,Classical,0.25,accented,3
+B D A G G,142,0.8,0.8,0.83,Jazz,0.72,staccato,8
+E A E C C C C D F F E,86,0.26,0.23,0.24,Classical,0.25,tenuto,3
+A C B F C D,140,0.97,0.89,0.72,Jazz,0.72,staccato,10
+D B F A F E D F D C F E B F,69,0.12,0.23,0.16,Classical,0.23,legato,1
+C D C D A F C F C,176,0.76,0.96,0.66,Jazz,0.96,legato,9
+A B G B G A G A G D,69,0.33,0.07,0.44,Classical,0.31,legato,3
+C A B B F,183,0.81,0.83,0.81,Jazz,0.85,legato,10
+F C B F C C A F B F,167,0.92,0.87,0.62,Jazz,0.67,staccato,7
+G F F C E B D B C D,192,0.91,0.87,0.68,Jazz,0.84,tenuto,8
+A D B B A B E A,97,0.4,0.0,0.11,Classical,0.45,staccato,2
+A C G C F E C A B D,186,0.98,0.73,0.95,Jazz,0.65,tenuto,7
+C C B F F E,82,0.13,0.28,0.24,Classical,0.47,legato,4
+D F F G D C B D E F F D,86,0.35,0.03,0.47,Classical,0.48,accented,3
+E F A G F G C C A,81,0.39,0.29,0.16,Classical,0.25,tenuto,3
+A F D E A E F D D D B,187,0.78,0.77,0.83,Jazz,0.92,staccato,8
+E G F D B,149,0.78,0.84,0.72,Jazz,0.73,staccato,9
+B C D A D,82,0.26,0.29,0.25,Classical,0.26,accented,4
+E F G C A D B G F C D,85,0.38,0.17,0.23,Classical,0.24,staccato,3
+C C D F D F G B B D D D,74,0.28,0.17,0.47,Classical,0.4,tenuto,1
+D G F A A C B,67,0.38,0.08,0.17,Classical,0.35,accented,3
+G G E G F D D F A G B C G,73,0.39,0.26,0.42,Classical,0.24,legato,2
+E A C D G F C A F D B E B B,177,0.97,0.99,0.67,Jazz,0.69,tenuto,7
+B F B G A D,94,0.12,0.17,0.14,Classical,0.21,accented,2
+E G B G C A B,93,0.22,0.2,0.5,Classical,0.48,accented,1
+B E F F G,86,0.13,0.22,0.48,Classical,0.38,staccato,3
+C A B E D C G G,177,0.77,0.72,0.67,Jazz,0.65,tenuto,10
+G C A G A G E,90,0.12,0.18,0.32,Classical,0.4,tenuto,1
+G G G G A A C E F A A B A E,152,0.99,0.76,0.74,Jazz,0.83,tenuto,10
+C E E G C B,177,0.72,0.87,0.82,Jazz,0.94,staccato,10
+A E B A G F D E C C,191,0.87,0.95,0.8,Jazz,0.97,staccato,10
+B C F G D D,71,0.12,0.15,0.18,Classical,0.26,legato,2
+B F A G D D,68,0.23,0.07,0.26,Classical,0.41,legato,4
+F B C C G E,68,0.16,0.13,0.36,Classical,0.28,legato,4
+A E B F B,76,0.22,0.1,0.27,Classical,0.39,accented,4
+B F C A E E D C F B A E,186,0.96,0.97,0.93,Jazz,0.62,tenuto,8
+B B D E B E D D F F G A G,182,0.92,0.99,0.94,Jazz,0.67,legato,10
+G B E C A D D E E B D A,192,0.72,0.89,0.69,Jazz,0.82,legato,8
+A A C G B A A F F A D G E,147,0.99,0.92,0.74,Jazz,0.64,legato,7
+E D C B C G D C D C E C D G,80,0.19,0.14,0.17,Classical,0.39,legato,2
+E D C C G G D G G C D,94,0.27,0.07,0.36,Classical,0.45,legato,4
+E G E D C F D A A D G E,173,0.95,0.71,0.72,Jazz,0.87,tenuto,8
+E D E D G G F D D F F G,191,0.73,0.74,0.87,Jazz,0.69,accented,8
+B C D C D B,187,0.95,0.94,0.79,Jazz,0.94,staccato,10
+D A E F C E G F F D E G D D,162,0.99,0.89,0.91,Jazz,0.63,tenuto,8
+D B C D F,146,0.77,0.97,0.62,Jazz,0.67,tenuto,8
+B A F E C,154,0.88,0.91,0.78,Jazz,0.83,accented,8
+G E E G D C E G B G F G D,165,0.76,0.71,0.66,Jazz,0.97,tenuto,8
+D A C B G G G A A C G E D,86,0.22,0.23,0.16,Classical,0.26,legato,2
+B G D A B D D G F B F F,68,0.22,0.22,0.18,Classical,0.31,tenuto,2
+C E E G A E B A,171,0.89,0.72,0.88,Jazz,0.82,staccato,10
+B D C G G C F F D A D E A,163,0.87,0.86,0.94,Jazz,0.69,accented,10
+A E C B A G D,187,0.99,0.96,0.83,Jazz,0.64,tenuto,8
+B E D B C E F D A,192,0.96,0.71,0.76,Jazz,0.91,staccato,10
+E G F G B A C,93,0.38,0.21,0.23,Classical,0.26,tenuto,4
+D A D G C B F,173,0.98,0.99,0.99,Jazz,0.62,tenuto,10
+F B D G B A G C D E B G A,95,0.18,0.16,0.13,Classical,0.47,tenuto,4
+G B C E A E D G,65,0.36,0.02,0.46,Classical,0.27,staccato,3
+F F D F C G A,77,0.32,0.27,0.12,Classical,0.24,legato,4
+A E F D E B E E,165,0.85,0.94,0.98,Jazz,0.69,tenuto,10
+G B A D F D A D,82,0.3,0.18,0.14,Classical,0.5,legato,2
+A F A B B C C,159,0.98,0.75,0.6,Jazz,0.69,accented,10
+C A C E B,65,0.27,0.07,0.12,Classical,0.48,staccato,2
+G E E D G F F G F C F C,184,0.81,0.91,0.69,Jazz,0.77,staccato,10
+A D F B A C E A G B B,98,0.24,0.09,0.44,Classical,0.38,accented,3
+B E F D F F A D F E,79,0.27,0.21,0.21,Classical,0.27,legato,3
+F G F G D B E B E B C A G,153,0.99,0.74,0.95,Jazz,0.71,accented,10
+A B B C E A C D F,69,0.36,0.13,0.21,Classical,0.47,legato,4
+D E B D G,85,0.21,0.27,0.28,Classical,0.29,staccato,3
+C F C A B A A D D E B A A,82,0.22,0.0,0.29,Classical,0.35,staccato,3
+B B D B B B A C B A,170,0.82,0.93,0.63,Jazz,0.95,accented,9
+E E F D E D D C G G A F,185,0.97,0.79,0.72,Jazz,0.69,accented,10
+C G A E A E C A D G A F,185,0.83,0.77,0.89,Jazz,0.85,tenuto,7
+B B D A F,154,0.75,0.96,0.71,Jazz,0.63,accented,7
+C E D D B D A F C E,72,0.32,0.06,0.13,Classical,0.28,accented,3
+D A B G A G F B G G C F,98,0.35,0.23,0.48,Classical,0.24,legato,1
+E C D E E A D A,62,0.34,0.26,0.48,Classical,0.32,legato,4
+D B F C F,98,0.17,0.21,0.13,Classical,0.42,staccato,3
+E G C A B B,74,0.36,0.29,0.33,Classical,0.47,accented,2
+E D E A C B A D F F D E,68,0.14,0.12,0.21,Classical,0.29,staccato,2
+D F E A E A F B F A B C,91,0.15,0.07,0.49,Classical,0.32,tenuto,4
+C E F F E B C,76,0.3,0.13,0.15,Classical,0.23,legato,4
+C B B G B E D,66,0.23,0.04,0.38,Classical,0.34,staccato,4
+E E E G B G D E,194,0.79,0.96,0.63,Jazz,0.95,tenuto,8
+B G C A A B E G G F,72,0.25,0.0,0.46,Classical,0.21,staccato,1
+G D A F C A C D F A A,197,0.78,0.78,0.77,Jazz,0.66,legato,8
+E D D B C F G E D G G,188,0.91,0.92,0.96,Jazz,0.9,staccato,9
+A E A G B,85,0.21,0.28,0.11,Classical,0.46,accented,3
+E D C B D G D A G B,94,0.26,0.23,0.23,Classical,0.31,staccato,1
+C B D E E C F C D G,87,0.32,0.01,0.36,Classical,0.26,tenuto,2
+D B F C E B E E F C G,166,0.98,0.81,0.86,Jazz,0.9,tenuto,7
+B E C F C D F F C D F B,147,0.91,0.72,0.76,Jazz,0.86,tenuto,8
+D C E D D A B C,86,0.31,0.01,0.46,Classical,0.3,staccato,3
+B C B E B B,153,0.76,0.73,0.94,Jazz,0.7,accented,10
+B E F G D D C D F,60,0.13,0.02,0.34,Classical,0.26,accented,4
+B G C F E D G G B D C,62,0.3,0.15,0.42,Classical,0.47,staccato,2
+G G G E E A F D G D,68,0.27,0.17,0.48,Classical,0.33,tenuto,2
+C C A C F G E A D D G C C D,89,0.12,0.03,0.27,Classical,0.44,staccato,2
+C B G A B C G G,84,0.35,0.24,0.14,Classical,0.48,staccato,2
+D B A D D F G E F B G E,146,0.77,0.95,0.8,Jazz,0.93,legato,7
+B G D C B F,70,0.2,0.24,0.18,Classical,0.36,accented,4
+A D D F F A G,174,0.81,0.89,0.78,Jazz,0.85,staccato,10
+F A E E F G C C F D A G,76,0.15,0.01,0.42,Classical,0.37,accented,3
+D E E A G F E,63,0.15,0.1,0.39,Classical,0.2,accented,2
+D C E B E G B B F B,175,0.73,0.98,0.62,Jazz,0.9,accented,8
+C A A C D D G A A A,98,0.31,0.03,0.36,Classical,0.28,accented,1
+E A A E E G B D C B E C E,83,0.27,0.1,0.38,Classical,0.36,accented,3
+B E C B F G D E C D C D E C,68,0.33,0.1,0.44,Classical,0.45,tenuto,2
+A E C F D B G C A G B,149,0.8,0.74,0.65,Jazz,0.93,staccato,9
+F E B F G F C E B C D,191,0.88,0.99,0.75,Jazz,0.78,legato,9
+B B C F A A B B D A F D,94,0.13,0.19,0.35,Classical,0.27,accented,1
+C F E A B E A A E E,185,0.82,0.91,0.62,Jazz,0.98,accented,10
+C E E D D C C A A E G,150,0.85,0.91,0.99,Jazz,0.78,staccato,9
+E A G B B F B F A F C E B F,166,0.79,0.8,0.9,Jazz,0.83,legato,10
+G F E B F F A F D D G C B,158,0.75,0.85,0.77,Jazz,0.96,accented,8
+E G E C D C F A G G F,187,0.84,0.95,0.89,Jazz,0.68,tenuto,9
+C F F E B C C G D D E A B,172,0.91,0.85,0.82,Jazz,0.9,staccato,8
+C A E D C G E C D D G E E A,146,0.91,0.95,0.62,Jazz,0.69,staccato,9
+D B C B F C G C D A,77,0.15,0.14,0.36,Classical,0.24,accented,4
+A G D G F B E A,82,0.32,0.04,0.12,Classical,0.46,legato,4
+F B B C C B E A A,187,0.95,0.8,0.84,Jazz,0.82,tenuto,8
+C F D F D D F,92,0.11,0.15,0.46,Classical,0.26,tenuto,3
+C E G D F F G E D E B C,175,0.91,0.93,0.92,Jazz,0.64,tenuto,9
+B F G B A G E,187,0.86,0.98,0.67,Jazz,0.7,accented,9
+G C A C E B B G,178,0.95,0.8,0.64,Jazz,0.91,tenuto,9
+E F B F B F C G E F,83,0.28,0.28,0.47,Classical,0.29,accented,3
+D A F D E,72,0.4,0.07,0.36,Classical,0.29,staccato,2
+F G B G G E C G D G A E D,157,0.74,0.72,0.87,Jazz,0.76,tenuto,9
+A F G D A B F,164,0.86,0.9,0.64,Jazz,0.75,tenuto,7
+F D E G F B A D G A G E D,153,0.98,0.81,0.89,Jazz,0.78,accented,8
+B B F G F D G C F A D,98,0.15,0.04,0.3,Classical,0.39,staccato,3
+G B G B G E A A A,161,0.81,0.72,0.94,Jazz,1.0,staccato,10
+D B G B F G,174,0.71,0.86,0.81,Jazz,0.88,accented,7
+C C C A G G A F A,173,0.81,0.71,0.87,Jazz,0.99,accented,7
+D G B C E B C G C A B,78,0.29,0.1,0.37,Classical,0.48,tenuto,4
+F D F D F C,78,0.4,0.1,0.44,Classical,0.25,tenuto,2
+C G G A F G E G F A,179,0.99,0.83,0.91,Jazz,0.98,tenuto,9
+D C G G A,160,0.86,0.99,0.62,Jazz,0.8,staccato,7
+G F A E A E F,176,0.9,0.78,0.79,Jazz,0.94,accented,8
+A C G D B B D C A D D,173,0.93,0.96,0.7,Jazz,0.76,accented,8
+G A B F A B B C,146,0.78,0.83,0.75,Jazz,0.91,staccato,10
+F C E A D C G A D C,157,0.75,0.76,0.64,Jazz,0.86,accented,7
+E G C G A E,184,0.98,0.96,0.87,Jazz,0.86,staccato,10
+A B B D A E D F F F,75,0.11,0.09,0.27,Classical,0.35,accented,3
+G D C A C C E,86,0.39,0.02,0.46,Classical,0.29,accented,3
+F G B B D A E F A C,188,0.79,0.76,0.87,Jazz,0.83,accented,7
+B D G A B G B C A,197,0.78,0.81,0.95,Jazz,0.98,accented,7
+F D C C E F F G B A D D,183,0.84,0.95,0.87,Jazz,0.87,accented,10
+G C B D D G D B,172,0.87,0.89,0.76,Jazz,0.8,legato,10
+D A A B B E A F F E D B,95,0.14,0.12,0.12,Classical,0.4,tenuto,3
+B B D A D F D B,78,0.22,0.25,0.42,Classical,0.39,legato,2
+F E A A E G G E G D D A G C,177,0.81,0.9,0.76,Jazz,0.7,accented,9
+G G F A C D B D E A D G D,173,0.94,0.82,0.99,Jazz,0.74,accented,8
+A D A A D C C G G D D,168,0.87,0.75,0.72,Jazz,0.92,accented,10
+C A C F E B F,67,0.38,0.27,0.48,Classical,0.45,legato,4
+E F A G E B E G A B,75,0.33,0.15,0.21,Classical,0.4,staccato,2
+F D B C E F F G D E E G C,98,0.26,0.28,0.26,Classical,0.4,staccato,1
+C E C G F B F B A,67,0.23,0.23,0.4,Classical,0.36,tenuto,2
+G A E C E F D G C D B G G,143,0.77,0.99,0.76,Jazz,0.96,legato,9
+F F D E F F F C F F G,83,0.18,0.15,0.3,Classical,0.27,legato,4
+C C D D G B B B F,175,0.76,0.84,0.79,Jazz,0.96,staccato,7
+B C F B G D C A G G G E,89,0.25,0.28,0.39,Classical,0.37,tenuto,3
+E A G C G A B C F B,186,0.72,0.91,0.88,Jazz,0.74,staccato,10
+C B A E B F,179,0.87,0.74,0.88,Jazz,0.89,tenuto,10
+F B D A F C C C,76,0.22,0.12,0.4,Classical,0.43,staccato,3
+F B C A G F F,63,0.24,0.13,0.46,Classical,0.33,staccato,4
+F F F G A F C E B D,78,0.16,0.1,0.26,Classical,0.38,legato,4
+B D G B D F B C G C F,92,0.25,0.01,0.13,Classical,0.28,staccato,3
+G G A D A A A F,152,0.9,0.88,0.83,Jazz,0.63,accented,9
+A F G G E F,161,0.87,0.97,0.75,Jazz,0.97,accented,9
+C G A G D,194,0.76,0.74,0.74,Jazz,0.66,tenuto,10
+B G B E A A F A D F,183,0.87,0.74,0.91,Jazz,0.73,accented,7
+C E D G F C B B C,74,0.38,0.18,0.16,Classical,0.35,staccato,3
+A G A B A E F C B F C,85,0.37,0.19,0.44,Classical,0.31,accented,1
+A C A G E,176,0.97,0.87,0.83,Jazz,0.79,legato,10
+F A E B A E E E,149,0.72,0.9,0.7,Jazz,0.8,legato,7
+C E C E C B C C,140,0.76,0.72,0.67,Jazz,0.99,legato,10
+B D A F D,195,0.95,0.73,0.91,Jazz,0.64,tenuto,10
+C B C C E E D B E E,148,0.82,0.9,0.89,Jazz,0.87,staccato,7
+A B F E F G E A E F D,62,0.32,0.17,0.16,Classical,0.33,accented,4
+G G F D D G C D C C C,155,0.9,0.77,0.78,Jazz,0.61,staccato,9
+F D D C G C B C A F A,143,0.85,0.72,0.87,Jazz,0.74,accented,8
+B E A A D A G G B E F G,77,0.27,0.04,0.28,Classical,0.37,accented,2
+E G D F B F C A E A A D C E,161,0.84,0.72,0.67,Jazz,0.82,accented,7
+A G G D A E F D A A B C F,93,0.17,0.25,0.37,Classical,0.47,legato,1
+E D B G A G,94,0.16,0.21,0.4,Classical,0.35,tenuto,2
+E C G F A B D D B G A C B,70,0.18,0.25,0.38,Classical,0.49,legato,1
+A G B A A G D G D,165,0.92,0.85,0.77,Jazz,0.76,tenuto,9
+F B B B D B D E,158,0.71,0.76,0.83,Jazz,0.91,accented,7
+C C D B B G D B C B E B G A,186,0.87,0.87,0.67,Jazz,0.71,accented,9
+B A A F D B E B,70,0.17,0.07,0.25,Classical,0.45,staccato,4
+E C G D G A D B,175,0.82,0.94,0.91,Jazz,0.65,tenuto,7
+F F F A A G E B E E B G F E,69,0.22,0.26,0.48,Classical,0.5,accented,3
+G E D A E C B B A,67,0.24,0.11,0.33,Classical,0.33,tenuto,1
+A G B G C G G,144,0.94,0.78,0.92,Jazz,0.71,legato,10
+A F F G D B C F C,93,0.33,0.05,0.42,Classical,0.39,legato,3
+D C A C F D B F B C,81,0.32,0.24,0.26,Classical,0.32,legato,2
+G A B C C,197,0.88,0.81,0.76,Jazz,0.82,accented,8
+G F A G G B B E,160,0.95,0.91,0.88,Jazz,0.73,staccato,10
+D D D G C E,75,0.29,0.3,0.45,Classical,0.25,tenuto,4
+F B C F D C F B E D C A F,76,0.19,0.22,0.11,Classical,0.31,tenuto,3
+C A A D A C E C B G F,71,0.39,0.15,0.12,Classical,0.48,tenuto,1
+B D E E D B C D A A G,85,0.22,0.08,0.1,Classical,0.42,legato,4
+A B F B F C B A C E A C D,83,0.21,0.23,0.34,Classical,0.48,tenuto,2
+B C C D E G D E F,64,0.1,0.12,0.17,Classical,0.39,accented,4
+E G F A G,180,0.91,0.98,0.89,Jazz,0.83,staccato,8
+C G E A E B E C D E A D B B,156,0.95,0.79,0.92,Jazz,0.97,accented,7
+C D G B A A E E B B F,197,0.92,0.79,0.73,Jazz,0.72,legato,9
+F F D E F F F F D A C,181,0.81,0.8,0.87,Jazz,0.69,staccato,7
+C A F A A A F,177,0.88,0.92,0.78,Jazz,0.62,legato,10
+D C D A C A B B D C C B,93,0.24,0.09,0.28,Classical,0.31,legato,4
+B B D C C B G F G D D A F B,143,0.91,0.93,0.75,Jazz,0.96,legato,7
+C D C B C A,93,0.36,0.1,0.25,Classical,0.4,legato,4
+B C F F A B G B B G B G G,68,0.2,0.16,0.47,Classical,0.36,staccato,1
+G D F C B,170,0.99,0.91,0.75,Jazz,0.98,legato,8
+A F D C B,148,0.96,0.73,0.74,Jazz,0.86,accented,10
+C F G F D B B,189,1.0,0.94,0.88,Jazz,0.62,tenuto,8
+A F G B A A,81,0.36,0.28,0.42,Classical,0.34,legato,3
+C A B D D A B G C E B C D,99,0.19,0.01,0.4,Classical,0.42,staccato,1
+F A D G B A C A F,71,0.24,0.09,0.4,Classical,0.44,legato,1
+G E E G D C F E C F A F,63,0.16,0.29,0.4,Classical,0.42,tenuto,3
+D F C D B F E D E,65,0.22,0.19,0.44,Classical,0.5,legato,1
+E D D A E D,186,0.9,0.73,0.72,Jazz,0.65,tenuto,7
+E B F G B C D A C G A D C,75,0.34,0.08,0.18,Classical,0.44,accented,3
+D E G E G F G E D G E F A G,166,0.91,1.0,0.77,Jazz,0.77,accented,10
+E D C B B F F C F D,96,0.25,0.06,0.44,Classical,0.28,tenuto,4
+E C G C B B E D A E C G B,188,0.98,0.94,0.93,Jazz,0.68,accented,10
+C F F B A D,88,0.21,0.14,0.22,Classical,0.38,staccato,4
+C G B E C A D D G E E B E,66,0.12,0.18,0.37,Classical,0.26,legato,1
+A C C E D F A,91,0.24,0.18,0.16,Classical,0.29,legato,4
+E E D C D B A D E,187,0.86,0.96,0.88,Jazz,0.85,accented,7
+F A F F G C D F D,145,0.71,0.88,0.82,Jazz,0.63,legato,7
+B B F C E B A F D D D A B,149,0.91,0.77,0.95,Jazz,0.82,tenuto,9
+A F B B A B G E G C F E D B,74,0.27,0.01,0.4,Classical,0.48,accented,3
+F C F F E E A,196,0.83,0.89,0.87,Jazz,0.99,accented,7
+A E F A G G F A B D B,193,0.8,0.97,0.87,Jazz,0.88,legato,8
+A A G D D D B C E B F,196,0.97,0.99,0.86,Jazz,0.97,staccato,10
+F D E C G E E D B A E C G,198,0.8,0.8,0.98,Jazz,0.92,accented,9
+F F B C A E F G D G B,156,0.78,0.87,0.78,Jazz,0.77,accented,8
+E A C D A F A B G F E F A F,71,0.21,0.2,0.39,Classical,0.48,staccato,3
+G E B B E C G B G B E,145,0.72,0.92,0.72,Jazz,0.78,tenuto,10
+C C F D G A C D D B C B F D,72,0.2,0.11,0.12,Classical,0.38,tenuto,2
+F A C F F A F F D B G D A E,96,0.19,0.3,0.23,Classical,0.48,legato,3
+D C G G F C E C,73,0.3,0.16,0.28,Classical,0.47,tenuto,4
+G G B E A,60,0.15,0.23,0.18,Classical,0.41,accented,3
+C E F D D D F D F D G G,96,0.32,0.22,0.27,Classical,0.24,staccato,4
+F C B A F E A G,77,0.17,0.07,0.48,Classical,0.34,tenuto,1
+A G B G G G C D E B C E,195,0.95,0.93,0.96,Jazz,0.97,staccato,10
+G F C C D E F E G G E D A,71,0.25,0.04,0.15,Classical,0.28,accented,2
+G B F G E C F C E D D,97,0.14,0.01,0.47,Classical,0.48,legato,1
+D A G G F G F B C F D E E A,61,0.12,0.29,0.47,Classical,0.41,legato,2
+G F A A A C A C G B,79,0.22,0.01,0.26,Classical,0.48,staccato,4
+G A E C B G D A A F,188,0.92,0.87,0.72,Jazz,0.69,legato,7
+E B F B D,91,0.29,0.17,0.46,Classical,0.43,legato,4
+E A C D B,170,0.77,0.84,0.62,Jazz,0.81,staccato,10
+B D D A C E D D A B,60,0.26,0.3,0.42,Classical,0.5,legato,3
+F F C D F B D A D F B D,142,0.78,0.77,0.98,Jazz,0.63,tenuto,10
+E E F B F D A,168,0.71,0.96,0.74,Jazz,0.86,legato,9
+E D D F F C C D D D D G C,84,0.29,0.23,0.44,Classical,0.43,staccato,1
+F D D E F G E,94,0.38,0.08,0.34,Classical,0.3,accented,3
+C G B G G G D G A,195,0.72,0.93,0.63,Jazz,0.82,staccato,8
+C G E E A F E,91,0.39,0.25,0.45,Classical,0.36,accented,2
+A D E E E F D B E F F C,183,0.87,0.73,0.83,Jazz,0.67,accented,7
+B A E F B,191,0.98,0.77,0.73,Jazz,0.99,accented,7
+C G G D A E B,79,0.26,0.22,0.18,Classical,0.25,tenuto,3
+E D B A D A C C E,90,0.29,0.28,0.14,Classical,0.34,legato,1
+G A G B D C A,77,0.27,0.17,0.22,Classical,0.38,accented,3
+D D G G G C A D G C,91,0.15,0.0,0.43,Classical,0.39,accented,1
+D F A A F C F G,82,0.36,0.3,0.2,Classical,0.25,staccato,3
+E C F D E C G C F,173,0.97,0.9,0.86,Jazz,0.82,tenuto,7
+C B D G D E E F,185,0.93,0.93,0.91,Jazz,0.69,legato,8
+B B F F A A C B G G A C C C,180,0.99,0.73,0.8,Jazz,0.77,accented,10
+F D A B F C,81,0.2,0.29,0.2,Classical,0.34,legato,3
+E D D B C G C G G,159,0.91,0.87,0.64,Jazz,0.97,accented,8
+G D C G D C F A B C,81,0.21,0.05,0.44,Classical,0.3,staccato,2
+B D A E A,99,0.11,0.22,0.28,Classical,0.44,accented,4
+G B A A D D G,190,0.9,0.8,0.75,Jazz,0.89,tenuto,7
+A D G A C D D E F,163,0.87,0.88,0.96,Jazz,0.89,tenuto,9
+F D C E E,145,0.8,0.76,0.93,Jazz,0.94,staccato,7
+B A D B B D G,98,0.22,0.19,0.25,Classical,0.3,staccato,4
+G D E C D B E F F D C E,178,0.97,0.71,0.7,Jazz,0.68,accented,7
+A C D E C D C F F,68,0.39,0.11,0.41,Classical,0.33,staccato,2
+E C B F B A D C B D,161,0.79,0.97,0.91,Jazz,0.75,staccato,10
+A F A F D B D D B A A B,69,0.14,0.02,0.4,Classical,0.2,accented,1
+A E F C G F,169,0.96,0.81,0.61,Jazz,0.76,accented,7
+C G D G B D D C F,165,0.98,0.76,0.75,Jazz,0.61,legato,9
+D E A B D B A G A C G G F,198,0.86,0.92,0.82,Jazz,0.7,legato,9
+G F F E B B E G D A,89,0.39,0.01,0.48,Classical,0.37,accented,4
+D G A C B,177,0.75,0.77,0.72,Jazz,0.84,tenuto,7
+B F C A E C E G E C,91,0.2,0.2,0.2,Classical,0.27,accented,2
+D A B F A B B G F B F D D D,148,0.93,0.95,0.78,Jazz,0.84,staccato,7
+C D B B F G B E D C,195,0.74,0.72,0.78,Jazz,0.67,legato,9
+F A F A B E G F B,83,0.18,0.04,0.16,Classical,0.43,tenuto,4
+B E C A E E B D,87,0.22,0.02,0.41,Classical,0.25,legato,3
+E F F E B G B D,97,0.11,0.13,0.25,Classical,0.39,staccato,2
+B D B E A F G A G G F F B F,90,0.27,0.29,0.36,Classical,0.4,tenuto,4
+B A B B A A C,60,0.16,0.03,0.45,Classical,0.33,legato,2
+F A A E E D B F G C,194,0.71,0.8,0.71,Jazz,0.76,accented,9
+B B F A G B D,193,0.95,0.87,0.61,Jazz,0.99,staccato,8
+A B C E C D G B G B E D C,89,0.21,0.16,0.44,Classical,0.36,tenuto,2
+C A D E A E A D G A,81,0.16,0.26,0.14,Classical,0.2,staccato,3
+A E A B B D G A C C D E A,65,0.17,0.05,0.22,Classical,0.42,accented,3
+E C F E F E G E G,148,0.96,0.89,0.86,Jazz,0.98,staccato,10
+E C C B G F E D B A C C C F,197,0.72,0.71,0.68,Jazz,0.69,accented,9
+C B G G B E E F,145,0.81,0.76,0.83,Jazz,0.88,tenuto,9
+A B D E G,84,0.29,0.26,0.22,Classical,0.34,tenuto,2
+B F G A D C C E C A F F F,95,0.34,0.04,0.42,Classical,0.46,accented,3
+D B D C F E,155,0.97,0.98,0.83,Jazz,0.8,staccato,7
+D E D D D B B A F E C D,94,0.11,0.23,0.43,Classical,0.39,legato,4
+A B C F E F,154,0.85,0.94,0.8,Jazz,0.98,tenuto,10
+D D F D F,63,0.18,0.07,0.22,Classical,0.37,accented,3
+G A C F F,147,0.76,0.75,0.62,Jazz,0.95,staccato,10
+A G B E F D,144,0.76,0.88,0.89,Jazz,0.75,accented,8
+F D B B D G F B G G,94,0.38,0.14,0.21,Classical,0.32,legato,4
+B C G F G G G D B B,84,0.34,0.15,0.25,Classical,0.41,legato,4
+D F G C E G,61,0.4,0.06,0.14,Classical,0.22,staccato,1
+G D B G E C B A A G C A,65,0.28,0.06,0.29,Classical,0.4,tenuto,3
+E F E E C D,187,0.8,0.94,0.87,Jazz,0.83,accented,9
+E E B C B D E D F A A A B,98,0.22,0.19,0.46,Classical,0.33,staccato,4
+D D A G B D B B F D C A,193,0.96,0.99,0.83,Jazz,0.62,legato,7
+E E D A E,150,0.72,0.9,0.8,Jazz,0.81,accented,10
+F E A C A G F F A D,197,0.97,0.81,0.83,Jazz,0.6,accented,7
+A E B A F C C E,80,0.12,0.04,0.41,Classical,0.22,tenuto,2
+D F B A A B G A A,96,0.16,0.09,0.4,Classical,0.21,staccato,4
+A B C E C C E B D A B C A,76,0.37,0.01,0.38,Classical,0.49,staccato,2
+B G E B B B F B B E D,89,0.23,0.11,0.35,Classical,0.44,tenuto,3
+B E F G E C E G F D B,159,0.94,0.75,0.76,Jazz,0.87,legato,9
+C F F E B D C B A G,85,0.39,0.1,0.42,Classical,0.46,accented,3
+G G E B G G B G F F,168,0.81,0.88,0.71,Jazz,0.99,accented,7
+G E A E E D B B D C D,86,0.11,0.15,0.12,Classical,0.22,legato,4
+C C F A B B D,67,0.15,0.08,0.13,Classical,0.44,accented,2
+F A D B F D C C E B,68,0.17,0.08,0.45,Classical,0.35,accented,3
+D F B B C D F E B,171,0.88,0.99,0.85,Jazz,0.91,legato,10
+F F F A F B,64,0.28,0.23,0.4,Classical,0.4,tenuto,3
+G B B A E E A D F F D D C,160,0.72,0.73,0.8,Jazz,0.81,accented,10
+C E F D B G C F F D B,87,0.2,0.05,0.18,Classical,0.39,accented,1
+F F F B D G D C D F E,74,0.27,0.16,0.34,Classical,0.3,staccato,3
+F F B F E A A C G D,62,0.13,0.29,0.3,Classical,0.39,accented,3
+D B F A C F E G B C A A D E,65,0.34,0.1,0.44,Classical,0.44,accented,1
+A F E G C C A A C,70,0.36,0.19,0.25,Classical,0.26,accented,3
+G C D B A,67,0.13,0.06,0.11,Classical,0.35,staccato,2
+F G D E F B C A C E,69,0.34,0.17,0.32,Classical,0.49,staccato,2
+D G D G A F G C F A C F G,191,0.81,0.95,0.82,Jazz,0.72,staccato,7
+D C G E D G D F C C G,142,0.99,0.83,0.72,Jazz,0.81,tenuto,7
+F D E E D E C E F G D A B D,98,0.33,0.22,0.47,Classical,0.42,tenuto,2
+A D E F B E E F F B B G,174,0.74,0.93,0.69,Jazz,1.0,accented,10
+D G G G A E A E A F A F E,89,0.21,0.06,0.48,Classical,0.41,staccato,2
+D B E G A E B,188,0.71,0.71,0.98,Jazz,0.83,accented,10
+D B D A E E G B B E D C E,153,0.79,0.86,0.85,Jazz,0.84,tenuto,8
+C A D E D A,145,0.82,0.9,0.92,Jazz,0.85,accented,9
+E E G C E,193,0.7,0.98,0.72,Jazz,0.68,accented,8
+B D D G F D C G F F E A B,144,0.74,0.82,0.64,Jazz,0.81,staccato,8
+F B B B E,96,0.24,0.22,0.43,Classical,0.43,tenuto,3
+A B A D A,189,0.74,0.96,0.85,Jazz,0.74,staccato,10
+G E C B C E E G B A B F,181,0.87,0.94,0.81,Jazz,0.64,tenuto,10
+D A E B G F E,69,0.12,0.16,0.23,Classical,0.27,staccato,2
+C D E D B C B,81,0.13,0.1,0.3,Classical,0.42,accented,1
+A F E E F,87,0.3,0.2,0.42,Classical,0.39,tenuto,3
+D C C A C F A B F A F A A,181,0.81,0.72,0.74,Jazz,0.67,tenuto,9
+F G F B G F,66,0.32,0.16,0.28,Classical,0.44,tenuto,2
+G A E E A D E A C A G B A F,76,0.14,0.11,0.29,Classical,0.33,accented,2
+E G D G E E E G B D,141,0.85,0.92,0.8,Jazz,0.84,accented,9
+F F B G F B A A B G C E D C,99,0.38,0.2,0.29,Classical,0.31,tenuto,4
+F F C E C A B D A B F D G,80,0.31,0.24,0.2,Classical,0.33,accented,2
+G A D G C,94,0.18,0.12,0.21,Classical,0.27,legato,4
+G D C F D C,181,0.74,0.72,0.62,Jazz,0.66,tenuto,10
+D F F B A A C D D B,63,0.3,0.08,0.43,Classical,0.31,staccato,4
+G F F E G A,174,0.89,0.84,0.91,Jazz,0.69,staccato,7
+E D E D B C,76,0.29,0.05,0.49,Classical,0.41,staccato,3
+E E B C F A E G B G A F F D,62,0.36,0.12,0.35,Classical,0.36,legato,3
+G F G D E B B D C B D A E,77,0.36,0.22,0.23,Classical,0.35,tenuto,2
+C D F C B D F B A B C G,79,0.34,0.23,0.4,Classical,0.49,tenuto,4
+G G A A D F E C G C F F E,159,0.86,0.73,0.73,Jazz,0.81,accented,7
+A G E C E F E D G A F G G A,150,0.99,0.8,0.99,Jazz,0.68,tenuto,10
+A C C C A F D B,140,0.96,0.85,0.73,Jazz,1.0,accented,8
+A G C D D D A,95,0.18,0.15,0.29,Classical,0.38,staccato,3
+A G G G F A,178,0.9,0.85,0.88,Jazz,0.67,staccato,7
+D A F D B B F D B C E D E G,64,0.23,0.02,0.16,Classical,0.32,tenuto,2
+B B C E C B C G F G A E G,63,0.31,0.07,0.35,Classical,0.39,legato,4
+B A D B G D,76,0.12,0.06,0.23,Classical,0.31,staccato,4
+D G A E F F B F C E B C D,70,0.21,0.05,0.38,Classical,0.49,accented,1
+A D D D C A,163,1.0,0.87,0.64,Jazz,0.78,tenuto,10
+B B E C A G C C,94,0.35,0.26,0.39,Classical,0.38,accented,2
+A F A D B E C C G,165,0.75,0.93,0.88,Jazz,0.67,legato,10
+E C C G D C B E G A A A E,71,0.32,0.14,0.49,Classical,0.37,legato,3
+F F A B F D G B G A G C G,77,0.11,0.18,0.48,Classical,0.5,staccato,3
+A G E B A G G,155,0.84,0.7,0.67,Jazz,0.8,legato,8
+C A D C C D C A A A F,92,0.12,0.22,0.24,Classical,0.5,accented,1
+G F C C E G C F C D G C B,77,0.16,0.27,0.14,Classical,0.46,staccato,2
+D C E G G D B,191,0.87,0.87,0.87,Jazz,0.63,legato,8
+C D G A B A F A D B A E C G,159,0.99,0.91,0.8,Jazz,0.67,accented,7
+E B A G C G A D B B B B,179,0.94,0.73,0.75,Jazz,0.91,staccato,9
+D D F C F D D B G B G B,169,0.84,0.83,0.72,Jazz,0.91,staccato,9
+E D B C A,97,0.14,0.16,0.35,Classical,0.34,staccato,3
+F D A A A,199,0.9,0.84,0.73,Jazz,0.72,tenuto,8
+G A A B B G C E C,148,0.71,1.0,0.71,Jazz,0.65,tenuto,10
+F E A F A B B A E G G G C G,68,0.1,0.23,0.4,Classical,0.45,tenuto,4
+E C C D E D E G F A F B E,80,0.27,0.24,0.2,Classical,0.37,accented,1
+E C E F G G E D E D,168,0.85,0.96,0.68,Jazz,0.99,tenuto,10
+G C D A A F A C A G E G B G,181,0.89,0.74,0.8,Jazz,0.86,staccato,8
+D B E C C E A F,199,0.9,0.94,0.71,Jazz,0.81,staccato,10
+A E A B C A C B G F D G D A,173,0.81,0.81,0.9,Jazz,0.78,legato,7
+C C B F D A B D G F A A,61,0.36,0.0,0.12,Classical,0.38,legato,1
+E F D G G G E,185,0.73,0.98,0.86,Jazz,0.94,legato,9
+A D G C F G E,151,0.71,0.99,0.98,Jazz,0.71,staccato,8
+F E D B A C F E F B,67,0.33,0.24,0.47,Classical,0.24,tenuto,2
+E A F F G A E A D G E G A C,92,0.27,0.28,0.26,Classical,0.39,legato,3
+G A F F C D F E F E B,80,0.14,0.04,0.47,Classical,0.29,staccato,4
+B B C G D D D G D D E,156,0.93,0.78,0.73,Jazz,0.72,legato,8
+G D G E A,60,0.3,0.23,0.38,Classical,0.42,accented,3
+F G C F D F,158,0.79,0.82,0.83,Jazz,0.77,accented,8
+G B B F F C C F F A B C C D,68,0.33,0.1,0.48,Classical,0.22,accented,3
+G B B C C E C,167,0.74,0.71,0.86,Jazz,0.63,accented,9
+C E E G F C E E B C,83,0.24,0.04,0.39,Classical,0.26,accented,3
+G B D F G B G E C F B C,150,0.91,0.92,0.88,Jazz,0.97,accented,7
+G G F A C G D,72,0.21,0.04,0.26,Classical,0.35,tenuto,3
+G G E B E F B G D A A E E A,159,0.8,0.72,0.79,Jazz,0.71,accented,9
+F G A D C D A F E G A,99,0.31,0.08,0.42,Classical,0.49,legato,2
+B B F G A E G G B D G E,63,0.14,0.01,0.47,Classical,0.24,accented,2
+B E F C C G A B F,197,0.96,1.0,0.83,Jazz,0.9,accented,8
+C D G F B,153,0.97,0.74,0.71,Jazz,0.97,tenuto,8
+G G F G F B C C G,145,0.74,0.83,0.96,Jazz,0.74,staccato,9
+B G F D F G D F,163,0.78,0.7,0.63,Jazz,0.83,accented,9
+D F E A B A,158,0.76,0.71,0.94,Jazz,0.66,tenuto,8
+A B F F C B D G F G D,90,0.34,0.26,0.49,Classical,0.43,legato,2
+D F A A E D A A F G G G C,92,0.23,0.12,0.3,Classical,0.31,staccato,3
+G G B A A B G C C C E D,180,0.92,0.8,0.85,Jazz,0.86,staccato,10
+C B F G F G F E,97,0.3,0.22,0.42,Classical,0.43,accented,2
+D F C B A E A C D F,99,0.12,0.13,0.38,Classical,0.37,legato,4
+G B F B D C C B E A G,186,0.76,0.79,0.65,Jazz,0.63,staccato,9
+A G E C C E G C G F E F C G,152,0.74,0.99,0.65,Jazz,0.64,accented,9
+A A B F G A E C E F C F G,189,0.9,0.94,0.69,Jazz,0.67,staccato,9
+F A F B C F E G F C,86,0.25,0.22,0.41,Classical,0.44,accented,1
+C D B D E B,173,0.79,0.88,0.74,Jazz,0.61,accented,8
+B B D A G D,198,0.76,0.75,0.63,Jazz,0.87,accented,9
+A G E F D B D D G,68,0.32,0.17,0.5,Classical,0.33,tenuto,3
+E E A D B D D,145,0.89,0.93,0.87,Jazz,0.87,accented,7
+B G A E F A C,145,0.73,0.84,0.94,Jazz,0.82,staccato,7
+F B E E C,196,0.81,0.84,0.93,Jazz,0.86,accented,9
+D D G A F B D B D C E G D F,81,0.26,0.11,0.2,Classical,0.23,accented,2
+G A F G G G C,92,0.12,0.3,0.38,Classical,0.25,accented,2
+C A C E C B E,154,0.88,0.75,0.64,Jazz,0.87,accented,7
+E C E C G,178,0.76,0.73,0.9,Jazz,0.88,legato,10
+G D A E A F E G B G A,164,0.94,0.9,0.77,Jazz,0.7,staccato,9
+G G A E C B D A C B C F D,140,0.7,0.89,0.74,Jazz,0.64,legato,10
+B F F C A A E D D,191,0.84,0.79,0.97,Jazz,0.69,staccato,7
+G G F F A,89,0.26,0.0,0.39,Classical,0.42,tenuto,2
+B C F E E F E,60,0.19,0.21,0.33,Classical,0.31,staccato,4
+F C C C A G A F,79,0.12,0.26,0.34,Classical,0.23,legato,1
+G G D F F C C,97,0.33,0.21,0.35,Classical,0.47,staccato,4
+G C F D E A B C A D F C F,93,0.15,0.16,0.3,Classical,0.23,tenuto,4
+G B A A G F E B,174,0.85,0.8,0.96,Jazz,0.61,accented,8
+E G E G D C F C C D C C,192,0.84,0.85,0.65,Jazz,0.92,legato,10
+E E A F C F E B E G,70,0.28,0.19,0.41,Classical,0.25,tenuto,1
+A F G G D G F B A A D B,80,0.34,0.01,0.42,Classical,0.29,staccato,1
+G B F C B C C B,99,0.13,0.04,0.15,Classical,0.4,accented,3
+F F E D A G A F,88,0.3,0.07,0.3,Classical,0.44,staccato,2
+B G D C E A B,169,0.72,0.8,0.78,Jazz,0.98,staccato,7
+E A D B A C D,81,0.14,0.12,0.47,Classical,0.26,accented,2
+B E C D E A A A E C C E F A,93,0.18,0.28,0.37,Classical,0.21,legato,1
+F C E B G F G D B,170,0.77,0.97,0.89,Jazz,0.9,tenuto,10
+C E C G B G C D G E D C B,163,0.8,0.74,0.89,Jazz,0.66,accented,7
+F E F B G B B E B,175,0.93,0.76,0.89,Jazz,0.87,accented,10
+D A A F C B G C B B B,84,0.16,0.23,0.21,Classical,0.24,tenuto,2
+G F E B D A D B F,151,0.87,0.92,0.87,Jazz,0.71,staccato,7
+B A A B D B E C A B A A,89,0.25,0.15,0.16,Classical,0.45,accented,4
+C A E D D F F F D G E D B B,73,0.29,0.14,0.43,Classical,0.45,staccato,4
+G G B E B E A D,193,0.91,0.92,0.67,Jazz,0.77,accented,9
+E A G C D F,84,0.14,0.16,0.34,Classical,0.5,tenuto,3
+C A E E B B A G E,156,0.93,0.74,0.91,Jazz,0.78,tenuto,9
+F B G A A B C,159,0.72,0.78,0.9,Jazz,0.97,tenuto,9
+F G C D E B E B F C,175,0.8,0.78,0.9,Jazz,0.74,staccato,8
+C E F G B G A D G,170,0.84,0.95,0.88,Jazz,0.99,tenuto,10
+G C E G C A A C B A,179,0.94,0.99,0.92,Jazz,0.6,accented,7
+B G C D D F B F F C,189,0.83,0.92,0.73,Jazz,0.98,accented,8
+D F C D E,80,0.27,0.27,0.28,Classical,0.4,legato,3
+A G G C D A E C A G G C A,95,0.33,0.07,0.19,Classical,0.28,staccato,3
+E A G G E E G B,170,0.76,0.8,0.92,Jazz,0.92,accented,10
+C F E D F D F E C F G A,189,0.84,0.76,0.64,Jazz,0.9,legato,8
+E D E A D B A B D F B E,67,0.14,0.02,0.18,Classical,0.28,accented,2
+A E A C F E A A,81,0.16,0.01,0.3,Classical,0.37,staccato,4
+A B G A C C D C,68,0.13,0.29,0.21,Classical,0.33,tenuto,3
+C C G A B D B E A G,76,0.26,0.09,0.38,Classical,0.42,tenuto,1
+F B E B C D B F,166,0.89,0.96,0.91,Jazz,0.85,staccato,7
+G F A D A C D B,70,0.11,0.22,0.2,Classical,0.48,accented,1
+F G B C E D D,76,0.15,0.17,0.26,Classical,0.26,legato,2
+A D G A A C A D A D D B,91,0.28,0.27,0.24,Classical,0.26,legato,4
+A B A F E G D B G G C,181,0.86,0.79,0.87,Jazz,0.86,staccato,9
+A A C A E A A G E D E E D G,94,0.38,0.06,0.43,Classical,0.27,tenuto,3
+E D C B D B E C G G B,82,0.37,0.17,0.4,Classical,0.37,accented,1
+E F E D E A,155,0.82,0.79,0.91,Jazz,0.96,legato,8
+F E A A B D D A B G G,175,0.82,0.98,0.77,Jazz,0.99,tenuto,10
+E E B G A A B B G,81,0.26,0.04,0.31,Classical,0.21,staccato,2
+C B A E F A A,80,0.22,0.3,0.4,Classical,0.22,legato,3
+G G B D B G B B C D B B G,87,0.26,0.11,0.23,Classical,0.27,legato,4
+C D D E G C E E D F F G,88,0.31,0.26,0.42,Classical,0.39,staccato,4
+D A D E G E D E G,178,0.74,0.93,0.89,Jazz,0.75,accented,9
+E C F A D B E E F,153,0.98,0.8,0.87,Jazz,0.68,legato,10
+D G G E E F F B G C A F,179,0.84,0.71,0.9,Jazz,0.75,staccato,7
+A D G F C B,153,0.99,0.7,0.9,Jazz,0.71,staccato,8
+A F F A E C D F A,142,0.74,0.97,0.85,Jazz,0.94,accented,9
+B D F C G F B A E E D A D A,178,0.75,0.83,0.74,Jazz,0.79,legato,7
+C D C D G G F,144,0.86,0.91,0.94,Jazz,0.69,accented,7
+F F E A F A D G A A F B F,67,0.28,0.03,0.36,Classical,0.48,accented,2
+G D B G A A F E A A D G C D,178,0.82,0.86,0.75,Jazz,0.74,legato,8
+E G D G F E C E F E G D,176,0.97,0.75,0.76,Jazz,0.79,staccato,9
+B C F D B B,177,0.87,0.98,0.86,Jazz,0.73,staccato,10
+E D F B E B G E G D B,175,0.98,0.86,0.89,Jazz,0.64,staccato,7
+E C C D C A F D,70,0.27,0.04,0.42,Classical,0.44,tenuto,4
+B E E D C A A D F G A E,66,0.24,0.06,0.25,Classical,0.36,legato,4
+B G B A G B D B E E G A D F,154,0.91,0.84,0.81,Jazz,0.82,tenuto,8
+F B E B F B E A A,143,0.8,0.96,0.62,Jazz,0.77,accented,8
+C D G E C D G D A C,88,0.23,0.24,0.31,Classical,0.3,accented,4
+C D F D F A,96,0.22,0.06,0.48,Classical,0.38,staccato,4
+C A D E B A C,82,0.24,0.16,0.16,Classical,0.47,legato,3
+F D G A D,74,0.12,0.29,0.35,Classical,0.44,tenuto,3
+G B B F C F C A F D E F G,148,0.79,0.71,0.86,Jazz,0.87,accented,9
+A G B G C D B F E F A E,182,0.99,0.79,0.69,Jazz,0.93,tenuto,10
+B G C A D B B E B E,171,0.87,0.8,0.77,Jazz,0.92,staccato,9
+C B D B B C A F B B F D,194,0.89,0.96,0.7,Jazz,0.88,staccato,8
+E G D A F D E D A D A F E B,180,0.88,0.95,0.82,Jazz,0.69,staccato,9
+C C F A A,66,0.38,0.0,0.32,Classical,0.22,tenuto,1
+G A B B G B D,178,0.95,0.81,0.65,Jazz,0.77,accented,8
+G B C D F,86,0.3,0.3,0.11,Classical,0.23,tenuto,1
+G C D F D F E C C F G,68,0.37,0.1,0.14,Classical,0.22,legato,3
+F D D C G G C G A A A B,166,0.71,0.92,0.73,Jazz,0.89,tenuto,9
+C E F B C C,63,0.32,0.02,0.48,Classical,0.41,tenuto,4
+G D D G G F C C E A B,67,0.4,0.18,0.41,Classical,0.43,staccato,2
+D D E A G C F G,62,0.26,0.26,0.21,Classical,0.25,tenuto,2
+E C C A B D F D E C G C B B,151,0.86,0.74,0.65,Jazz,0.91,tenuto,10
+F C A D F A F B B F E,182,0.78,0.81,0.95,Jazz,0.67,tenuto,7
+C C G G F E B D D D E,61,0.22,0.19,0.28,Classical,0.32,tenuto,1
+G B C D B E F F B C G G C,171,0.96,0.78,0.95,Jazz,0.76,accented,8
+F F E D G F,98,0.39,0.23,0.22,Classical,0.39,staccato,1
+F G D G D,167,0.85,0.77,0.97,Jazz,0.99,tenuto,10
+D C D A G B B D C D,88,0.28,0.3,0.36,Classical,0.31,accented,4
+G E C G F G D E,90,0.23,0.08,0.19,Classical,0.2,staccato,2
+G E B F F,94,0.21,0.22,0.4,Classical,0.38,legato,3
+F F A E E E E D G D B B D D,75,0.25,0.14,0.4,Classical,0.28,accented,3
+A G F E A A E E F B D B,165,0.91,0.74,0.9,Jazz,0.94,staccato,10
+E B D A G G,98,0.14,0.06,0.23,Classical,0.47,legato,4
+D C F D G E A A C B A E B F,143,0.95,0.84,0.91,Jazz,0.68,legato,8
+G B C A G D B E E B B F G,154,0.93,0.93,0.66,Jazz,0.67,accented,10
+E G G D A B A,91,0.4,0.11,0.46,Classical,0.31,accented,4
+C A A E E B F B E G F D,76,0.24,0.28,0.27,Classical,0.27,accented,4
+C E G B D A D C E,170,0.92,0.89,1.0,Jazz,0.78,accented,10
+E F D F D,61,0.19,0.03,0.45,Classical,0.31,staccato,2
+B E E D G F G A G B,153,0.83,0.82,1.0,Jazz,0.84,legato,8
+E A D F A G,171,0.88,0.89,0.79,Jazz,0.65,legato,8
+A F C C B,177,0.8,0.7,0.62,Jazz,0.72,accented,10
+E F G B F C A G C B A A,187,0.73,0.85,0.78,Jazz,0.76,tenuto,9
+A D B F A G F,151,0.71,0.9,0.71,Jazz,0.65,legato,10
+F B G F F G,153,0.88,0.95,0.84,Jazz,0.84,accented,10
+E A B G F D C E A F,194,0.85,0.9,0.79,Jazz,0.87,tenuto,10
+B C F C G C B C G,170,0.84,0.85,0.77,Jazz,0.76,staccato,9
+C E C G F B C D A,171,0.86,0.95,0.65,Jazz,0.65,accented,8
+D D G C G B E D D,196,0.83,0.76,0.81,Jazz,0.86,tenuto,7
+D B A G C B D D B D B,90,0.22,0.03,0.4,Classical,0.31,tenuto,4
+A F A C F,181,0.88,0.84,0.83,Jazz,0.68,accented,9
+B E G E G E E,98,0.33,0.05,0.16,Classical,0.36,tenuto,2
+G F D F C A B C G F B G G,185,0.77,0.72,0.9,Jazz,0.8,legato,8
+A G A C B F C C G F,170,0.77,0.9,0.65,Jazz,0.94,legato,8
+C A F B E G A,73,0.18,0.1,0.47,Classical,0.4,tenuto,2
+G F F B G,66,0.22,0.05,0.46,Classical,0.5,tenuto,2
+E E A C C E G D B F D,78,0.21,0.23,0.33,Classical,0.22,legato,3
+D C G E F E D B B B G C,70,0.38,0.06,0.5,Classical,0.43,accented,2
+E C B E D D B C A,70,0.18,0.05,0.16,Classical,0.31,legato,2
+D G A C F C B F,154,0.95,0.79,0.71,Jazz,0.96,accented,9
+F B D D B G F E A E E G E,192,0.78,0.88,0.81,Jazz,0.66,staccato,9
+F F F C C D,190,0.73,0.95,0.74,Jazz,0.69,tenuto,9
+A G E G B B C E D,141,0.72,0.88,0.98,Jazz,0.7,tenuto,9
+E F A E E F,65,0.17,0.21,0.42,Classical,0.31,accented,2
+B E E C C G,187,0.86,0.78,0.67,Jazz,0.79,legato,10
+D B B A A F G D E E,166,1.0,0.93,0.95,Jazz,0.77,legato,7
+B G E C E F D G G F F,176,0.74,0.98,0.74,Jazz,0.72,accented,9
+A F F E A G F C G F C E E,197,0.86,0.92,0.72,Jazz,0.9,tenuto,7
+F A D F G G B E A C,160,0.7,0.75,0.99,Jazz,0.81,tenuto,9
+A E B G B C B,156,0.89,0.89,0.9,Jazz,0.69,accented,8
+D B E A A,186,0.76,0.71,0.98,Jazz,0.87,accented,8
+G C C E C D,147,0.74,0.77,0.87,Jazz,0.8,accented,8
+A A C B D C,78,0.28,0.15,0.12,Classical,0.28,legato,2
+E E C F B G D B E C G F B G,98,0.37,0.09,0.36,Classical,0.42,accented,4
+G C F G E A E D A A E G,155,0.92,0.93,0.97,Jazz,0.77,tenuto,7
+G G B B A,85,0.15,0.12,0.41,Classical,0.32,tenuto,2
+F D D F F F F A,179,0.76,0.7,0.72,Jazz,0.75,legato,9
+E B D F D C A F D D,174,0.83,0.88,0.98,Jazz,0.68,legato,8
+A A F G F B E B E D F C,175,0.9,0.84,0.97,Jazz,0.93,tenuto,9
+B F C G E,83,0.27,0.18,0.17,Classical,0.41,tenuto,3
+G B B B G F C C A,149,0.8,0.85,0.96,Jazz,0.81,legato,10
+D G C E G E A,94,0.3,0.18,0.47,Classical,0.27,tenuto,1
+A A B E G B G C G F E D,183,0.76,0.84,0.85,Jazz,0.7,staccato,8
+E B B E D A,90,0.28,0.23,0.27,Classical,0.49,accented,2
+D E C D G C,147,0.76,0.98,0.87,Jazz,0.96,staccato,10
+E D A D D C E E A E E,176,0.72,0.88,0.86,Jazz,0.87,accented,10
+F E B E E G F,177,0.97,0.89,0.81,Jazz,0.9,legato,9
+D F E G F G E D A A,190,0.8,0.95,0.75,Jazz,0.9,tenuto,9
+B C B D B A E D D,95,0.23,0.07,0.13,Classical,0.36,accented,4
+A B D G G B G E B A G C C F,159,0.96,0.95,0.72,Jazz,0.71,accented,8
+F G G B A D D,90,0.31,0.26,0.35,Classical,0.28,legato,2
+D G A B F B B,150,0.98,0.72,0.65,Jazz,0.84,staccato,7
+D C D E C G E F E,69,0.14,0.26,0.14,Classical,0.4,staccato,3
+F B C G A B,160,0.83,0.95,0.91,Jazz,0.93,tenuto,10
+F A E G B B D F,74,0.36,0.02,0.44,Classical,0.29,tenuto,1
+B A A C B B B,151,0.93,0.8,0.8,Jazz,0.75,staccato,9
+C A A C G B B E,145,0.88,0.85,0.75,Jazz,0.96,tenuto,9
+C C A D D F A C B B B,141,0.81,0.94,0.74,Jazz,0.9,tenuto,9
+G A C A G A D C,84,0.15,0.04,0.1,Classical,0.48,staccato,4
+C E F F E B,166,0.88,0.82,0.68,Jazz,0.78,legato,7
+G D D B G B F A C D B A D F,85,0.25,0.0,0.25,Classical,0.23,accented,1
+E G E E A,175,0.73,0.71,0.71,Jazz,0.67,accented,9
+E G F G G D D C,73,0.36,0.01,0.27,Classical,0.24,tenuto,4
+E B A C F A G F F A E E A A,99,0.23,0.13,0.47,Classical,0.37,legato,4
+E A E C G A D F B C G G,178,0.8,0.82,0.92,Jazz,0.84,staccato,8
+E F B G E D,67,0.35,0.18,0.34,Classical,0.29,tenuto,4
+D F E B D,95,0.16,0.08,0.2,Classical,0.47,accented,2
+C D D G G G G F E G,170,0.96,0.93,0.78,Jazz,0.73,staccato,8
+A F D G A C E E B D E D,85,0.24,0.04,0.25,Classical,0.23,accented,4
+A F D B G A E C A,162,0.73,0.96,0.79,Jazz,0.93,tenuto,10
+D E C D D,183,0.71,0.88,0.72,Jazz,0.77,tenuto,10
+D B F C E E E F E A B C B,96,0.26,0.14,0.22,Classical,0.46,tenuto,2
+D F A F D G A E C,169,0.74,0.99,0.99,Jazz,0.97,tenuto,8
+C B D D E,83,0.11,0.22,0.36,Classical,0.22,tenuto,2
+D G G B F E,195,0.97,0.98,0.82,Jazz,0.79,accented,8
+E E F B G E F C G E F F C C,73,0.4,0.21,0.25,Classical,0.24,staccato,4
+C B F G A G E D C B,62,0.28,0.28,0.34,Classical,0.43,legato,2
+D E F D D C G G B E C,86,0.2,0.11,0.44,Classical,0.35,staccato,3
+D E B E G E A A A G G A D,193,0.77,0.96,0.66,Jazz,0.85,legato,8
+B D F E D C F F D D G,61,0.37,0.09,0.33,Classical,0.3,staccato,2
+E E C E D E G C F,179,0.81,0.97,0.74,Jazz,0.89,accented,7
+C D E A B G B B B A,181,0.87,0.96,0.93,Jazz,0.62,accented,7
+A G A G B D C,185,0.89,0.89,0.75,Jazz,0.68,staccato,7
+G B B C C A G F D F,162,0.92,0.86,0.69,Jazz,0.72,accented,9
+C E D G B,153,0.88,0.79,0.94,Jazz,0.66,accented,8
+F G A C D F F C F,147,0.82,0.84,0.82,Jazz,0.71,accented,10
+E B B C E D G A A A G G B,95,0.39,0.21,0.25,Classical,0.28,tenuto,2
+D G A B E G B B F,174,0.71,0.83,0.83,Jazz,0.72,legato,9
+D G E D F B G B D F,63,0.19,0.19,0.1,Classical,0.38,accented,2
+D A A A G A G B E C A,171,0.7,0.92,0.75,Jazz,0.81,tenuto,9
+G C C C G D F,170,0.91,0.7,0.94,Jazz,0.93,tenuto,7
+D B E D A G B C,60,0.11,0.08,0.22,Classical,0.46,accented,2
+G C C F B B G F C F D B B A,151,0.74,0.74,0.64,Jazz,0.85,legato,10
+A B G B F G C B E C F,96,0.31,0.04,0.3,Classical,0.43,legato,2
+E B D A G G C F C D,94,0.21,0.21,0.34,Classical,0.36,accented,4
+D G F D F F G E D F,177,0.73,0.76,0.6,Jazz,0.75,tenuto,10
+E C E C D E E E G,60,0.17,0.24,0.29,Classical,0.48,legato,4
+D F B G C F,188,0.82,0.8,0.74,Jazz,0.9,legato,7
+C F B E G D G D,95,0.37,0.04,0.16,Classical,0.43,tenuto,4
+C D A F G G B B,66,0.24,0.26,0.38,Classical,0.28,staccato,4
+D E E G D F G E G,177,0.94,0.9,0.69,Jazz,0.71,accented,10
+F C B E A A F A A,75,0.23,0.26,0.13,Classical,0.31,accented,4
+G C B B C D A C A A B,95,0.11,0.1,0.12,Classical,0.41,accented,2
+C G A E F,166,0.91,1.0,0.89,Jazz,0.61,legato,9
+F B C B F A,145,0.73,0.84,0.86,Jazz,0.6,accented,10
+E B B G E,88,0.37,0.2,0.3,Classical,0.45,staccato,4
+G A C E C D C F F D,194,0.95,0.9,0.89,Jazz,0.71,staccato,8
+F G F F D B B C A A D,195,0.78,0.9,0.66,Jazz,0.76,legato,8
+F G D A A F A,66,0.24,0.19,0.3,Classical,0.49,accented,1
+B C G A A A A F A D G C D,88,0.19,0.08,0.47,Classical,0.44,legato,4
+F E G B F,92,0.26,0.16,0.25,Classical,0.24,tenuto,2
+G G B G G F E,69,0.24,0.24,0.13,Classical,0.26,legato,4
+F C G A F A C G E B,61,0.31,0.05,0.29,Classical,0.34,accented,1
+D F G B E F C B F,168,0.82,0.88,0.7,Jazz,0.88,legato,9
+B E F A D,64,0.4,0.14,0.36,Classical,0.46,accented,3
+B B B D G F F E A F,195,0.93,0.99,0.61,Jazz,0.82,tenuto,9
+G A F G C E C G G D G F A,162,0.78,0.73,0.99,Jazz,0.88,legato,8
+B E C C D E E G C,147,0.73,0.99,0.69,Jazz,0.85,tenuto,8
+C E B E F E B,74,0.3,0.2,0.18,Classical,0.26,accented,4
+F G G E F F C D E G B A C F,63,0.22,0.15,0.46,Classical,0.34,legato,3
+B B A B C B D B A E,154,0.7,0.75,0.77,Jazz,0.92,accented,10
+E C E E A F B G B E,86,0.2,0.24,0.18,Classical,0.42,legato,1
+C C D A E G C,63,0.15,0.01,0.41,Classical,0.22,accented,3
+G F C E F E D D,90,0.39,0.08,0.38,Classical,0.48,accented,3
+B G G D A F D C D D D C C,163,0.77,0.83,0.83,Jazz,0.69,accented,7
+G F A F C F,93,0.14,0.05,0.5,Classical,0.42,tenuto,4
+G D G E B G C,86,0.35,0.08,0.46,Classical,0.39,tenuto,4
+E D G E C A G,80,0.34,0.06,0.45,Classical,0.43,legato,3
+B D A G F B D A A E C B,184,0.75,0.71,0.77,Jazz,0.9,tenuto,9
+C C C G A A G C C,95,0.36,0.09,0.4,Classical,0.46,legato,4
+A F B D G A,83,0.32,0.24,0.39,Classical,0.26,tenuto,4
+C F D F A F,179,0.84,0.96,0.97,Jazz,0.73,legato,8
+C G A F F A,160,0.88,0.85,0.66,Jazz,1.0,accented,7
+G F A F E D A,150,0.98,0.96,0.76,Jazz,0.88,accented,10
+E D G A G E,72,0.21,0.02,0.29,Classical,0.47,staccato,2
+C G E C F G E,163,0.93,0.81,0.95,Jazz,0.61,legato,8
+C F E G E F G F G D A G,78,0.22,0.13,0.26,Classical,0.35,accented,2
+A D C A C A F E A A G G F G,153,0.96,1.0,0.84,Jazz,0.85,tenuto,10
+D G G A G C B A,80,0.37,0.15,0.46,Classical,0.32,staccato,4
+A F G C F A A B,157,0.72,0.86,0.68,Jazz,0.85,accented,9
+B G G D D B B D E G D,66,0.37,0.1,0.2,Classical,0.42,legato,4
+F C C C E F E A C E D E G A,89,0.24,0.1,0.32,Classical,0.43,staccato,1
+F A E G G G A B G D E,154,0.78,0.75,0.95,Jazz,0.64,staccato,8
+G F E D G C A B F B A G D,161,0.73,0.83,0.64,Jazz,0.98,staccato,9
+E E C C A A C F A,159,0.91,0.99,0.82,Jazz,0.98,staccato,9
+G E D D G,180,0.74,0.76,0.9,Jazz,0.66,legato,9
+A E B E B E,72,0.27,0.12,0.47,Classical,0.46,accented,2
+A A E D G D B A C,87,0.35,0.05,0.33,Classical,0.47,legato,1
+C E G C D C B,141,0.92,0.73,0.93,Jazz,0.87,staccato,7
+E D F F D F G F C,144,0.93,0.87,0.7,Jazz,0.96,accented,10
+D C F C C F G A B C E A G F,195,0.99,0.87,0.8,Jazz,0.73,legato,8
+F A G C F E,195,0.92,0.73,0.87,Jazz,0.91,staccato,9
+C D A D C,85,0.15,0.27,0.23,Classical,0.24,tenuto,1
+C C D G B C E B,68,0.34,0.11,0.4,Classical,0.26,accented,3
+F E D D B A E C B D,80,0.11,0.29,0.18,Classical,0.23,staccato,3
+G B E F B C,75,0.25,0.15,0.35,Classical,0.42,tenuto,1
+A D B C B C C,94,0.28,0.25,0.44,Classical,0.44,accented,1
+D F G C E,81,0.18,0.13,0.21,Classical,0.24,legato,3
+B A A D E C,148,0.88,0.76,0.79,Jazz,0.95,tenuto,7
+C A C D D,178,0.83,0.92,0.91,Jazz,0.91,accented,10
+D A C D F D E A C A F E D,97,0.36,0.07,0.42,Classical,0.26,tenuto,3
+D F C B B G,70,0.32,0.02,0.12,Classical,0.45,staccato,4
+B D F A E B E C,164,0.73,0.96,0.92,Jazz,0.73,legato,9
+D D E G A G E A C F C D C E,71,0.29,0.06,0.43,Classical,0.46,legato,3
+G G A G D G E A F G E E,73,0.17,0.29,0.34,Classical,0.27,legato,3
+D E C B B F E D G C A E,61,0.29,0.18,0.25,Classical,0.47,legato,2
+F D B B B F F,92,0.37,0.28,0.17,Classical,0.45,staccato,1
+A A F A C C C D C B C F,172,0.72,0.84,0.91,Jazz,0.62,staccato,10
+D G F E D C A G A D B,180,0.75,1.0,0.93,Jazz,0.74,accented,7
+G E F D B C A C G A G B,181,0.81,0.93,0.9,Jazz,0.96,accented,10
+G G C B G G C G F,142,0.85,0.83,0.81,Jazz,0.82,accented,10
+E F B G B,199,0.71,0.95,1.0,Jazz,0.79,accented,8
+B A C F C F D A D,83,0.31,0.12,0.11,Classical,0.33,tenuto,2
+B C C C A B,159,0.84,1.0,0.83,Jazz,0.74,staccato,8
+F D A C F F B F D F A,160,0.81,0.99,0.76,Jazz,0.81,staccato,7
+D F F C A C B G D F A E C,60,0.31,0.13,0.1,Classical,0.36,tenuto,1
+E F E A C,84,0.37,0.16,0.45,Classical,0.29,accented,3
+B G F F D C C B G,191,0.71,0.9,0.84,Jazz,0.85,legato,9
+G G F F E F A D F F D C A A,95,0.1,0.24,0.24,Classical,0.42,accented,3
+F F F C A,167,0.72,0.79,0.73,Jazz,0.81,tenuto,7
+B F E C A G G F,61,0.19,0.17,0.35,Classical,0.22,accented,2
+A G E F C A F E,83,0.33,0.03,0.21,Classical,0.28,tenuto,1
+A A D A G F G C F E D,93,0.15,0.01,0.19,Classical,0.38,accented,1
+C A B B F,159,0.84,0.73,0.79,Jazz,0.63,staccato,10
+E E B G B G E G D B B C F,70,0.27,0.28,0.35,Classical,0.24,tenuto,4
+G B D B B E D E,192,0.72,0.71,0.64,Jazz,0.63,accented,7
+B G E E B C E C F,77,0.15,0.07,0.32,Classical,0.48,legato,3
+C C E E D D A B E B C,180,0.93,0.83,0.66,Jazz,0.92,accented,10
+G E G A F G B A G D F C B,188,0.97,0.7,0.88,Jazz,0.91,legato,9
+C G E A C A A C D D A D,155,0.7,0.98,0.82,Jazz,0.85,legato,7
+B G E A F A F C C D C,96,0.4,0.02,0.27,Classical,0.27,accented,3
+G E E F E B A B B A F C E,198,0.88,0.99,1.0,Jazz,0.86,staccato,8
+B B F F E A F,60,0.25,0.09,0.33,Classical,0.48,legato,2
+G E F B E F,74,0.21,0.23,0.1,Classical,0.34,accented,4
+G D D D C B E C B C B C D,96,0.34,0.29,0.38,Classical,0.37,legato,4
+C F F D G,186,0.79,0.73,0.81,Jazz,0.81,tenuto,7
+G A E B D G,188,0.98,0.91,0.81,Jazz,0.66,staccato,7
+C E A F E B F A,71,0.34,0.11,0.36,Classical,0.35,legato,2
+B B F G D,164,0.83,0.88,0.66,Jazz,0.96,legato,10
+D C E D G F E G A B E,160,0.94,0.96,0.97,Jazz,0.66,legato,7
+E G C B C,149,0.97,0.89,0.81,Jazz,0.73,legato,7
+B D C G E G D F,155,0.83,0.94,0.77,Jazz,0.71,accented,9
+C G G D G F F,81,0.34,0.04,0.39,Classical,0.22,accented,1
+C D A A C C G B C A,93,0.38,0.27,0.3,Classical,0.24,tenuto,1
+A C A E A E D E D D,175,0.76,0.83,0.78,Jazz,0.71,legato,8
+E C B B C D A G A D F,162,0.7,0.92,0.89,Jazz,0.77,accented,9
+E G B D E B A D B,72,0.31,0.29,0.17,Classical,0.5,staccato,3
+E A G E C D C G E,71,0.21,0.09,0.21,Classical,0.34,legato,1
+B A C C E D G C B G D D C F,61,0.2,0.01,0.45,Classical,0.25,staccato,1
+F C C A B C E G F G A,83,0.17,0.08,0.19,Classical,0.4,legato,3
+F G G F E B A F C,68,0.12,0.12,0.21,Classical,0.37,staccato,2
+B A E G A F A F G D B B E,180,0.92,0.92,0.98,Jazz,0.7,tenuto,7
+F C G D D B D C D A C A G,98,0.37,0.04,0.35,Classical,0.47,legato,1
+G G C G G,191,0.85,0.89,0.85,Jazz,0.74,staccato,7
+G E A D C B C C C F,151,0.71,0.79,0.78,Jazz,0.81,tenuto,10
+C A C C F F F G A C E A E,77,0.38,0.16,0.35,Classical,0.48,staccato,2
+F E A C C E D E,94,0.34,0.15,0.4,Classical,0.46,tenuto,2
+E B A F F A E B B E,62,0.31,0.06,0.44,Classical,0.28,legato,3
+C B E B F D G G A,155,0.84,0.89,0.9,Jazz,0.69,staccato,7
+F A G G E,150,0.8,0.72,0.71,Jazz,0.89,accented,10
+G A G D F,152,0.95,0.7,0.73,Jazz,0.77,accented,8
+E F C B A F,198,0.97,0.96,0.75,Jazz,0.76,staccato,8
+C G C D B,197,0.75,0.75,0.94,Jazz,0.95,legato,8
+A B C A B,77,0.24,0.18,0.31,Classical,0.34,tenuto,1
+B A F E G F,180,0.97,0.86,0.62,Jazz,0.97,legato,7
+E G A D D B C E F C A,152,0.76,0.71,0.99,Jazz,0.61,tenuto,9
+C D D E G A E A E,186,0.76,0.85,0.94,Jazz,0.68,accented,7
+F F D C B B C G D,147,0.97,0.82,0.65,Jazz,0.69,legato,7
+E G E E D F C G,66,0.27,0.13,0.37,Classical,0.45,legato,3
+A D D C A B F B C C D F C F,88,0.12,0.18,0.35,Classical,0.35,legato,3
+B C G G D E E F D B,92,0.24,0.07,0.4,Classical,0.47,accented,4
+B C F C B B E F F A G,94,0.21,0.12,0.38,Classical,0.23,accented,3
+D C B C E C F F D,80,0.39,0.1,0.36,Classical,0.37,legato,4
+D E C D F F F A A B E F,158,0.87,0.72,0.79,Jazz,0.65,legato,10
+G E F A D F D B B C E A G,177,0.9,0.78,0.88,Jazz,0.95,accented,7
+D D D G C E E A D E B F E B,96,0.29,0.2,0.41,Classical,0.25,legato,3
+A F C G A,148,0.89,0.94,0.63,Jazz,0.68,accented,10
+F C E G A E A B A B B A,73,0.35,0.13,0.31,Classical,0.5,staccato,3
+E B B D C A C A E,188,0.95,0.9,0.71,Jazz,0.92,legato,10
+F A G E C G A G G F,141,0.86,0.86,0.71,Jazz,0.79,legato,10
+G F G E D G E B B,95,0.23,0.07,0.49,Classical,0.36,tenuto,3
+D E A E A F A G D F B A,75,0.33,0.03,0.41,Classical,0.37,legato,2
+D G F D G C F G B C B F G C,186,0.83,0.93,0.87,Jazz,0.64,staccato,8
+E C F E C D B A B,197,0.88,0.76,0.8,Jazz,0.88,accented,8
+G G G F C C B,63,0.21,0.28,0.2,Classical,0.23,accented,2
+A E B G D G F C E B E G G C,181,0.94,1.0,0.97,Jazz,0.74,tenuto,9
+A C D D E A F E E E D,186,0.71,0.99,0.69,Jazz,0.87,staccato,7
+D G F A D D A,187,0.73,0.84,0.99,Jazz,0.81,tenuto,10
+E E F G G A E C F C,142,0.7,0.92,0.89,Jazz,0.8,accented,7
+G A G D C E,160,0.96,0.93,0.74,Jazz,0.77,tenuto,10
+A C C E G A A B E A D F B,61,0.27,0.12,0.42,Classical,0.21,accented,3
+B D F F A,75,0.26,0.27,0.47,Classical,0.22,staccato,3
+A G D C G B,81,0.28,0.17,0.32,Classical,0.3,accented,2
+G B G B D G G C A D C F D B,62,0.26,0.22,0.42,Classical,0.23,legato,1
+G B B F B B D C,144,0.75,0.78,0.96,Jazz,0.99,staccato,9
+C D G A E A B D E G F F,199,0.8,0.86,0.63,Jazz,0.94,accented,7
+D F E E C G D D,73,0.38,0.11,0.44,Classical,0.47,accented,3
+G C A E D,63,0.21,0.13,0.37,Classical,0.33,staccato,2
+F E A E F D C F G C E B,167,0.96,0.77,0.68,Jazz,0.87,staccato,7
+E B E G G E G G G A G,179,0.75,0.86,0.62,Jazz,0.74,staccato,10
+C C C C C C B A C E C F C,190,0.87,0.71,0.92,Jazz,0.72,legato,7
+F D E G C E C D D,155,0.73,0.75,0.93,Jazz,0.64,staccato,7
+A G F D A D G C E D,193,0.86,0.75,0.79,Jazz,0.63,staccato,9
+F D E F F B E A A E E G C,152,0.87,0.73,0.71,Jazz,0.71,legato,7
+C G F B A C D D A E F E G,147,0.9,0.91,0.89,Jazz,0.86,staccato,9
+A D G D B G D A E E B A,89,0.25,0.03,0.29,Classical,0.23,legato,1
+C A F F F,96,0.13,0.2,0.47,Classical,0.49,tenuto,4
+A A C F G A G A F,151,0.72,0.82,0.73,Jazz,0.91,legato,9
+C D G D D F D A G,72,0.37,0.02,0.22,Classical,0.3,staccato,4
+F D F C D C E D C A G E,146,0.89,0.96,0.65,Jazz,0.92,legato,7
+E E C G E D C B E G,68,0.17,0.28,0.46,Classical,0.27,accented,3
+F C F C A B B F A,99,0.13,0.24,0.35,Classical,0.26,staccato,2
+G B A G E D B E D A E E D G,63,0.34,0.08,0.38,Classical,0.43,staccato,4
+G G A G D C A C,196,0.74,0.9,0.6,Jazz,0.64,accented,10
+F D G G E G C D E C,186,0.76,0.78,0.81,Jazz,0.89,accented,10
+A E A E G B E F D D,172,0.75,0.78,0.91,Jazz,0.77,accented,10
+G E E A C C F G G F G B B,180,0.98,1.0,0.87,Jazz,0.83,staccato,8
+G G G G B E D C A A,179,0.99,0.76,0.88,Jazz,0.94,legato,9
+E E C D G G D G,85,0.31,0.04,0.24,Classical,0.47,staccato,3
+G C E B A A C G A A,184,0.74,0.99,0.6,Jazz,0.95,accented,10
+A A D D D A F D C G F A C,170,0.88,0.94,0.98,Jazz,0.75,tenuto,10
+C B B E F A B E F G G B,95,0.11,0.13,0.38,Classical,0.34,accented,2
+F C A F G D E G F D D G,187,0.84,0.72,0.88,Jazz,0.86,legato,7
+F B F E B C A G G,173,0.7,0.81,0.64,Jazz,0.73,accented,9
+D B D B F A,173,0.86,0.75,0.94,Jazz,0.76,accented,9
+B F G A A G C D G F F E F G,70,0.3,0.18,0.12,Classical,0.3,staccato,3
+E B G D E A F C,97,0.22,0.21,0.13,Classical,0.48,tenuto,2
+B G D F F F F G E G A G D E,189,0.82,0.77,0.72,Jazz,1.0,accented,9
+E D G C C C D D C D C,172,0.9,0.84,0.79,Jazz,0.74,accented,7
+B C D C D G A,78,0.29,0.14,0.47,Classical,0.29,tenuto,3
+D G A F C G G E C F D,189,0.92,0.7,0.89,Jazz,0.65,legato,10
+F C A D D A C E C D B F G,78,0.17,0.28,0.27,Classical,0.21,accented,4
+F G F F F,63,0.32,0.13,0.42,Classical,0.4,tenuto,1
+G C B B G D D G E G,68,0.15,0.14,0.46,Classical,0.3,legato,2
+E E E E E A C F G B A E F G,184,0.75,0.74,0.79,Jazz,0.65,legato,8
+B C D B C,75,0.17,0.17,0.32,Classical,0.5,staccato,3
+A A F B C E,76,0.39,0.28,0.19,Classical,0.25,legato,3
+B D A A D A F,151,0.78,0.87,0.94,Jazz,0.97,tenuto,9
+A E C E C E F A B B C G,78,0.39,0.2,0.27,Classical,0.5,accented,1
+D G D E F G F A C E E,70,0.27,0.02,0.11,Classical,0.47,accented,1
+F C E E B D,182,0.73,0.87,0.92,Jazz,0.65,staccato,7
+E E B C F F G G A B F A D,85,0.25,0.02,0.33,Classical,0.47,tenuto,4
+B A C C F C B E,173,0.78,0.72,0.67,Jazz,0.8,staccato,7
+E D A A A E C,190,0.99,0.94,0.83,Jazz,0.69,tenuto,9
+E B F B G F A,78,0.15,0.16,0.13,Classical,0.43,legato,2
+F E F B D D D D B A F C E E,65,0.13,0.25,0.49,Classical,0.41,staccato,1
+A D B F F,85,0.15,0.14,0.3,Classical,0.36,tenuto,1
+D D E E E F B G C E C B,175,0.8,0.89,0.66,Jazz,0.74,tenuto,10
+E D G G G A D A A B E D D,60,0.11,0.14,0.17,Classical,0.45,tenuto,3
+F D G C C E E B D G B B C,151,0.88,0.95,0.79,Jazz,0.9,legato,10
+D E A A D G A A D B F F E,80,0.12,0.28,0.1,Classical,0.49,accented,4
+A E D F E A F B G C G A,187,0.74,0.86,0.87,Jazz,0.62,legato,9
+C G B F E E G,64,0.12,0.13,0.41,Classical,0.21,accented,4
+F G F B D C E D G F,74,0.31,0.22,0.28,Classical,0.22,staccato,1
+D G A D C G A E D C,74,0.38,0.22,0.41,Classical,0.22,staccato,2
+E C G E D F,170,0.76,0.75,0.8,Jazz,0.83,tenuto,8
+A D C B G D B F C A,170,0.73,0.73,0.79,Jazz,0.84,legato,10
+D A B A C B F E E G,196,0.8,0.89,0.81,Jazz,0.82,tenuto,9
+F C E F D B C C D C A B D A,199,0.99,0.99,0.78,Jazz,0.94,accented,10
+B A E E F G G E G,170,0.82,0.97,0.74,Jazz,0.87,accented,8
+C A B D G,94,0.38,0.27,0.2,Classical,0.32,staccato,4
+G F D A E A F A F A,91,0.18,0.17,0.35,Classical,0.5,accented,3
+A A F C C F E,156,0.73,0.76,0.74,Jazz,0.82,legato,10
+B A B A G C E,142,0.78,0.71,0.69,Jazz,0.67,staccato,9
+E E F C D,169,0.94,0.95,0.9,Jazz,0.75,legato,9
+B D E F A G E C G F,142,0.89,0.86,0.66,Jazz,0.78,staccato,9
+C A E D B G D G,152,0.95,0.88,0.91,Jazz,0.65,accented,10
+B C C C B F B E B,67,0.38,0.21,0.26,Classical,0.2,accented,1
+E B G E D D C B D F G F A F,188,0.91,0.74,0.83,Jazz,0.96,staccato,8
+F D G E G C E G F,63,0.36,0.01,0.49,Classical,0.5,accented,1
+D B E E D,181,0.92,0.81,0.68,Jazz,0.82,legato,7
+B G C G C C,197,0.87,0.74,0.97,Jazz,0.79,tenuto,8
+E B F D E A A G F A G,170,0.72,0.92,0.85,Jazz,0.99,accented,8
+F G B B E B B F F A A C D,190,0.79,0.7,0.74,Jazz,0.65,tenuto,10
+E B A E G F F G A A C,148,0.94,0.82,0.93,Jazz,0.8,legato,8
+G B A F D E D F B,143,0.91,0.8,0.69,Jazz,0.63,legato,10
+A C A E E D,165,0.94,0.82,0.9,Jazz,0.98,legato,8
+E G E E E G F C D D B E F G,72,0.12,0.21,0.32,Classical,0.33,staccato,4
+E C G D G A F F G G E,190,0.92,0.94,0.89,Jazz,0.78,legato,10
+D C G G D E A B A B F B D,150,1.0,0.97,0.63,Jazz,0.77,legato,10
+B B C B G B B G,151,0.76,0.98,0.74,Jazz,0.72,staccato,8
+E E G F A G B F E E E E C E,174,0.95,0.93,0.87,Jazz,0.9,tenuto,7
+F G A B D,90,0.15,0.02,0.18,Classical,0.42,legato,1
+B A C E B B E E C C E A D E,84,0.22,0.06,0.17,Classical,0.36,accented,4
+G B F E F E B,140,0.88,0.95,0.75,Jazz,0.78,legato,10
+D F F C G E D B C,181,0.88,0.83,0.62,Jazz,0.71,legato,9
+B G B B B E C F G B,164,0.79,0.76,0.76,Jazz,0.84,accented,8
+A G C A B C F A C A E A G A,153,0.86,0.86,0.83,Jazz,0.9,staccato,7
+D G E B D,180,0.95,0.84,0.77,Jazz,0.88,legato,8
+A G A F C C B E A F G,160,0.71,0.93,0.62,Jazz,0.72,tenuto,10
+B E D A C A F G B D B G A C,62,0.27,0.24,0.38,Classical,0.47,staccato,1
+F D F F G D D D B,87,0.39,0.21,0.27,Classical,0.33,staccato,1
+F G G F E C A A A C D F F C,72,0.18,0.25,0.22,Classical,0.5,tenuto,3
+G E C D A C D,91,0.19,0.06,0.26,Classical,0.26,tenuto,2
+D B B E B G C B C F E A,157,0.93,0.9,0.69,Jazz,0.99,accented,7
+E F A A C,82,0.31,0.1,0.19,Classical,0.44,legato,4
+F F C G E C B G G,77,0.32,0.21,0.23,Classical,0.33,accented,4
+D D D D G A E E D E A C C,85,0.18,0.05,0.48,Classical,0.41,tenuto,2
+G F G D E C G,149,1.0,0.94,0.77,Jazz,0.87,tenuto,9
+G B E B D D A E F,158,0.91,0.72,0.9,Jazz,0.9,staccato,9
+E B D B D C F,155,0.72,0.92,0.76,Jazz,0.91,legato,7
+F G A E D,89,0.35,0.04,0.11,Classical,0.32,tenuto,1
+C G D F E,62,0.37,0.23,0.36,Classical,0.24,staccato,3
+A D A E D,66,0.28,0.19,0.12,Classical,0.38,accented,3
+B C E A F G E A D C,97,0.17,0.27,0.22,Classical,0.38,staccato,3
+G A B G D D D A A B B E E F,145,0.93,0.86,0.8,Jazz,0.71,tenuto,7
+A A D E G E E B G G C D E,150,0.87,0.88,0.91,Jazz,0.85,accented,7
+C E E D D,67,0.28,0.07,0.17,Classical,0.38,legato,4
+E C C F E C E F C C C C,60,0.2,0.3,0.49,Classical,0.43,legato,1
+C B C B B C E,86,0.17,0.01,0.26,Classical,0.34,staccato,4
+B D B G D E C D E D A E,170,0.73,0.94,0.94,Jazz,0.65,accented,8
+E E B E F C D G G D,80,0.14,0.29,0.39,Classical,0.34,staccato,2
+G E A B B E F E A,170,0.72,0.98,0.78,Jazz,0.68,legato,10
+F D B G G A D A,167,0.82,0.8,0.8,Jazz,0.62,tenuto,9
+E A F F D D C C B E D,90,0.29,0.14,0.29,Classical,0.32,accented,4
+D E F B B,79,0.18,0.06,0.3,Classical,0.4,staccato,3
+E G A D F B C A G E A E,199,0.71,0.92,0.92,Jazz,0.82,tenuto,7
+E A D C B D C C,171,0.78,0.81,0.63,Jazz,0.83,staccato,10
+G G A G F B B G G B A B,78,0.22,0.24,0.16,Classical,0.39,legato,3
+D A F F C D E B,152,0.7,0.86,0.69,Jazz,0.64,legato,7
+G F D A C E F D C,79,0.18,0.25,0.38,Classical,0.5,legato,2
+G G A F B E A C,194,0.91,0.72,0.87,Jazz,0.7,accented,10
+G A D F F G B B A,80,0.39,0.02,0.4,Classical,0.21,tenuto,1
+E E D F G C E D D A G G B,187,0.9,0.87,0.67,Jazz,0.63,accented,9
+G E C B F A G C D C,185,0.94,0.91,0.61,Jazz,0.84,staccato,8
+D A C E B D,192,0.92,0.87,0.69,Jazz,0.61,tenuto,9
+A B C D D E A A G,68,0.11,0.09,0.39,Classical,0.24,tenuto,2
+B E B E C D B B B E B C C A,168,0.83,0.88,0.8,Jazz,0.97,accented,9
+E E E B B,70,0.34,0.16,0.42,Classical,0.28,accented,1
+F C D E C C E F F C B,67,0.4,0.1,0.4,Classical,0.24,accented,1
+E A A E F,169,0.78,0.73,0.79,Jazz,0.84,staccato,10
+D E D D F F C C E F G C,89,0.15,0.24,0.28,Classical,0.24,staccato,2
+B B D A D C B A D C F B G G,63,0.28,0.12,0.45,Classical,0.21,legato,2
+A G G E A C B D D E,164,0.96,0.95,0.67,Jazz,0.96,tenuto,8
+C F A D B G A D C F,156,0.81,0.96,0.98,Jazz,0.69,accented,8
+B B D E F D F D G F D,68,0.39,0.19,0.38,Classical,0.27,accented,2
+E A B D B,183,0.81,0.9,0.72,Jazz,0.7,tenuto,10
+C C E A F C,79,0.29,0.01,0.35,Classical,0.49,legato,1
+B B C E D B C G,66,0.36,0.14,0.36,Classical,0.21,staccato,3
+C A F F E F D B E E F,88,0.3,0.09,0.42,Classical,0.32,tenuto,3
+G F B B G A,145,0.83,0.95,0.79,Jazz,0.83,staccato,10
+D A B G F D G G G G,149,0.77,0.72,0.71,Jazz,0.76,staccato,10
+D D G B F D A B B,86,0.12,0.12,0.46,Classical,0.27,tenuto,3
+B C G E G C G G,90,0.37,0.24,0.18,Classical,0.42,tenuto,3
+A C A F E C D F C E,76,0.24,0.1,0.11,Classical,0.25,legato,2
+D C C A C F E E D F E,166,0.86,0.96,0.81,Jazz,0.96,legato,7
+A E B C G,150,0.7,0.82,0.97,Jazz,0.75,legato,9
+A B B E E,76,0.15,0.08,0.34,Classical,0.31,staccato,1
+C C G E B A A D A F D B A G,85,0.14,0.09,0.35,Classical,0.47,legato,2
+A B C G E B D D G D G D,152,0.83,0.85,0.88,Jazz,0.75,legato,8
+B A C B C B D F D G B E C,146,0.99,0.86,0.68,Jazz,0.78,staccato,9
+D D A B E A,91,0.38,0.19,0.27,Classical,0.37,accented,1
+A C B G B A B,81,0.33,0.14,0.33,Classical,0.45,staccato,4
+E F B A G D G E A,155,0.82,0.71,0.75,Jazz,0.92,staccato,9
+B D F D A D C D A A F B E,189,0.85,0.93,0.69,Jazz,0.78,staccato,9
+D A F C G G G F D F F,63,0.29,0.05,0.21,Classical,0.43,tenuto,4
+E E C B E,88,0.2,0.21,0.49,Classical,0.22,staccato,1
+B G G E G A D E C,87,0.29,0.24,0.26,Classical,0.36,legato,3
+A C B A C A C G B,162,0.96,0.95,0.68,Jazz,0.93,tenuto,7
+A D F A G D G G E,95,0.35,0.14,0.19,Classical,0.45,tenuto,3
+G E B E A C C C C F E,65,0.36,0.15,0.47,Classical,0.45,legato,2
+B F B C B E C A D C,154,0.87,0.97,0.83,Jazz,0.69,staccato,9
+A C G F A D D A C B,85,0.23,0.14,0.38,Classical,0.31,legato,3
+G A G F F D B B A G F F,69,0.18,0.07,0.45,Classical,0.39,accented,1
+D C F G D C,85,0.39,0.0,0.14,Classical,0.4,tenuto,3
+A G A F E G C F D A E E,177,0.77,0.79,0.83,Jazz,0.99,legato,8
+C F E F B C C F D C F F E D,154,0.87,0.7,0.89,Jazz,0.68,staccato,9
+G A D C D D D F F D C B C C,83,0.37,0.18,0.2,Classical,0.33,staccato,1
+E B G F D G A A B,65,0.36,0.02,0.33,Classical,0.48,tenuto,1
+B C D B G C C A,85,0.36,0.16,0.11,Classical,0.27,tenuto,1
+C F G G D C,153,0.95,0.92,0.95,Jazz,0.67,tenuto,9
+E B G F F G B G,183,0.99,0.75,0.96,Jazz,0.68,staccato,10
+F C B E C G D G F G E B E,63,0.3,0.29,0.34,Classical,0.42,accented,3
+B C A C E F F G,72,0.11,0.25,0.13,Classical,0.47,staccato,2
+C F B D D G E C A,156,0.9,0.85,0.73,Jazz,0.93,accented,7
+D C B E F F E B C F G F C D,74,0.18,0.03,0.18,Classical,0.38,legato,3
+E D A G A E G D A D D F G,91,0.37,0.15,0.37,Classical,0.22,staccato,1
+G A D F A E E F,195,0.98,0.86,0.61,Jazz,0.61,legato,10
+B C B A F G A D B A F,90,0.18,0.02,0.15,Classical,0.49,accented,2
+G B F G G B E,199,0.75,0.98,0.6,Jazz,0.9,legato,7
+D F A A G C G D E A C A,99,0.26,0.13,0.21,Classical,0.45,legato,4
+G G B B E F E B,67,0.2,0.26,0.44,Classical,0.2,tenuto,3
+E G E B C D B,66,0.16,0.28,0.1,Classical,0.38,staccato,3
+A C B B F D F F E C G B A,62,0.38,0.22,0.3,Classical,0.43,legato,3
+C B C B A C F E E,152,0.73,0.84,0.82,Jazz,0.85,accented,10
+F A B D F G D,178,0.96,0.83,0.83,Jazz,0.67,legato,9
+E G C D F G D B E D,87,0.24,0.28,0.32,Classical,0.4,accented,3
+E B G C D G,95,0.28,0.26,0.1,Classical,0.26,accented,3
+E C B B C D C G C C C G A E,89,0.11,0.13,0.37,Classical,0.27,accented,3
+B D A E D E B E E F,76,0.15,0.01,0.46,Classical,0.43,legato,3
+A A E C F C C E C B C B,77,0.16,0.22,0.3,Classical,0.5,tenuto,1
+E E C G C A G B D G C C E C,98,0.3,0.12,0.11,Classical,0.3,tenuto,3
+B A F B A D G F C B D,63,0.3,0.19,0.25,Classical,0.2,legato,4
+A F C D B B,72,0.33,0.19,0.4,Classical,0.29,accented,2
+B F G A D A E F D G A G A D,144,0.93,0.95,0.92,Jazz,0.85,accented,9
+D B G G B B C E F,189,0.72,0.82,0.63,Jazz,0.74,accented,10
+A F A E C C C B B G C,185,0.71,0.88,0.81,Jazz,0.72,staccato,7
+B A F D E G A A G A,166,0.83,0.81,0.86,Jazz,0.79,tenuto,10
+F E D F C B G F C B D G F D,65,0.31,0.08,0.21,Classical,0.23,accented,2
+B E G G E G G,69,0.15,0.17,0.44,Classical,0.21,accented,1
+G B A D E C E B C D F B G,65,0.14,0.21,0.47,Classical,0.37,accented,3
+E F C F B G A E C E E A,95,0.11,0.02,0.12,Classical,0.33,staccato,1
+B E A A B E A G C,70,0.18,0.19,0.32,Classical,0.38,legato,4
+A E G B F A B C G B B C,185,0.72,0.85,0.63,Jazz,0.75,accented,7
+B B F A C,66,0.4,0.09,0.36,Classical,0.46,legato,3
+G E A F G F D A G,143,0.98,0.9,0.83,Jazz,0.88,staccato,8
+D G G B E F D A G F A D F B,159,0.87,1.0,0.7,Jazz,0.88,accented,8
+F B E G B D D D D G,65,0.12,0.21,0.38,Classical,0.31,tenuto,1
+E E A F G A A A,158,0.86,0.92,0.7,Jazz,0.97,accented,10
+D F C G G C A G E E G B B F,76,0.31,0.08,0.49,Classical,0.46,staccato,4
+E B E F F F F B D F E E B A,91,0.2,0.11,0.25,Classical,0.49,staccato,1
+A F D G C C F D D A,182,0.95,0.97,0.66,Jazz,0.91,tenuto,7
+C E D F C F B F,140,0.87,0.79,0.84,Jazz,0.75,staccato,8
+C E A C F C,88,0.16,0.13,0.37,Classical,0.3,tenuto,4
+F C C F E E F E D C F A G,188,0.83,0.83,0.85,Jazz,0.73,accented,10
+C B A A B D F A,191,0.75,0.94,0.63,Jazz,0.9,tenuto,9
+B A C A D B A B C,179,0.98,0.83,0.79,Jazz,0.7,staccato,8
+D G E G C G E D C G F E,88,0.16,0.18,0.25,Classical,0.23,legato,4
+A G D F B D,83,0.15,0.14,0.21,Classical,0.46,accented,1
+E F C E D F G E B A E,149,0.85,0.81,0.86,Jazz,0.77,legato,8
+E F D G B,146,0.96,0.89,0.8,Jazz,0.98,tenuto,8
+B D G F D F A G C G C,75,0.18,0.02,0.34,Classical,0.5,tenuto,4
+E B F G G B A,187,0.75,0.82,0.85,Jazz,0.89,staccato,10
+B E B D E C C C F B F D E,183,0.72,0.71,0.65,Jazz,0.98,staccato,9
+A A B G D A A F D G G F B C,93,0.11,0.09,0.29,Classical,0.23,staccato,1
+E B A F C E G G,71,0.16,0.15,0.28,Classical,0.33,accented,4
+F A F D F D E D B E F,80,0.19,0.05,0.37,Classical,0.21,tenuto,1
+A A G E A D B D G A A G,143,0.96,1.0,0.81,Jazz,0.64,accented,9
+E A B F F E G E G E G,180,0.84,0.85,0.81,Jazz,0.61,staccato,8
+E F G E D D B,171,0.78,0.75,0.71,Jazz,0.73,legato,10
+B E A E G E A G E E G,94,0.39,0.15,0.21,Classical,0.26,tenuto,3
+A A D B B D E G F E D E G,90,0.26,0.18,0.16,Classical,0.33,legato,1
+E C G G G E C E G,73,0.34,0.02,0.18,Classical,0.26,staccato,4
+F E D E B A D F G G E C,181,0.84,0.84,0.91,Jazz,0.78,tenuto,9
+F A A D A A D A A D E B D,93,0.28,0.17,0.14,Classical,0.44,legato,4
+G G A A E D C D D C,72,0.21,0.06,0.43,Classical,0.38,accented,3
+D A G F C E F A C C,163,0.77,0.89,0.95,Jazz,0.61,tenuto,9
+B C B E E G D G B B A,84,0.36,0.03,0.22,Classical,0.35,tenuto,3
+C F A F F G B G F F,74,0.16,0.24,0.42,Classical,0.35,tenuto,2
+G D A F D E F,172,0.92,0.7,0.72,Jazz,0.87,staccato,7
+A D F C C E E,65,0.26,0.0,0.42,Classical,0.29,accented,2
+D E D F D E G G F A A B B F,156,0.86,0.7,0.76,Jazz,0.96,accented,7
+A C D D C C D B F F F F D,77,0.36,0.25,0.2,Classical,0.27,accented,4
+C E G E A F E A F A F,190,0.9,0.99,0.63,Jazz,0.76,staccato,8
+D G A B E A E B,161,0.99,0.94,0.61,Jazz,0.67,legato,8
+D B C B C B F D,79,0.12,0.22,0.26,Classical,0.37,accented,1
+B G G A A A G E,98,0.1,0.27,0.25,Classical,0.46,accented,1
+E G F F A A G F G B E G,144,0.71,0.95,0.72,Jazz,0.94,legato,8
+A B D C E D G C G D F F,166,0.78,0.84,0.63,Jazz,0.8,legato,10
+E A B B F B F,80,0.39,0.08,0.47,Classical,0.29,tenuto,3
+F B F G E D G B F C B F F,76,0.32,0.27,0.39,Classical,0.47,tenuto,3
+G F F D D D F F G F,166,0.96,0.92,0.93,Jazz,0.95,legato,9
+A G E F C,166,0.83,0.94,0.71,Jazz,0.72,accented,9
+G G A C C C E G,82,0.11,0.07,0.34,Classical,0.21,legato,1
+F C B D B G,62,0.21,0.13,0.43,Classical,0.23,accented,4
+B A E F D B D A B D C A F B,193,0.76,0.85,0.75,Jazz,0.76,accented,10
+D E B F D D C G A D E,164,0.76,0.95,0.93,Jazz,0.96,tenuto,9
+C G D B F C A,86,0.39,0.26,0.19,Classical,0.22,tenuto,2
+F F F A C B F,89,0.19,0.04,0.2,Classical,0.4,staccato,2
+G C B B A,96,0.27,0.05,0.2,Classical,0.27,tenuto,4
+B F F C A D B C A C C E G D,197,0.89,0.98,0.94,Jazz,0.92,tenuto,9
+G A D A E F A B C B D B E,88,0.22,0.09,0.44,Classical,0.37,accented,3
+G E D E A E B A D B E B D,63,0.23,0.19,0.21,Classical,0.3,tenuto,3
+E G F E B D F E G B F,79,0.18,0.18,0.38,Classical,0.45,legato,4
+B G F C B,144,0.79,0.89,0.74,Jazz,0.82,accented,7
+C C B E A B A F G,188,0.93,0.88,0.61,Jazz,0.73,tenuto,7
+G B A B G G B A F C,185,0.83,0.77,0.9,Jazz,0.95,legato,8
+F B G B F E E D F B,77,0.17,0.05,0.17,Classical,0.26,staccato,1
+C E F A D B A A A A E A D,158,0.71,0.75,0.97,Jazz,0.83,tenuto,9
+G B E C E G F G F G D,70,0.12,0.13,0.47,Classical,0.34,tenuto,3
+A G C E F D G A,90,0.31,0.22,0.25,Classical,0.33,accented,3
+D E F B G,162,0.98,0.95,0.89,Jazz,0.66,accented,9
+D B D D F D E A F B A D,78,0.2,0.0,0.42,Classical,0.3,staccato,3
+C E D E D A G F A B A F,86,0.37,0.2,0.36,Classical,0.22,tenuto,2
+B B A E G C,84,0.36,0.08,0.34,Classical,0.21,tenuto,3
+G B D B F E G D D E B,147,0.78,0.72,0.65,Jazz,0.64,legato,7
+E B E B F C E D,63,0.26,0.25,0.38,Classical,0.49,staccato,4
+A C D A D G E F,183,0.99,0.96,0.79,Jazz,0.66,legato,8
+C G G D A C C G B E B G E,80,0.27,0.07,0.42,Classical,0.43,legato,3
+F F D C A D F E B F C F G,168,0.91,0.79,0.97,Jazz,0.89,accented,8
+C D G E G F E E G B G,157,0.76,0.88,0.9,Jazz,0.78,staccato,10
+F C C D D G G A A F C D F C,162,0.77,0.77,0.81,Jazz,0.76,accented,7
+C B F B A E F E,87,0.28,0.25,0.3,Classical,0.23,legato,1
+F E G E G G G A B B B C,140,0.74,0.71,0.75,Jazz,0.74,accented,8
+E G E B C D,66,0.14,0.16,0.39,Classical,0.25,tenuto,4
+E B E D E C G A D,187,0.77,0.93,0.82,Jazz,0.73,legato,10
+E F B E A,162,0.83,0.92,0.87,Jazz,0.69,tenuto,10
+B G C E C B B F G G G A B B,162,0.85,0.83,0.82,Jazz,0.96,legato,10
+A G B E A G C G B,68,0.27,0.12,0.2,Classical,0.3,accented,3
+C E B G E C G,60,0.14,0.26,0.2,Classical,0.48,accented,3
+C A G G G C G A B A,171,0.8,0.91,0.98,Jazz,0.99,tenuto,9
+G C D F G B D G F C,199,0.92,0.89,0.64,Jazz,0.74,legato,10
+F D C D C B B B,153,0.93,0.8,0.72,Jazz,0.71,accented,9
+C D C E A A G D A C A A,94,0.14,0.28,0.17,Classical,0.31,accented,1
+A A D B D G B F C C C G G,76,0.12,0.18,0.45,Classical,0.41,legato,3
+D B E D D A D D,76,0.16,0.1,0.36,Classical,0.21,staccato,4
+A C E C E D G B E B B D D,145,0.89,0.8,0.71,Jazz,0.84,legato,9
+C G G B D,149,0.85,0.85,0.97,Jazz,0.72,legato,10
+G G A F B D,66,0.27,0.26,0.32,Classical,0.27,accented,1
+B C G G E E C E G C C B,159,1.0,0.76,0.79,Jazz,0.86,legato,7
+F B E A B A F B F D C,99,0.36,0.11,0.25,Classical,0.29,staccato,2
+A E F D A F,65,0.24,0.22,0.16,Classical,0.28,accented,1
+B F D E E F,193,0.79,0.83,0.87,Jazz,0.9,staccato,9
+A G F F F F F A B A B A G F,79,0.24,0.29,0.39,Classical,0.45,tenuto,4
+A A F B G D A E,70,0.3,0.12,0.49,Classical,0.27,accented,2
+E C C B D F,171,0.91,0.71,0.6,Jazz,0.72,tenuto,8
+F D D G F,91,0.33,0.22,0.12,Classical,0.43,tenuto,4
+E E A E C E F A F B G G B,156,0.78,0.92,0.87,Jazz,0.79,accented,8
+C C F D C A,147,0.88,0.9,0.77,Jazz,0.79,staccato,10
+F D E C C G F B D,77,0.39,0.23,0.49,Classical,0.21,legato,1
+E E F B B,99,0.38,0.25,0.26,Classical,0.5,staccato,4
+A A A B D F A A F C,173,0.72,0.75,0.64,Jazz,0.63,staccato,8
+B B E F E B B,141,0.87,0.92,0.95,Jazz,0.96,tenuto,7
+A E C C A G D A B A,82,0.29,0.11,0.44,Classical,0.39,tenuto,1
+G C D A E D B G G F A,76,0.31,0.18,0.49,Classical,0.38,tenuto,3
+C G C D G C C G D G B B D,77,0.3,0.0,0.29,Classical,0.42,legato,4
+F C E F D C B A G F B,63,0.35,0.19,0.13,Classical,0.35,tenuto,1
+G B C C F G G D E A E G,157,0.75,0.7,0.98,Jazz,0.76,tenuto,9
+G F C C F A C F,170,0.83,0.88,0.81,Jazz,0.89,legato,9
+G F G D G D C B,60,0.37,0.01,0.32,Classical,0.39,tenuto,1
+C G A D E D B A F G,77,0.29,0.0,0.32,Classical,0.49,tenuto,1
+C B C D B B E G A F D E B A,167,0.71,0.9,0.63,Jazz,0.7,staccato,9
+E G A E A,144,0.82,0.87,0.81,Jazz,0.97,staccato,9
+E F G G B F B B C F C D C B,99,0.33,0.07,0.17,Classical,0.48,accented,1
+G C A E B D A C B,85,0.32,0.25,0.37,Classical,0.34,legato,2
+D B G G C C,95,0.35,0.21,0.13,Classical,0.38,legato,4
+B B G C G F D D,86,0.28,0.19,0.34,Classical,0.4,legato,1
+D A A D A E C B G C C B D,143,0.77,0.88,0.81,Jazz,0.7,accented,7
+A F F E E F,76,0.15,0.07,0.27,Classical,0.3,tenuto,2
+C C A C A G A,182,0.96,0.87,0.86,Jazz,0.82,legato,8
+E E C B D,74,0.16,0.08,0.22,Classical,0.35,staccato,1
+E A F F C F B C G C D F F,187,0.96,0.71,0.83,Jazz,0.61,legato,7
+C C D E F B F B G,86,0.35,0.2,0.41,Classical,0.33,legato,4
+D A B D F C E F,79,0.24,0.07,0.49,Classical,0.37,accented,4
+F G G C A B A E B,63,0.16,0.18,0.38,Classical,0.4,staccato,2
+F D B E E G G D E E,80,0.3,0.03,0.44,Classical,0.39,staccato,1
+E E A G F E C D G,78,0.28,0.29,0.31,Classical,0.31,tenuto,4
+G F C D A E B G C A E G,169,0.98,0.9,0.67,Jazz,0.72,tenuto,8
+E F E G C E,163,0.71,0.99,0.93,Jazz,0.64,tenuto,8
+G C A G D A B C B F G,98,0.37,0.07,0.32,Classical,0.23,staccato,3
+C C G G G E G A C C F,74,0.33,0.27,0.34,Classical,0.22,staccato,3
+B D D A D A E,169,0.83,0.74,0.8,Jazz,0.98,tenuto,8
+F A G E F E D F,164,0.9,0.77,0.75,Jazz,0.85,tenuto,9
+D A E C F E B A E G,145,0.98,0.87,0.66,Jazz,0.82,tenuto,10
+C C B D G F,177,0.83,0.79,0.93,Jazz,0.79,legato,7
+B E C B F E G F A A C F,99,0.25,0.2,0.4,Classical,0.37,accented,2
+A D G C A A C C G G,92,0.2,0.23,0.19,Classical,0.34,staccato,3
+B G C D A E,65,0.31,0.2,0.29,Classical,0.31,staccato,2
+F C C E A C C E,193,0.99,0.9,0.95,Jazz,0.82,tenuto,8
+E A E F E F B G F D A F A,90,0.3,0.22,0.15,Classical,0.43,staccato,3
+B G A G C,179,0.74,0.88,0.8,Jazz,0.75,legato,10
+A B D E E B E B A A E A E A,93,0.26,0.08,0.47,Classical,0.34,tenuto,1
+G F G C G C D,179,0.82,0.72,0.88,Jazz,0.8,staccato,8
+C C A F D G D F D C,96,0.16,0.12,0.33,Classical,0.38,tenuto,1
+C G F F C E D E F A B,61,0.1,0.1,0.13,Classical,0.44,legato,4
+B A B B E A A E C C G B C,144,0.85,0.77,0.6,Jazz,0.96,legato,8
+D B C B A E A C D C,143,0.94,0.74,0.93,Jazz,0.75,tenuto,8
+A B B C G D E D G A F A E D,158,0.75,0.88,0.91,Jazz,0.72,legato,8
+F F C A A A D C A C E A E,179,0.93,0.84,0.98,Jazz,0.99,tenuto,10
+E B D G B,70,0.12,0.15,0.2,Classical,0.28,accented,1
+F A G D C F,186,0.85,0.92,0.77,Jazz,0.68,tenuto,10
+E D F B E G A B,177,0.84,0.76,0.86,Jazz,0.69,legato,8
+F A G F C D G B G C,94,0.4,0.03,0.27,Classical,0.27,tenuto,1
+E C D E B D E E B,193,0.77,0.77,0.75,Jazz,0.72,accented,8
+A A C C E,150,0.91,0.92,0.67,Jazz,0.9,staccato,7
+G E A C G G D A A F F F A A,76,0.36,0.09,0.15,Classical,0.45,accented,2
+A G A C E D C E G F G G B,186,0.76,0.72,0.76,Jazz,0.94,legato,9
+A D D F G,171,0.88,0.73,0.71,Jazz,0.67,tenuto,7
+A E F C G C F E F E,179,0.82,0.97,0.81,Jazz,0.83,legato,8
+F F G G D B B C E D,147,0.78,0.9,0.88,Jazz,0.94,staccato,9
+D E F C A D,187,0.8,0.95,0.75,Jazz,0.62,tenuto,9
+G A C D C D A B,197,0.95,0.93,0.86,Jazz,0.95,legato,8
+F C C D C A G E B,68,0.4,0.28,0.48,Classical,0.38,staccato,1
+C G D D B G E,162,0.72,0.85,0.92,Jazz,0.91,staccato,10
+E D C C A G F G E,93,0.39,0.06,0.33,Classical,0.2,staccato,3
+E C B G F D G A B G E,185,0.82,0.72,0.72,Jazz,0.86,tenuto,9
+B B G C E C,87,0.21,0.1,0.17,Classical,0.24,staccato,4
+C C F A D D E G C B A,89,0.26,0.25,0.25,Classical,0.31,legato,3
+F B B G D C A G C F,144,0.89,0.74,0.98,Jazz,0.84,tenuto,8
+A C D C B E B C E G D,190,0.72,0.91,0.86,Jazz,0.89,accented,8
+C B D A C D B F D A A C,145,0.8,0.99,0.84,Jazz,0.6,tenuto,7
+D C E D D G G F C A G B F,82,0.28,0.25,0.25,Classical,0.28,staccato,2
+C F D C F G F E G A,68,0.2,0.16,0.11,Classical,0.47,legato,2
+A F B F C B E A F A E F A,77,0.36,0.3,0.17,Classical,0.29,accented,3
+F F E G B D,190,0.84,0.92,0.79,Jazz,0.73,accented,10
+B D C C F B,152,0.79,0.76,0.67,Jazz,0.74,tenuto,9
+B A F B F,64,0.14,0.28,0.23,Classical,0.44,legato,1
+D B B F C C,157,0.83,0.78,0.98,Jazz,0.75,accented,10
+G C E E A B C D,176,0.78,0.82,0.62,Jazz,0.79,tenuto,10
+B D F F E E B G G D G,66,0.21,0.06,0.47,Classical,0.37,accented,1
+D D B G E D D E B E,171,0.76,0.76,0.87,Jazz,0.93,staccato,7
+F F C D B,160,0.74,0.85,0.97,Jazz,0.76,legato,8
+B C A C D C B D D C D,154,0.92,0.95,0.84,Jazz,0.73,staccato,10
+A B A A C D E A B A B F A A,88,0.18,0.25,0.46,Classical,0.45,accented,3
+A D C B G B,78,0.16,0.3,0.34,Classical,0.44,legato,4
+E C D G G C A A D C D D C A,142,0.81,0.86,0.73,Jazz,0.72,tenuto,8
+F E B A A B B F E B,62,0.35,0.02,0.18,Classical,0.24,staccato,2
+B B C E F C G A G,65,0.1,0.1,0.11,Classical,0.45,legato,2
+C A G C C C G A G G E,163,0.81,0.8,0.6,Jazz,0.63,tenuto,7
+B C G G E G E A F A F,157,0.97,0.87,0.87,Jazz,0.88,staccato,9
+G D E D B D D E D,77,0.24,0.02,0.29,Classical,0.21,tenuto,3
+C G G A D B G G B C G G E G,155,0.71,0.82,0.8,Jazz,0.98,legato,8
+E E E B E,165,0.72,0.9,0.86,Jazz,0.92,accented,9
+A F G D A E B A B E E A,140,0.98,0.92,0.96,Jazz,0.91,legato,10
+E D B A D E D D B A A B G,90,0.34,0.27,0.24,Classical,0.41,staccato,2
+D A B G F D G A G A C C,180,0.99,0.97,0.92,Jazz,0.88,staccato,7
+B B B G C A A D E G D F G,76,0.15,0.06,0.36,Classical,0.23,accented,4
+G G B G E D C E E,78,0.22,0.22,0.46,Classical,0.25,accented,3
+D A D A D E A,178,0.73,0.81,0.72,Jazz,0.85,legato,9
+D A F D D G B D B F A D G,147,0.76,0.73,0.72,Jazz,0.82,legato,7
+B C G E E F A E E D,72,0.27,0.24,0.41,Classical,0.42,tenuto,2
+C C E F A A F D A G D B B,67,0.19,0.24,0.46,Classical,0.22,staccato,2
+D F B A A C,177,0.78,0.85,0.61,Jazz,0.74,staccato,8
+C A E C C F G A F B G,86,0.23,0.06,0.35,Classical,0.33,legato,1
+A G B E C A A A D C B B D G,91,0.34,0.23,0.47,Classical,0.26,legato,3
+D A F G D G E F E,79,0.17,0.23,0.19,Classical,0.38,tenuto,2
+C F D G E E B A D,143,0.77,0.98,0.73,Jazz,0.67,accented,9
+F F E C A D E B,170,0.91,0.98,0.95,Jazz,0.72,staccato,7
+B A F A C A,83,0.34,0.01,0.37,Classical,0.42,tenuto,2
+B D G E D A B C B A E A G,146,0.96,0.97,0.75,Jazz,0.67,accented,9
+A D B F E,167,0.77,0.84,0.7,Jazz,0.83,accented,9
+E E A F A C,188,0.91,0.8,0.65,Jazz,0.82,tenuto,8
+A F A C B D D A D,195,0.94,0.97,0.8,Jazz,0.72,legato,9
+G F F E A,77,0.29,0.09,0.36,Classical,0.26,tenuto,4
+A E C E C B B D E E G B A E,85,0.16,0.26,0.15,Classical,0.25,accented,4
+E D C D G E D F C C B D G C,60,0.1,0.17,0.35,Classical,0.29,tenuto,2
+G C A A B G,69,0.35,0.03,0.17,Classical,0.29,tenuto,2
+F G F C D F F A F,186,0.75,0.92,0.95,Jazz,0.63,staccato,7
+C D E D E G G G D G C C,159,0.88,0.85,0.86,Jazz,0.62,staccato,9
+C A E B D E B D F G F C,190,0.93,0.96,0.89,Jazz,0.97,legato,9
+B C G B D C,68,0.35,0.02,0.23,Classical,0.24,accented,1
+A D G A E F,72,0.36,0.1,0.13,Classical,0.5,staccato,3
+C B F E D D D C E D,156,0.88,0.85,0.84,Jazz,0.64,tenuto,9
+G G B C D A E C C G F F A,183,0.96,0.82,0.81,Jazz,0.6,legato,9
+F F C D C D A,74,0.11,0.15,0.19,Classical,0.36,accented,2
+A D F F C B B A F A A E E D,154,0.77,0.88,0.84,Jazz,0.85,tenuto,8
+D A F G A F,85,0.11,0.11,0.31,Classical,0.2,legato,1
+A E A F G G A A,193,0.86,0.75,0.67,Jazz,1.0,legato,7
+G F D E G C G F G B C B G B,70,0.13,0.14,0.31,Classical,0.29,accented,3
+B B F C G D C B D D D F D C,167,0.76,0.82,0.85,Jazz,0.73,legato,7
+A F F G D F F A D G,73,0.23,0.07,0.44,Classical,0.5,tenuto,4
+G G E F B G E B A A D E G D,180,0.89,0.9,0.89,Jazz,0.92,tenuto,8
+D E F C G A,197,0.73,0.7,0.87,Jazz,0.85,tenuto,7
+E C F G A,85,0.24,0.19,0.32,Classical,0.25,accented,3
+C G D A C E E F C A A C B,93,0.16,0.16,0.42,Classical,0.43,staccato,4
+E C D C F E E C,184,0.8,0.98,0.86,Jazz,0.81,accented,9
+F D B A B A D G,98,0.19,0.01,0.38,Classical,0.43,legato,2
+D E E C E C E F D A G B F,143,0.79,0.78,0.69,Jazz,0.73,tenuto,10
+B A D B A A F E C E E,191,0.9,0.92,0.61,Jazz,0.64,staccato,7
+D D C C B B D E B F D A,78,0.12,0.03,0.1,Classical,0.2,accented,2
+D F B G F A,92,0.18,0.14,0.22,Classical,0.25,accented,3
+B G G D D A B D E D,162,0.89,0.93,0.73,Jazz,0.83,tenuto,10
+G D B D G E F F F F C A D C,97,0.13,0.14,0.27,Classical,0.38,accented,3
+E G E A C F G A A D G A C F,82,0.19,0.13,0.34,Classical,0.4,staccato,4
+C A F C B,187,0.99,0.95,0.64,Jazz,0.8,staccato,10
+C B F D F E F C,65,0.29,0.18,0.13,Classical,0.22,tenuto,4
+F F G A F A G D F C E D,96,0.24,0.28,0.21,Classical,0.4,accented,4
+E A G G A B D C B A B,166,0.74,0.78,0.98,Jazz,0.94,accented,9
+F D B A D,199,0.79,0.85,0.87,Jazz,0.91,legato,7
+G F C F B A F B F A,154,0.73,0.86,0.73,Jazz,0.9,tenuto,10
+A B B F F F,183,0.73,0.82,0.8,Jazz,0.67,staccato,8
+A E F G F F,64,0.24,0.26,0.47,Classical,0.27,accented,2
+A F C C B,153,0.9,0.81,0.95,Jazz,0.92,tenuto,9
+E B E F F F B B E A B A,83,0.22,0.22,0.35,Classical,0.35,tenuto,1
+D A C G C G F G B F E C,180,1.0,0.88,0.85,Jazz,0.64,staccato,9
+D B G G C A E B B G,141,0.94,0.76,0.85,Jazz,0.9,legato,7
+A E D F D F B B E D,91,0.39,0.24,0.35,Classical,0.31,tenuto,4
+A C F E C D C C G G,145,0.83,0.94,0.64,Jazz,0.85,staccato,7
+G F B C F,194,0.9,0.77,0.93,Jazz,0.85,accented,8
+B F G C B,73,0.23,0.25,0.31,Classical,0.43,tenuto,4
+D F C E B B,63,0.38,0.24,0.19,Classical,0.45,tenuto,3
+B D A D G,163,0.84,0.75,0.75,Jazz,0.93,tenuto,7
+F A F A F D A B C F G C,199,0.81,0.91,0.73,Jazz,0.87,staccato,8
+F F B E D A D B F E,79,0.34,0.13,0.17,Classical,0.29,accented,3
+A E B G A B A E,79,0.36,0.01,0.38,Classical,0.37,accented,3
+C C E B G G,84,0.17,0.22,0.24,Classical,0.4,legato,2
+B C C G D,61,0.1,0.02,0.41,Classical,0.41,tenuto,3
+D A D D C A E B B B G,79,0.36,0.16,0.49,Classical,0.41,staccato,4
+B B A D E,175,0.97,0.76,0.63,Jazz,0.85,staccato,9
+C F C A G D D E F,188,0.93,0.79,0.64,Jazz,0.74,accented,7
+F B D C F C B C E F E,178,0.78,0.8,0.82,Jazz,0.62,accented,9
+B F C D E A F C A F C B C G,172,0.94,0.93,0.94,Jazz,0.85,legato,9
+B F A E C G G A C C E A C,86,0.3,0.19,0.19,Classical,0.24,tenuto,1
+A G G G E B G F,142,0.83,0.87,0.99,Jazz,0.63,staccato,8
+B F B E B D E C,97,0.19,0.14,0.25,Classical,0.47,staccato,1
+E F A A D A D C D C G,171,0.76,0.87,0.91,Jazz,0.65,tenuto,9
+B D A G E A F C C,186,0.72,0.91,0.63,Jazz,0.83,accented,9
+E F F F G C C B B,68,0.3,0.13,0.26,Classical,0.31,legato,2
+A D B B A B F F F D G G,65,0.21,0.17,0.27,Classical,0.41,staccato,1
+B E F F D E B A E E G,183,0.96,0.95,0.91,Jazz,0.61,staccato,9
+A G D F B G B C G G E,169,0.77,0.71,0.84,Jazz,0.89,staccato,7
+F B G B G,186,0.75,0.73,0.98,Jazz,0.87,accented,9
+A B A F C A G C E,167,0.78,0.78,0.62,Jazz,0.85,accented,8
+A D C C A F,157,0.82,0.92,0.67,Jazz,0.93,accented,9
+B E C A G G B B C E C,95,0.15,0.03,0.22,Classical,0.41,tenuto,1
+G C G F E C G A B A G,77,0.24,0.23,0.33,Classical,0.22,tenuto,2
+G A E A B B A,63,0.29,0.29,0.22,Classical,0.49,legato,4
+D A G F A E F C B,189,0.88,0.88,0.96,Jazz,0.79,legato,8
+E B A G D A C E B,85,0.1,0.15,0.44,Classical,0.37,accented,4
+F E E A C,71,0.2,0.06,0.31,Classical,0.41,tenuto,2
+D D D C G G F C F E D F,165,0.72,0.83,0.85,Jazz,0.68,legato,7
+F F D B D B G,84,0.22,0.14,0.4,Classical,0.38,tenuto,1
+C B D G B D F E B G C G F B,167,0.96,0.82,0.81,Jazz,0.99,legato,8
+G C E C G A F,93,0.33,0.11,0.33,Classical,0.28,accented,2
+B F E F E B D B A E A,92,0.16,0.12,0.3,Classical,0.3,staccato,1
+D A E F G F C F E,74,0.28,0.14,0.46,Classical,0.42,staccato,3
+E D C A B C C E,183,0.82,0.96,0.93,Jazz,0.93,tenuto,9
+G C F A B C B A F,65,0.25,0.06,0.3,Classical,0.43,accented,4
+G F D B D F A B C D B,70,0.11,0.25,0.17,Classical,0.4,accented,1
+D D A G D A B C E,80,0.17,0.28,0.25,Classical,0.48,tenuto,3
+E B F B E E C C A,142,0.95,0.9,0.93,Jazz,0.68,accented,10
+B F F C D A C D B C C F F E,76,0.29,0.26,0.26,Classical,0.33,tenuto,2
+E A F B B,79,0.28,0.08,0.25,Classical,0.23,legato,2
+C B F B A F G E E,60,0.36,0.13,0.2,Classical,0.27,accented,4
+B G C C A A B G F F E,159,0.74,0.83,0.62,Jazz,0.81,staccato,8
+C C F A A B F E D E E D,152,0.76,0.79,0.88,Jazz,0.87,staccato,9
+F G D F E C A F C A D D G C,141,0.84,0.93,0.77,Jazz,0.68,tenuto,7
+E F B F C,158,0.81,0.86,0.9,Jazz,0.65,legato,8
+B C E F F A,80,0.31,0.01,0.2,Classical,0.25,tenuto,1
+F F C D D,159,0.72,0.97,0.85,Jazz,0.73,legato,7
+G G B C C,90,0.11,0.14,0.42,Classical,0.39,staccato,2
+C G G F B,60,0.11,0.01,0.11,Classical,0.44,accented,1
+C E A D A C,191,0.7,0.87,0.65,Jazz,0.91,staccato,7
+B C F B F,174,0.72,0.86,0.63,Jazz,0.78,tenuto,8
+G F D F D A,140,0.94,0.96,0.88,Jazz,0.68,accented,8
+A B G C C A E,196,0.79,0.86,0.73,Jazz,0.95,accented,10
+G B B A G D D B E C E,81,0.25,0.27,0.39,Classical,0.39,accented,4
+E E D A E E F A,84,0.4,0.05,0.11,Classical,0.42,accented,2
+G F F G A A B A E D D A F D,199,0.82,0.98,0.99,Jazz,0.94,staccato,10
+C F F E B,89,0.3,0.0,0.43,Classical,0.35,staccato,3
+F E F D C A,176,0.73,0.92,0.96,Jazz,0.7,tenuto,7
+B G C C D B F B C B,153,0.97,0.95,0.96,Jazz,0.6,legato,7
+G E F A D E A D B,196,0.91,0.8,0.73,Jazz,0.91,legato,10
+A A D E G E F A C D G B E,168,0.81,0.97,1.0,Jazz,0.77,accented,10
+C B F B B D F D F,82,0.15,0.1,0.42,Classical,0.25,staccato,2
+B B D B D B A B D G B E F D,72,0.34,0.0,0.31,Classical,0.36,tenuto,2
+G A E E E D B B C C B,188,0.7,0.83,0.84,Jazz,0.71,legato,7
+D F B A D A F D,69,0.15,0.01,0.24,Classical,0.25,staccato,4
+D B F B B G B B C A,184,0.84,0.87,0.84,Jazz,0.93,staccato,8
+A F B A B E A A,60,0.17,0.15,0.17,Classical,0.3,tenuto,1
+A C E F F C F,98,0.15,0.24,0.16,Classical,0.34,staccato,4
+B E G B G C E,66,0.31,0.16,0.44,Classical,0.25,tenuto,2
+A A E G G D G E B B C C D,193,0.9,0.96,0.89,Jazz,0.68,legato,10
+G A B C B G D C F C B G,155,0.85,0.95,0.91,Jazz,0.87,legato,9
+F B B E G D C C G,186,0.74,0.95,0.69,Jazz,0.84,accented,9
+A C B E A B F,71,0.19,0.17,0.2,Classical,0.48,staccato,2
+C F B B A G C F,142,1.0,0.87,0.85,Jazz,0.79,tenuto,9
+F C F A F C B D A,177,0.88,0.73,0.66,Jazz,0.95,accented,9
+D A C D E A,159,0.95,1.0,0.74,Jazz,0.65,tenuto,7
+D A D C A C A F F E D F D E,84,0.36,0.26,0.27,Classical,0.38,staccato,3
+G A A G B E F A,67,0.26,0.12,0.43,Classical,0.22,accented,1
+E B B B D E F B D,173,0.94,0.95,0.76,Jazz,0.86,accented,7
+A D C F B,69,0.22,0.25,0.2,Classical,0.29,tenuto,4
+D G F B G A F E A A,146,0.76,0.97,0.61,Jazz,0.96,legato,9
+B C E B A D G E E G A E,161,0.78,0.86,0.99,Jazz,0.97,staccato,9
+D A G A E G B F C D,84,0.17,0.05,0.36,Classical,0.38,staccato,2
+C A A D C F A D D C,156,0.89,0.9,0.89,Jazz,0.7,staccato,9
+A G A C B F C C C C G A G,193,0.85,0.84,1.0,Jazz,0.84,staccato,9
+G C A C D A E F F D B D B B,87,0.28,0.16,0.17,Classical,0.24,accented,3
+F F E F C A F A,70,0.33,0.13,0.35,Classical,0.35,legato,2
+E G E F E G E C C F B B,141,0.96,0.97,0.76,Jazz,0.67,staccato,8
+C B A B A B E A F B,72,0.18,0.02,0.48,Classical,0.34,accented,1
+C A F F E A B D C,66,0.34,0.2,0.17,Classical,0.42,staccato,4
+F A C C C F G,157,0.74,0.85,0.62,Jazz,0.73,accented,8
+C F D C B E F D F C E B E,185,0.99,0.79,0.82,Jazz,0.92,tenuto,9
+A B D E B F,194,0.73,0.98,0.67,Jazz,0.77,accented,9
+C D G B G C B B F F D A,60,0.21,0.11,0.2,Classical,0.46,staccato,2
+B G G C G C A,188,0.82,0.83,0.87,Jazz,0.97,legato,10
+A C B A F F G B C C E D E E,145,0.84,0.85,0.71,Jazz,0.63,tenuto,9
+G A A G G,77,0.37,0.12,0.28,Classical,0.24,legato,2
+F A B G E G C B E C E,95,0.1,0.19,0.2,Classical,0.23,legato,4
+B E A D A D C C G,99,0.1,0.22,0.5,Classical,0.32,tenuto,2
+E E F A C A A D F D,67,0.4,0.07,0.25,Classical,0.38,tenuto,1
+A B A A F C B C,62,0.13,0.18,0.14,Classical,0.25,tenuto,2
+A E A E D B D G B C D,176,0.85,0.84,0.9,Jazz,0.81,tenuto,10
+A A B E G F A G D B C A,76,0.15,0.05,0.11,Classical,0.35,legato,2
+D G E B G,92,0.35,0.25,0.46,Classical,0.24,accented,2
+A C E E G G B,181,0.8,0.81,0.92,Jazz,0.89,tenuto,9
+C A A A A F F A A,82,0.35,0.28,0.37,Classical,0.29,legato,1
+E B B C E E A A B G E F C,144,0.91,0.82,0.97,Jazz,0.72,legato,8
+B E B G G F B E G E A,90,0.24,0.23,0.16,Classical,0.24,staccato,3
+D C E B B C C A,72,0.17,0.18,0.38,Classical,0.45,accented,3
+C E C B C C E D E B B C G,60,0.18,0.12,0.48,Classical,0.4,staccato,2
+C A A D B E,193,0.88,0.76,0.87,Jazz,0.65,tenuto,8
+E F E D G G G E C,69,0.24,0.02,0.3,Classical,0.3,tenuto,4
+F B E A A B B B A G A E F F,150,0.84,1.0,0.8,Jazz,0.61,accented,9
+A A C G D D,193,0.93,0.82,0.63,Jazz,0.83,legato,10
+G A B B F F,143,0.78,0.82,0.73,Jazz,0.92,accented,8
+G E F C C D B G A B F E G D,147,0.85,0.98,0.96,Jazz,1.0,staccato,10
+D G G A C C E,144,0.84,0.89,0.79,Jazz,0.99,legato,10
+G G F B E A E F G C G F,157,0.81,0.78,0.77,Jazz,0.81,staccato,8
+D B G B G A C B G G D C C D,64,0.38,0.24,0.46,Classical,0.21,tenuto,2
+F D G C A D A,60,0.34,0.25,0.4,Classical,0.48,staccato,4
+B A D A E C E G,77,0.24,0.0,0.31,Classical,0.49,tenuto,4
+D E F A B C B A,61,0.37,0.28,0.3,Classical,0.31,accented,4
+C C B B B F F D A G F,62,0.34,0.05,0.15,Classical,0.39,legato,3
+A A B D C G E B B C A C,186,0.97,0.89,0.93,Jazz,0.81,accented,7
+A C C D F,66,0.29,0.13,0.17,Classical,0.32,legato,4
+G G C D G D C D E E C,80,0.32,0.17,0.41,Classical,0.22,legato,4
+F D F B F D E F B B,99,0.25,0.07,0.13,Classical,0.28,accented,1
+E E F B C G A A D E,168,0.98,0.96,0.96,Jazz,0.72,tenuto,9
+C D D A D D,82,0.17,0.28,0.13,Classical,0.48,staccato,1
+G F E C A B F,95,0.2,0.26,0.3,Classical,0.27,accented,2
+G F B G D F F F C,82,0.11,0.18,0.22,Classical,0.33,accented,1
+B E C C E A A G C C,68,0.15,0.27,0.46,Classical,0.5,accented,4
+C D F D D E C C,80,0.4,0.09,0.16,Classical,0.36,legato,2
+A B G A D,161,0.8,0.94,0.99,Jazz,0.62,accented,10
+C C A A C B A B C,92,0.33,0.14,0.47,Classical,0.44,accented,4
+A E D A D A C B,94,0.39,0.07,0.42,Classical,0.36,legato,1
+A D D F F A F A A B G,195,0.91,0.77,0.86,Jazz,0.91,legato,7
+G B A A D G E C,86,0.15,0.11,0.14,Classical,0.26,legato,1
+F A G C E,149,0.92,0.76,0.92,Jazz,0.77,tenuto,7
+D F A G A B C,69,0.13,0.27,0.44,Classical,0.49,tenuto,2
+A B D G E B E G G D E C F A,86,0.28,0.19,0.47,Classical,0.48,staccato,1
+F G B F G B C B,148,0.83,0.94,0.61,Jazz,0.94,accented,9
+G D C E C G E E G C E A B C,142,0.94,0.72,0.9,Jazz,0.98,staccato,7
+C F B F F B A,171,0.77,0.93,0.62,Jazz,0.71,accented,7
+G E A C D B D B E C A D E F,86,0.21,0.24,0.29,Classical,0.41,legato,2
+C E E A B G B F A C A B D,160,0.92,0.93,0.69,Jazz,0.64,legato,7
+F B B G C F A A A A,145,0.85,0.75,0.87,Jazz,0.9,legato,8
+A G F G G A G F,73,0.23,0.16,0.41,Classical,0.3,legato,1
+D F F A F E B F D C C,192,0.81,0.79,0.7,Jazz,0.9,staccato,9
+F A B B B F G G B B D D B,174,0.9,0.89,0.74,Jazz,0.8,legato,8
+D E F A F A F D F B G D,82,0.15,0.23,0.33,Classical,0.28,tenuto,2
+D A D F A F C,61,0.2,0.25,0.25,Classical,0.28,staccato,1
+E B D D G,97,0.23,0.22,0.16,Classical,0.34,legato,2
+E E A C D E D D,76,0.28,0.16,0.26,Classical,0.47,accented,4
+C C B A E F B F C C F F E F,196,0.75,0.76,0.74,Jazz,0.75,legato,10
+E E B D F F F B C A E,96,0.17,0.08,0.43,Classical,0.44,tenuto,4
+B B G E D E E E E F,83,0.35,0.28,0.36,Classical,0.45,tenuto,2
+F C C F E C,162,0.71,0.76,0.83,Jazz,0.66,legato,7
+B A G B C E D A,77,0.37,0.24,0.38,Classical,0.38,staccato,4
+A D D B A A A D A C,84,0.2,0.01,0.2,Classical,0.38,staccato,2
+F G A A E C E B B E C G C,69,0.22,0.09,0.23,Classical,0.26,legato,1
+D E B G F A B,85,0.15,0.12,0.11,Classical,0.47,accented,1
+D A D F E C B F A,76,0.33,0.03,0.44,Classical,0.24,tenuto,2
+D F C D D B G,99,0.37,0.22,0.44,Classical,0.5,accented,2
+G G C F B G A D D E C D,87,0.38,0.29,0.23,Classical,0.43,legato,3
+D C D A F A A B D,198,0.87,0.77,0.77,Jazz,0.91,accented,10
+B E G D A B E,98,0.32,0.15,0.42,Classical,0.4,staccato,3
+A F A G G A G A C E A F F,152,0.86,0.77,0.85,Jazz,0.98,accented,10
+B C G D B E,193,0.97,0.93,0.99,Jazz,0.79,staccato,8
+A A B E B A B G C E A C B C,142,0.91,0.96,0.9,Jazz,0.61,staccato,10
+C G A C D E G G,159,1.0,0.73,0.66,Jazz,0.96,legato,9
+G D E C G C G E C E E A D G,91,0.25,0.02,0.39,Classical,0.47,accented,3
+G C G C D E F B B,76,0.15,0.11,0.45,Classical,0.42,staccato,1
+E C D D G E C A A D G A D B,177,0.92,0.9,0.69,Jazz,0.69,accented,10
+B F D E B F D C D,193,0.9,0.99,0.64,Jazz,0.94,accented,9
+B F E C A,67,0.22,0.04,0.4,Classical,0.23,accented,3
+B D B G D B A E E C A B,179,0.97,0.7,0.91,Jazz,0.79,accented,10
+G D F C G G C B B C,187,0.9,0.79,0.74,Jazz,0.65,tenuto,9
+A C A A G C B A,199,0.8,0.73,0.82,Jazz,0.94,staccato,7
+D E D C F E F E A A A,160,0.86,0.82,0.61,Jazz,0.91,staccato,8
+F C E D B B B E F D,79,0.32,0.03,0.46,Classical,0.24,accented,4
+C C B F C D C G F D,177,0.75,0.92,0.68,Jazz,0.7,tenuto,9
+G G B G E F G F A E,91,0.21,0.15,0.32,Classical,0.49,tenuto,4
+C F F F G G B A C A E,69,0.33,0.03,0.13,Classical,0.29,staccato,2
+B F A D D,180,0.95,0.96,0.88,Jazz,0.87,accented,8
+E D B E F F C F B E D D B,95,0.35,0.18,0.17,Classical,0.49,legato,2
+D D G F F A A E E D,186,0.92,0.93,0.95,Jazz,0.82,staccato,8
+G A A E G C F B,84,0.23,0.15,0.47,Classical,0.31,tenuto,4
+E C E D C G G F A D G C A A,170,0.86,0.82,0.73,Jazz,0.8,staccato,8
+G A C E C D F B,150,0.92,0.73,0.72,Jazz,0.71,legato,10
+B B D G E C D C D B E E B,70,0.24,0.22,0.38,Classical,0.29,accented,4
+D G E E E D B G D A E,156,0.93,0.77,0.81,Jazz,0.64,accented,7
+F B E G G C G E,199,0.99,0.83,0.83,Jazz,0.98,accented,8
+A G C A D B D,188,0.87,0.86,0.68,Jazz,0.82,legato,7
+E G C B E,85,0.21,0.21,0.35,Classical,0.39,tenuto,3
+C D C E A B D A D F A E D,157,0.83,0.86,0.73,Jazz,0.72,legato,10
+A F B C G D A B C A G B,173,0.77,0.86,0.65,Jazz,0.92,legato,9
+A D F B F E E E F G A D,95,0.33,0.3,0.25,Classical,0.39,legato,3
+E D B F E C A G C B A D F E,68,0.31,0.12,0.45,Classical,0.29,tenuto,1
+F B D C C A,167,0.95,0.95,0.88,Jazz,0.79,accented,9
+C D G G B G F A D F,167,0.87,0.77,0.86,Jazz,0.95,accented,8
+E B E F C D,149,0.99,0.91,0.75,Jazz,0.64,staccato,7
+A B B B D G F E F C,69,0.11,0.12,0.41,Classical,0.32,accented,1
+A G A A F G E C A B E D,86,0.15,0.21,0.39,Classical,0.34,tenuto,1
+F A C B G,156,0.83,0.92,0.61,Jazz,0.61,tenuto,10
+F F C C A,75,0.27,0.23,0.36,Classical,0.3,staccato,1
+F A B G B G G B A B D F D,156,0.81,0.8,0.97,Jazz,0.77,accented,10
+G D E F F E G B C G D A C E,91,0.37,0.25,0.29,Classical,0.24,accented,3
+G F D D G B D F A F B A F B,66,0.17,0.02,0.23,Classical,0.4,accented,3
+F D F E G G F E B A,178,0.79,0.83,0.74,Jazz,0.75,accented,7
+E A C B D D,82,0.29,0.21,0.4,Classical,0.26,accented,4
+C E D B E B G D B,187,0.92,0.7,0.65,Jazz,0.63,staccato,10
+D A F E F C C E A D B B,167,0.81,0.82,0.73,Jazz,0.78,staccato,8
+F F D D F F E,190,0.92,0.76,0.62,Jazz,0.64,legato,9
+D D F C C C C B E F,153,0.97,0.99,0.77,Jazz,0.77,accented,10
+A F E B A F C,74,0.38,0.06,0.47,Classical,0.4,tenuto,2
+E B C A C A E A D G B A B A,167,0.99,0.92,0.88,Jazz,0.88,tenuto,7
+F D C D E F G A B F,98,0.14,0.11,0.35,Classical,0.35,accented,1
+C A A C D A B D C F D E,196,0.79,0.97,0.83,Jazz,0.96,legato,7
+E E C A F D B F F F A D A B,141,0.77,0.7,0.95,Jazz,0.81,accented,8
+A B E C C G G,154,1.0,0.78,0.85,Jazz,0.75,tenuto,9
+F G G D E B A,72,0.23,0.05,0.14,Classical,0.28,staccato,2
+E E C G A,73,0.3,0.08,0.49,Classical,0.29,staccato,2
+C G C C E A E,75,0.1,0.2,0.37,Classical,0.49,legato,4
+E A G B D,75,0.24,0.06,0.14,Classical,0.48,accented,1
+F C G F D B B A E D C E A,60,0.31,0.12,0.12,Classical,0.27,legato,2
+B E G A C C E G D B D G,64,0.17,0.21,0.37,Classical,0.24,accented,2
+A B G C G C F E,177,0.8,0.81,0.7,Jazz,0.63,legato,7
+B C E D E,68,0.33,0.27,0.36,Classical,0.34,staccato,1
+B G A A E,87,0.21,0.17,0.31,Classical,0.32,accented,3
+D F A G A A G C E F G,161,0.89,0.91,0.85,Jazz,0.91,accented,8
+C F B E E E,76,0.28,0.16,0.49,Classical,0.44,legato,1
+E G D B A F G C E F D,158,0.99,0.73,0.66,Jazz,0.79,tenuto,10
+G E B F B C D A,154,0.9,0.72,0.72,Jazz,0.78,accented,8
+C E C A F B,179,0.88,0.76,0.87,Jazz,0.64,tenuto,9
+A D B C E A B B A D G C E A,96,0.21,0.17,0.47,Classical,0.32,staccato,1
+A B B A A E D B G D G,163,0.96,0.94,0.63,Jazz,0.7,legato,7
+F C G B C C A B G F B E,198,0.81,0.82,0.75,Jazz,0.87,accented,8
+F F C D D F D E,144,0.98,0.88,0.63,Jazz,0.69,legato,7
+E A A C E A F D A C,176,0.72,0.97,0.98,Jazz,1.0,accented,8
+D F E A G D E A B,192,0.7,0.76,0.77,Jazz,0.88,tenuto,8
+C E A B F F G A A G,146,0.95,0.92,0.86,Jazz,0.67,tenuto,10
+G B F A D F D B F F,72,0.17,0.07,0.12,Classical,0.26,staccato,4
+C C G A F D G E C,161,0.87,0.9,0.67,Jazz,0.9,accented,7
+A A G G A D D C C E B,82,0.19,0.19,0.14,Classical,0.34,tenuto,2
+F D C C C F C E E B A B,180,0.93,0.76,0.74,Jazz,0.77,staccato,8
+G C D G B G C,196,0.73,0.79,0.93,Jazz,0.65,staccato,8
+E B E F G B D D F D,88,0.33,0.2,0.25,Classical,0.23,tenuto,3
+A E B B A E F,148,0.84,0.97,0.91,Jazz,0.89,legato,9
+F C E B F D E C,64,0.26,0.24,0.29,Classical,0.36,staccato,3
+F F E B A G B B D B G C F,84,0.32,0.05,0.34,Classical,0.21,accented,3
+C B A E E C,165,0.9,0.84,0.89,Jazz,0.71,accented,10
+B C G G G C G G B,186,0.93,0.9,0.75,Jazz,0.8,legato,7
+A B A G D C D C E,73,0.18,0.16,0.22,Classical,0.23,accented,3
+A E G F D B C G D G A D G,197,0.98,0.89,0.96,Jazz,0.6,accented,7
+G F D C E G F F C A C,192,0.72,0.8,0.99,Jazz,0.92,legato,8
+C D F G G G G F C G C B B,62,0.37,0.05,0.31,Classical,0.24,staccato,1
+E E G B G,91,0.22,0.28,0.18,Classical,0.48,staccato,2
+D A D E G,92,0.26,0.07,0.15,Classical,0.47,legato,4
+G G D E F D D F F F,97,0.11,0.14,0.26,Classical,0.49,legato,3
+F A C E C B D,95,0.2,0.11,0.29,Classical,0.25,accented,3
+A C E B F A E C A D B B F E,148,0.95,0.92,0.65,Jazz,0.87,legato,10
+A E C G B,159,0.96,0.76,0.63,Jazz,0.84,legato,9
+D C C F C,171,0.72,0.86,0.91,Jazz,0.98,accented,8
+B C C E E F B F,90,0.39,0.25,0.44,Classical,0.46,staccato,4
+C A A F E G F E,187,0.89,0.93,0.81,Jazz,0.92,tenuto,7
+G C C A F A D F F G B,145,0.78,0.72,0.86,Jazz,0.8,tenuto,7
+A F C A B D F A D C G B F,96,0.4,0.03,0.45,Classical,0.48,tenuto,4
+C D B A E F A C A E D,165,0.81,0.89,0.91,Jazz,0.85,legato,9
+C F F D E E E E,181,0.88,0.81,0.82,Jazz,0.71,staccato,10
+A A F E E E B,141,0.91,0.71,0.86,Jazz,0.61,legato,10
+A A B G B G B A B A E F A C,64,0.13,0.09,0.11,Classical,0.43,legato,4
+G F A C D E F A,185,0.79,0.78,0.86,Jazz,0.76,legato,8
+E G B G F B A,154,0.97,0.95,0.8,Jazz,0.87,legato,9
+F B B B F,190,0.87,0.92,0.96,Jazz,0.77,staccato,10
+C C A G C E B E F F,78,0.2,0.2,0.15,Classical,0.27,staccato,4
+B E C D C C E C G D,67,0.35,0.3,0.38,Classical,0.31,staccato,2
+C D A F E F C D F D,83,0.38,0.21,0.35,Classical,0.36,accented,1
+F G F B D B F E,164,0.88,0.84,0.72,Jazz,0.94,legato,7
+F B D F A F D E A E D D A,145,0.77,0.85,0.78,Jazz,0.74,accented,8
+C G E B C D B A E C F,144,0.83,0.77,0.74,Jazz,0.7,tenuto,9
+G B C G B G B B,78,0.28,0.0,0.27,Classical,0.41,accented,3
+C F D A D F F,150,0.85,0.89,0.78,Jazz,0.83,tenuto,7
+F G E B A B E,148,0.8,0.94,0.62,Jazz,0.73,accented,9
+B F A C F F F D,172,0.79,0.92,0.85,Jazz,0.92,staccato,9
+A D E E G C C,79,0.21,0.03,0.28,Classical,0.38,tenuto,3
+G B F C G C G C B A B D,83,0.22,0.27,0.18,Classical,0.27,staccato,1
+A B D F D F C D D C C,189,0.88,0.97,0.64,Jazz,0.88,accented,9
+E D F A F C C E B C B,146,0.77,0.9,0.71,Jazz,0.76,tenuto,10
+B F G E F G B E B A G G,64,0.23,0.08,0.1,Classical,0.23,staccato,1
+B F C C F B B G G C A,61,0.32,0.04,0.24,Classical,0.39,staccato,1
+C A E B B E,196,0.84,0.87,0.84,Jazz,0.99,legato,7
+A A B E A G,68,0.21,0.05,0.23,Classical,0.49,tenuto,1
+C C C D G C A A B D G,187,0.92,0.82,0.84,Jazz,0.79,accented,8
+E E B D F B A D F B D F A,146,0.95,0.97,0.67,Jazz,0.73,staccato,7
+D C B F F,81,0.11,0.11,0.19,Classical,0.35,legato,3
+D G C B C B D B,84,0.17,0.17,0.22,Classical,0.21,legato,3
+F D F E B F B E A A,61,0.32,0.08,0.24,Classical,0.41,tenuto,3
+C E F G E G E B F F,196,0.84,0.98,0.87,Jazz,0.74,accented,8
+D F F A F,177,0.89,0.82,0.95,Jazz,0.86,tenuto,9
+B E C C C F G F D,75,0.23,0.14,0.35,Classical,0.38,legato,4
+D G B D D F A A G G D,94,0.16,0.28,0.37,Classical,0.48,staccato,2
+G A D C D,76,0.3,0.25,0.24,Classical,0.3,accented,3
+F D A A F,154,0.78,0.97,0.82,Jazz,0.99,tenuto,7
+F C G B D E F,97,0.13,0.22,0.38,Classical,0.24,accented,1
+B B A D C D B A,151,0.85,0.9,0.65,Jazz,0.97,accented,7
+B F A E E F A E A G C,88,0.21,0.07,0.43,Classical,0.25,legato,3
+D A E G D F A E F,73,0.19,0.01,0.23,Classical,0.5,legato,3
+A F F D E B G E B D D C A A,70,0.11,0.13,0.39,Classical,0.32,legato,1
+E C C B A,180,0.87,0.97,0.61,Jazz,0.87,staccato,7
+E B B D G F D F C F E G A D,85,0.26,0.11,0.12,Classical,0.4,legato,2
+A A B E C B B F,175,0.86,0.79,0.76,Jazz,0.61,legato,7
+C A D F F G G F G E D F,182,0.83,0.82,0.65,Jazz,0.91,tenuto,8
+D B G E A G E C G B A E,155,1.0,0.91,0.82,Jazz,0.81,tenuto,8
+G D C G D A F E F,65,0.31,0.16,0.11,Classical,0.42,accented,2
+E G B D D G G A,79,0.23,0.03,0.38,Classical,0.28,accented,4
+B F D C G F A F G A F,67,0.12,0.26,0.41,Classical,0.31,accented,1
+F G G F D F B G E B,157,0.94,0.8,0.71,Jazz,0.91,legato,7
+E A B E G D A D E,65,0.37,0.29,0.38,Classical,0.24,accented,2
+C A A E D F B F E F F,84,0.31,0.11,0.31,Classical,0.49,tenuto,4
+F G G A G D B C G A C A D,190,0.85,0.71,0.71,Jazz,0.84,accented,7
+E C B C E,198,0.77,0.88,0.85,Jazz,0.67,accented,9
+B C D D A F F E F,87,0.34,0.19,0.33,Classical,0.27,staccato,3
+B C G C B G G B G F B F,60,0.21,0.18,0.49,Classical,0.22,accented,4
+F A F E F G D B A B F E A,71,0.26,0.18,0.19,Classical,0.32,legato,3
+F D G D A F C G F E A,75,0.37,0.17,0.16,Classical,0.38,staccato,1
+G C D C A C D D G D B B A B,147,0.81,0.91,0.79,Jazz,0.9,staccato,9
+G D A B C E F D D,165,0.78,0.87,0.76,Jazz,0.63,tenuto,8
+F F D G D D,184,0.91,0.79,0.68,Jazz,0.92,staccato,10
+B F D F D F,81,0.18,0.17,0.15,Classical,0.3,legato,1
+G F D C E E C F D G F,99,0.31,0.07,0.48,Classical,0.31,staccato,3
+C B B B E C C C G B F B C,82,0.36,0.21,0.18,Classical,0.38,staccato,1
+D F F A G,96,0.3,0.03,0.46,Classical,0.46,legato,1
+D A D B G F,151,0.84,0.89,0.75,Jazz,0.85,legato,8
+G G F E A B D F F G F C C D,160,0.7,0.74,0.65,Jazz,0.97,accented,10
+D G G D B F D G A,153,0.92,0.87,0.82,Jazz,0.87,legato,8
+A C C F A D C G D F,70,0.13,0.28,0.17,Classical,0.33,tenuto,4
+G A A D B D B B B C B E,93,0.28,0.22,0.25,Classical,0.35,staccato,4
+C F F F B A A,63,0.3,0.03,0.46,Classical,0.3,tenuto,4
+A B G D F E B F F D E D C F,141,0.78,0.84,0.93,Jazz,0.9,tenuto,7
+F G D E C D F G A,68,0.37,0.02,0.49,Classical,0.2,tenuto,4
+E G E E A A B D A G A B,151,0.8,0.95,0.74,Jazz,0.95,tenuto,8
+D C C B E E G,180,0.82,0.96,0.77,Jazz,0.6,tenuto,10
+B A E G A A B D G A,63,0.24,0.27,0.34,Classical,0.33,legato,1
+D B G G G G C,97,0.17,0.02,0.38,Classical,0.31,tenuto,3
+E F B D D C C F C A G,89,0.28,0.1,0.2,Classical,0.42,staccato,1
+A C G C D F G B F A G D G D,197,0.99,0.85,0.84,Jazz,0.84,tenuto,8
+C C F A D C G C E E A F B,93,0.38,0.07,0.33,Classical,0.44,tenuto,4
+A A B D C E E B E F G,96,0.27,0.28,0.46,Classical,0.44,staccato,2
+B C F B C B B D D B C E C,86,0.26,0.13,0.12,Classical,0.46,tenuto,2
+D A G F E G G F,169,0.73,0.9,0.77,Jazz,0.65,legato,10
+D B C C F A,74,0.39,0.1,0.36,Classical,0.3,legato,2
+F E F F B F F C G F,161,0.94,0.94,0.65,Jazz,0.86,accented,10
+C C B A A C F E,97,0.37,0.04,0.39,Classical,0.41,tenuto,1
+A B C C E C B D A B G,93,0.21,0.18,0.16,Classical,0.25,tenuto,4
+A D G D C E C F F E D,149,0.88,0.74,0.8,Jazz,0.87,accented,10
+D E F C C G F G A C E A F,170,0.82,0.81,0.67,Jazz,0.79,staccato,9
+C E C C C,183,0.92,0.84,0.9,Jazz,0.88,accented,8
+C G D A D G,83,0.18,0.01,0.47,Classical,0.29,legato,2
+F F A C D A A E,149,0.88,0.97,0.87,Jazz,0.81,staccato,8
+E G F D A D A A F F C G E B,188,0.78,0.74,0.84,Jazz,0.64,tenuto,8
+D F A C B D A E F B,68,0.25,0.06,0.43,Classical,0.43,accented,3
+A A G C D C,98,0.25,0.11,0.44,Classical,0.23,legato,4
+A C C D C A,62,0.36,0.18,0.32,Classical,0.44,tenuto,1
+D D A G G G D B F A A,182,0.93,0.87,0.7,Jazz,0.65,tenuto,7
+C D B B E B D,67,0.16,0.22,0.11,Classical,0.44,legato,3
+G F A B A,67,0.27,0.17,0.19,Classical,0.32,legato,2
+B C G G E F,184,1.0,0.75,0.6,Jazz,0.84,legato,8
+B B A A G D A G F C B E,172,0.99,0.81,0.96,Jazz,0.95,legato,8
+C A A A E F F,99,0.16,0.24,0.19,Classical,0.2,tenuto,3
+F C D A D,91,0.13,0.21,0.25,Classical,0.47,accented,4
+B G E G D C D,86,0.17,0.22,0.17,Classical,0.24,staccato,1
+D C F G G A F G F C B F E,173,0.74,0.78,0.7,Jazz,0.83,legato,10
+E E F C C C B,60,0.2,0.11,0.28,Classical,0.46,accented,1
+D D G E B F F C G F,60,0.32,0.27,0.4,Classical,0.48,tenuto,2
+E D A A D C,189,0.89,0.93,0.84,Jazz,0.61,accented,8
+E G F F A A,79,0.2,0.05,0.1,Classical,0.29,tenuto,2
+D E A C C E F F E A G F,183,0.99,0.72,0.89,Jazz,0.86,accented,7
+A B D G B E E B E G A F D D,73,0.12,0.03,0.32,Classical,0.38,accented,1
+E A C C E A C F B A F E E C,77,0.18,0.09,0.35,Classical,0.25,legato,1
+D C F E A E G D B F G G E,179,0.9,0.72,0.93,Jazz,0.94,legato,8
+F G D B E B G D D D B,163,0.96,0.88,0.94,Jazz,0.81,accented,9
+G E B D B F C A G A D D C E,165,0.75,0.76,0.67,Jazz,0.64,tenuto,10
+B A B D C D A A D B,74,0.1,0.13,0.33,Classical,0.21,legato,1
+E G D E B E D A,95,0.36,0.2,0.19,Classical,0.21,staccato,2
+G G E F D B G G,66,0.37,0.23,0.43,Classical,0.22,staccato,2
+D F A E D A D D G F,76,0.27,0.2,0.44,Classical,0.31,accented,2
+D E C E A E A F A G E D,72,0.14,0.19,0.37,Classical,0.33,accented,2
+G B F F B E,196,0.97,0.87,0.61,Jazz,0.85,staccato,8
+C B E F B E,68,0.11,0.26,0.11,Classical,0.39,legato,3
+E G C D F D C A B C,145,0.9,0.71,0.61,Jazz,0.68,legato,7
+C E B G B,65,0.21,0.23,0.24,Classical,0.33,tenuto,4
+G B D C B A A F G C F,197,0.89,0.91,0.79,Jazz,0.96,accented,9
+D C D F D C,177,0.95,0.92,1.0,Jazz,0.65,accented,7
+C C A A G E A D E,72,0.27,0.19,0.33,Classical,0.44,legato,4
